@@ -1,6 +1,19 @@
 [
  {
   "source": "local",
+  "at": "2026-11-29T01:01:10.152Z",
+  "trigger": "auto",
+  "durationMs": 61994,
+  "watched": 30,
+  "abnormal": 7,
+  "delayed": 1,
+  "noData": 1,
+  "sourceError": 0,
+  "notify": 2,
+  "discordSent": 0
+ },
+ {
+  "source": "local",
   "at": "2026-11-29T00:31:01.354Z",
   "trigger": "auto",
   "durationMs": 53343,
@@ -1233,18 +1246,5 @@
   "sourceError": 0,
   "notify": 0,
   "discordSent": 0
- },
- {
-  "source": "local",
-  "at": "2026-11-27T02:29:37.474Z",
-  "trigger": "auto",
-  "durationMs": 35039,
-  "watched": 30,
-  "abnormal": 6,
-  "delayed": 0,
-  "noData": 0,
-  "sourceError": 0,
-  "notify": 0,
-  "discordSent": 1
  }
 ]
