@@ -1,16 +1,16 @@
 [
  {
   "source": "cloud",
-  "at": "2026-12-05T18:58:28.225Z",
-  "trigger": "schedule",
-  "durationMs": 95842,
+  "at": "2026-12-05T19:00:20.247Z",
+  "trigger": "auto",
+  "durationMs": 96678,
   "watched": 45,
-  "abnormal": 12,
+  "abnormal": 9,
   "delayed": 0,
-  "noData": 1,
+  "noData": 9,
   "sourceError": 0,
-  "notify": 1,
-  "discordSent": 0
+  "notify": 9,
+  "discordSent": 1
  },
  {
   "source": "cloud",
