@@ -1,8 +1,8 @@
 {
  "source": "cloud",
- "checkedAt": "2026-12-13T14:58:51.664Z",
- "trigger": "auto",
- "durationMs": 95592,
+ "checkedAt": "2026-12-13T15:00:48.826Z",
+ "trigger": "schedule",
+ "durationMs": 89613,
  "delayMinutes": 180,
  "discordConfigured": true,
  "totals": {
@@ -63,7 +63,7 @@
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-13T14:57:18.169Z",
+   "checkedAt": "2026-12-13T14:59:21.231Z",
    "changedAt": "2026-12-13T02:45:55.430Z"
   },
   {
@@ -162,7 +162,7 @@
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "6 筆異常：超限值",
-   "checkedAt": "2026-12-13T14:57:28.580Z",
+   "checkedAt": "2026-12-13T14:59:35.399Z",
    "changedAt": "2026-12-13T10:58:02.580Z"
   },
   {
@@ -176,7 +176,7 @@
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-13T14:57:30.264Z",
+   "checkedAt": "2026-12-13T14:59:37.044Z",
    "changedAt": "2026-12-13T02:46:13.632Z"
   },
   {
@@ -190,7 +190,7 @@
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-13T14:57:31.820Z",
+   "checkedAt": "2026-12-13T14:59:38.336Z",
    "changedAt": "2026-12-13T02:46:15.766Z"
   },
   {
@@ -233,7 +233,7 @@
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "2 筆異常：無效值",
-   "checkedAt": "2026-12-13T14:57:33.555Z",
+   "checkedAt": "2026-12-13T14:59:39.899Z",
    "changedAt": "2026-12-13T02:46:17.561Z"
   },
   {
@@ -247,7 +247,7 @@
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-13T14:57:35.177Z",
+   "checkedAt": "2026-12-13T14:59:41.558Z",
    "changedAt": "2026-12-13T02:46:19.374Z"
   },
   {
@@ -256,12 +256,12 @@
    "company": "亞東預拌混凝土股份有限公司台中廠",
    "details": [],
    "rowCount": 15,
-   "lastDataAt": "2026-12-13T14:45:00.000Z",
+   "lastDataAt": "2026-12-13T14:50:00.000Z",
    "maxDelayMinutes": 0,
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-13T14:57:37.968Z",
+   "checkedAt": "2026-12-13T14:59:44.077Z",
    "changedAt": "2026-12-13T02:46:22.135Z"
   },
   {
@@ -275,7 +275,7 @@
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-13T14:57:39.658Z",
+   "checkedAt": "2026-12-13T14:59:45.606Z",
    "changedAt": "2026-12-13T08:28:14.515Z"
   },
   {
@@ -289,7 +289,7 @@
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-13T14:57:41.343Z",
+   "checkedAt": "2026-12-13T14:59:47.119Z",
    "changedAt": "2026-12-13T05:46:06.229Z"
   },
   {
@@ -303,7 +303,7 @@
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-13T14:57:43.006Z",
+   "checkedAt": "2026-12-13T14:59:48.616Z",
    "changedAt": "2026-12-13T02:46:27.465Z"
   },
   {
@@ -317,7 +317,7 @@
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-13T14:57:44.577Z",
+   "checkedAt": "2026-12-13T14:59:50.014Z",
    "changedAt": "2026-12-13T02:46:29.587Z"
   },
   {
@@ -346,7 +346,7 @@
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "1 筆異常：無效值",
-   "checkedAt": "2026-12-13T14:57:46.443Z",
+   "checkedAt": "2026-12-13T14:59:51.515Z",
    "changedAt": "2026-12-13T02:46:31.420Z"
   },
   {
@@ -360,7 +360,7 @@
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-13T14:57:48.305Z",
+   "checkedAt": "2026-12-13T14:59:53.153Z",
    "changedAt": "2026-12-13T02:46:33.581Z"
   },
   {
@@ -374,7 +374,7 @@
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-13T14:57:49.701Z",
+   "checkedAt": "2026-12-13T14:59:54.406Z",
    "changedAt": "2026-12-13T02:46:35.350Z"
   },
   {
@@ -388,7 +388,7 @@
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-13T14:57:51.408Z",
+   "checkedAt": "2026-12-13T14:59:56.052Z",
    "changedAt": "2026-12-13T02:46:37.976Z"
   },
   {
@@ -402,7 +402,7 @@
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-13T14:57:53.088Z",
+   "checkedAt": "2026-12-13T14:59:57.629Z",
    "changedAt": "2026-12-13T05:16:24.188Z"
   },
   {
@@ -445,7 +445,7 @@
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "2 筆異常：超限值、無效值",
-   "checkedAt": "2026-12-13T14:57:54.770Z",
+   "checkedAt": "2026-12-13T14:59:59.135Z",
    "changedAt": "2026-12-13T12:27:33.528Z"
   },
   {
@@ -459,7 +459,7 @@
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-13T14:57:56.457Z",
+   "checkedAt": "2026-12-13T15:00:00.631Z",
    "changedAt": "2026-12-13T02:46:43.329Z"
   },
   {
@@ -473,7 +473,7 @@
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-13T14:57:58.154Z",
+   "checkedAt": "2026-12-13T15:00:02.033Z",
    "changedAt": "2026-12-13T02:46:45.452Z"
   },
   {
@@ -740,7 +740,7 @@
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "18 筆異常：超限值",
-   "checkedAt": "2026-12-13T14:58:14.322Z",
+   "checkedAt": "2026-12-13T15:00:16.155Z",
    "changedAt": "2026-12-13T06:58:13.579Z"
   },
   {
@@ -754,7 +754,7 @@
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-13T14:58:15.926Z",
+   "checkedAt": "2026-12-13T15:00:17.610Z",
    "changedAt": "2026-12-13T08:28:48.949Z"
   },
   {
@@ -768,7 +768,7 @@
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-13T14:58:17.780Z",
+   "checkedAt": "2026-12-13T15:00:19.057Z",
    "changedAt": "2026-12-13T04:46:37.306Z"
   },
   {
@@ -782,7 +782,7 @@
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-13T14:58:19.468Z",
+   "checkedAt": "2026-12-13T15:00:20.524Z",
    "changedAt": "2026-12-13T02:47:07.748Z"
   },
   {
@@ -796,7 +796,7 @@
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-13T14:58:21.495Z",
+   "checkedAt": "2026-12-13T15:00:22.296Z",
    "changedAt": "2026-12-13T07:29:08.667Z"
   },
   {
@@ -1091,7 +1091,7 @@
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "20 筆異常：超限值、無效值",
-   "checkedAt": "2026-12-13T14:58:31.018Z",
+   "checkedAt": "2026-12-13T15:00:30.698Z",
    "changedAt": "2026-12-13T13:28:06.941Z"
   },
   {
@@ -1134,7 +1134,7 @@
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "2 筆異常：超限值",
-   "checkedAt": "2026-12-13T14:58:36.851Z",
+   "checkedAt": "2026-12-13T15:00:35.963Z",
    "changedAt": "2026-12-13T10:29:15.023Z"
   },
   {
@@ -1148,7 +1148,7 @@
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-13T14:58:40.785Z",
+   "checkedAt": "2026-12-13T15:00:39.271Z",
    "changedAt": "2026-12-13T02:47:29.064Z"
   },
   {
@@ -1162,7 +1162,7 @@
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-13T14:58:43.318Z",
+   "checkedAt": "2026-12-13T15:00:41.426Z",
    "changedAt": "2026-12-13T02:47:32.219Z"
   },
   {
@@ -1176,7 +1176,7 @@
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-13T14:58:45.016Z",
+   "checkedAt": "2026-12-13T15:00:43.055Z",
    "changedAt": "2026-12-13T02:47:33.966Z"
   },
   {
@@ -1233,7 +1233,7 @@
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "3 筆異常：超限值",
-   "checkedAt": "2026-12-13T14:58:47.847Z",
+   "checkedAt": "2026-12-13T15:00:45.123Z",
    "changedAt": "2026-12-13T14:58:47.847Z"
   },
   {
@@ -1247,7 +1247,7 @@
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-13T14:58:49.601Z",
+   "checkedAt": "2026-12-13T15:00:46.597Z",
    "changedAt": "2026-12-13T08:29:21.212Z"
   },
   {
@@ -1261,7 +1261,7 @@
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-13T14:58:51.289Z",
+   "checkedAt": "2026-12-13T15:00:48.235Z",
    "changedAt": "2026-12-13T02:47:40.474Z"
   },
   {
@@ -1275,7 +1275,7 @@
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-13T14:57:18.012Z",
+   "checkedAt": "2026-12-13T14:59:21.359Z",
    "changedAt": "2026-12-10T19:33:24.976Z"
   },
   {
@@ -1289,7 +1289,7 @@
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-13T14:57:18.805Z",
+   "checkedAt": "2026-12-13T14:59:22.387Z",
    "changedAt": "2026-12-10T19:33:25.818Z"
   },
   {
@@ -1388,7 +1388,7 @@
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "6 筆異常：超限值",
-   "checkedAt": "2026-12-13T14:57:22.458Z",
+   "checkedAt": "2026-12-13T14:59:26.641Z",
    "changedAt": "2026-12-13T12:27:17.380Z"
   },
   {
@@ -1402,7 +1402,7 @@
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-13T14:57:23.252Z",
+   "checkedAt": "2026-12-13T14:59:27.391Z",
    "changedAt": "2026-12-11T09:22:21.292Z"
   },
   {
@@ -1411,12 +1411,12 @@
    "company": "甲森牧場",
    "details": [],
    "rowCount": 1,
-   "lastDataAt": "2026-12-13T14:40:00.000Z",
+   "lastDataAt": "2026-12-13T14:45:00.000Z",
    "maxDelayMinutes": 0,
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-13T14:57:24.062Z",
+   "checkedAt": "2026-12-13T14:59:28.131Z",
    "changedAt": "2026-12-11T09:22:22.092Z"
   },
   {
@@ -1425,12 +1425,12 @@
    "company": "恆闊畜牧場",
    "details": [],
    "rowCount": 1,
-   "lastDataAt": "2026-12-13T14:40:00.000Z",
+   "lastDataAt": "2026-12-13T14:45:00.000Z",
    "maxDelayMinutes": 0,
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-13T14:57:24.855Z",
+   "checkedAt": "2026-12-13T14:59:28.873Z",
    "changedAt": "2026-12-11T09:22:22.888Z"
   },
   {
@@ -1444,7 +1444,7 @@
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-13T14:57:25.652Z",
+   "checkedAt": "2026-12-13T14:59:29.620Z",
    "changedAt": "2026-12-10T19:33:33.037Z"
   },
   {
@@ -1455,7 +1455,7 @@
    "state": "no_data",
    "sourceErrorStreak": 0,
    "summary": "No data（查無監測資料）",
-   "checkedAt": "2026-12-13T14:57:26.436Z",
+   "checkedAt": "2026-12-13T14:59:30.354Z",
    "changedAt": "2026-12-11T19:21:17.945Z"
   },
   {
@@ -1469,7 +1469,7 @@
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-13T14:57:27.232Z",
+   "checkedAt": "2026-12-13T14:59:31.114Z",
    "changedAt": "2026-12-10T19:33:37.869Z"
   },
   {
@@ -1483,7 +1483,7 @@
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-13T14:57:18.136Z",
+   "checkedAt": "2026-12-13T14:59:21.367Z",
    "changedAt": "2026-12-10T19:33:24.987Z"
   },
   {
@@ -1497,7 +1497,7 @@
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-13T14:57:18.481Z",
+   "checkedAt": "2026-12-13T14:59:21.600Z",
    "changedAt": "2026-12-11T01:59:00.770Z"
   },
   {
@@ -1652,7 +1652,7 @@
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "10 筆異常：超限值",
-   "checkedAt": "2026-12-13T14:57:23.686Z",
+   "checkedAt": "2026-12-13T14:59:26.897Z",
    "changedAt": "2026-12-13T08:57:48.213Z"
   },
   {
@@ -1681,7 +1681,7 @@
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "1 筆異常：超限值",
-   "checkedAt": "2026-12-13T14:57:25.477Z",
+   "checkedAt": "2026-12-13T14:59:28.219Z",
    "changedAt": "2026-12-11T01:59:05.050Z"
   }
  ]
