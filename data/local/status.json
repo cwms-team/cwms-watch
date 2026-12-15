@@ -1,8 +1,8 @@
 {
  "source": "local",
- "checkedAt": "2026-12-15T03:29:35.270Z",
+ "checkedAt": "2026-12-15T03:59:28.049Z",
  "trigger": "auto",
- "durationMs": 35834,
+ "durationMs": 28026,
  "delayMinutes": 180,
  "discordConfigured": true,
  "totals": {
@@ -42,7 +42,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 209,
+     "delayMinutes": 239,
      "notify": true
     },
     {
@@ -57,17 +57,17 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 209,
+     "delayMinutes": 239,
      "notify": true
     }
    ],
    "rowCount": 7,
    "lastDataAt": "2026-12-15T01:15:00.000Z",
-   "maxDelayMinutes": 209,
+   "maxDelayMinutes": 239,
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "2 筆異常：監測資料延遲超過 3 小時",
-   "checkedAt": "2026-12-15T03:29:00.251Z",
+   "checkedAt": "2026-12-15T03:59:00.859Z",
    "changedAt": "2026-12-15T01:29:35.539Z"
   },
   {
@@ -87,7 +87,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 209,
+     "delayMinutes": 239,
      "notify": true
     },
     {
@@ -102,17 +102,17 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 209,
+     "delayMinutes": 239,
      "notify": true
     }
    ],
    "rowCount": 8,
    "lastDataAt": "2026-12-15T01:20:00.000Z",
-   "maxDelayMinutes": 209,
+   "maxDelayMinutes": 239,
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "2 筆異常：監測資料延遲超過 3 小時",
-   "checkedAt": "2026-12-15T03:29:00.846Z",
+   "checkedAt": "2026-12-15T03:59:01.447Z",
    "changedAt": "2026-12-15T01:29:36.168Z"
   },
   {
@@ -132,7 +132,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 209,
+     "delayMinutes": 239,
      "notify": true
     },
     {
@@ -147,17 +147,17 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 209,
+     "delayMinutes": 239,
      "notify": true
     }
    ],
    "rowCount": 8,
    "lastDataAt": "2026-12-15T01:15:00.000Z",
-   "maxDelayMinutes": 209,
+   "maxDelayMinutes": 239,
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "2 筆異常：監測資料延遲超過 3 小時",
-   "checkedAt": "2026-12-15T03:29:01.439Z",
+   "checkedAt": "2026-12-15T03:59:02.202Z",
    "changedAt": "2026-12-15T01:29:36.886Z"
   },
   {
@@ -177,7 +177,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 209,
+     "delayMinutes": 239,
      "notify": true
     },
     {
@@ -192,17 +192,17 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 209,
+     "delayMinutes": 239,
      "notify": true
     }
    ],
    "rowCount": 9,
    "lastDataAt": "2026-12-15T01:15:00.000Z",
-   "maxDelayMinutes": 209,
+   "maxDelayMinutes": 239,
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "2 筆異常：監測資料延遲超過 3 小時",
-   "checkedAt": "2026-12-15T03:29:02.020Z",
+   "checkedAt": "2026-12-15T03:59:02.811Z",
    "changedAt": "2026-12-15T01:29:37.624Z"
   },
   {
@@ -216,7 +216,7 @@
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-15T03:29:02.587Z",
+   "checkedAt": "2026-12-15T03:59:03.496Z",
    "changedAt": "2026-12-14T20:59:37.843Z"
   },
   {
@@ -230,7 +230,7 @@
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-15T03:29:03.204Z",
+   "checkedAt": "2026-12-15T03:59:04.072Z",
    "changedAt": "2026-12-14T19:00:22.214Z"
   },
   {
@@ -250,7 +250,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 209,
+     "delayMinutes": 239,
      "notify": true
     },
     {
@@ -265,17 +265,17 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 209,
+     "delayMinutes": 239,
      "notify": true
     }
    ],
    "rowCount": 8,
    "lastDataAt": "2026-12-15T01:15:00.000Z",
-   "maxDelayMinutes": 209,
+   "maxDelayMinutes": 239,
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "2 筆異常：監測資料延遲超過 3 小時",
-   "checkedAt": "2026-12-15T03:29:03.899Z",
+   "checkedAt": "2026-12-15T03:59:04.771Z",
    "changedAt": "2026-12-15T01:29:39.740Z"
   },
   {
@@ -295,7 +295,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 209,
+     "delayMinutes": 239,
      "notify": true
     },
     {
@@ -310,17 +310,17 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 209,
+     "delayMinutes": 239,
      "notify": true
     }
    ],
    "rowCount": 8,
    "lastDataAt": "2026-12-15T01:15:00.000Z",
-   "maxDelayMinutes": 209,
+   "maxDelayMinutes": 239,
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "2 筆異常：監測資料延遲超過 3 小時",
-   "checkedAt": "2026-12-15T03:29:04.661Z",
+   "checkedAt": "2026-12-15T03:59:05.414Z",
    "changedAt": "2026-12-15T01:29:40.424Z"
   },
   {
@@ -331,7 +331,7 @@
    "state": "no_data",
    "sourceErrorStreak": 0,
    "summary": "No data（查無監測資料）",
-   "checkedAt": "2026-12-15T03:29:05.165Z",
+   "checkedAt": "2026-12-15T03:59:05.898Z",
    "changedAt": "2026-12-10T03:47:11.092Z"
   },
   {
@@ -345,7 +345,7 @@
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-15T03:29:07.074Z",
+   "checkedAt": "2026-12-15T03:59:07.378Z",
    "changedAt": "2026-12-14T19:30:21.250Z"
   },
   {
@@ -359,7 +359,7 @@
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-15T03:29:09.162Z",
+   "checkedAt": "2026-12-15T03:59:08.953Z",
    "changedAt": "2026-12-14T19:30:25.319Z"
   },
   {
@@ -388,7 +388,7 @@
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "1 筆異常：超限值",
-   "checkedAt": "2026-12-15T03:29:11.067Z",
+   "checkedAt": "2026-12-15T03:59:10.726Z",
    "changedAt": "2026-12-14T19:30:28.976Z"
   },
   {
@@ -408,7 +408,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 209,
+     "delayMinutes": 239,
      "notify": true
     },
     {
@@ -423,7 +423,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 209,
+     "delayMinutes": 239,
      "notify": true
     },
     {
@@ -443,11 +443,11 @@
    ],
    "rowCount": 10,
    "lastDataAt": "2026-12-15T01:15:00.000Z",
-   "maxDelayMinutes": 209,
+   "maxDelayMinutes": 239,
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "3 筆異常：監測資料延遲超過 3 小時、超限值",
-   "checkedAt": "2026-12-15T03:29:11.750Z",
+   "checkedAt": "2026-12-15T03:59:11.438Z",
    "changedAt": "2026-12-15T01:29:46.924Z"
   },
   {
@@ -476,7 +476,7 @@
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "1 筆異常：無效值",
-   "checkedAt": "2026-12-15T03:29:13.781Z",
+   "checkedAt": "2026-12-15T03:59:13.466Z",
    "changedAt": "2026-12-15T01:29:48.807Z"
   },
   {
@@ -490,7 +490,7 @@
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-15T03:29:16.842Z",
+   "checkedAt": "2026-12-15T03:59:15.293Z",
    "changedAt": "2026-12-14T19:30:35.701Z"
   },
   {
@@ -504,7 +504,7 @@
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-15T03:29:18.073Z",
+   "checkedAt": "2026-12-15T03:59:15.881Z",
    "changedAt": "2026-12-15T02:29:16.178Z"
   },
   {
@@ -524,7 +524,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 209,
+     "delayMinutes": 239,
      "notify": true
     },
     {
@@ -539,17 +539,17 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 209,
+     "delayMinutes": 239,
      "notify": true
     }
    ],
    "rowCount": 8,
    "lastDataAt": "2026-12-15T01:15:00.000Z",
-   "maxDelayMinutes": 209,
+   "maxDelayMinutes": 239,
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "2 筆異常：監測資料延遲超過 3 小時",
-   "checkedAt": "2026-12-15T03:29:18.863Z",
+   "checkedAt": "2026-12-15T03:59:16.512Z",
    "changedAt": "2026-12-15T01:29:52.094Z"
   },
   {
@@ -563,7 +563,7 @@
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-15T03:29:19.758Z",
+   "checkedAt": "2026-12-15T03:59:17.180Z",
    "changedAt": "2026-12-14T19:30:37.403Z"
   },
   {
@@ -583,7 +583,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 209,
+     "delayMinutes": 239,
      "notify": true
     },
     {
@@ -598,7 +598,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 209,
+     "delayMinutes": 239,
      "notify": true
     },
     {
@@ -613,7 +613,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 209,
+     "delayMinutes": 239,
      "notify": true
     },
     {
@@ -628,17 +628,17 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 209,
+     "delayMinutes": 239,
      "notify": true
     }
    ],
    "rowCount": 17,
    "lastDataAt": "2026-12-15T01:15:00.000Z",
-   "maxDelayMinutes": 209,
+   "maxDelayMinutes": 239,
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "4 筆異常：監測資料延遲超過 3 小時",
-   "checkedAt": "2026-12-15T03:29:20.974Z",
+   "checkedAt": "2026-12-15T03:59:18.081Z",
    "changedAt": "2026-12-15T01:29:53.610Z"
   },
   {
@@ -681,7 +681,7 @@
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "2 筆異常：超限值",
-   "checkedAt": "2026-12-15T03:29:22.515Z",
+   "checkedAt": "2026-12-15T03:59:19.564Z",
    "changedAt": "2026-12-14T19:30:39.842Z"
   },
   {
@@ -695,7 +695,7 @@
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-15T03:29:24.134Z",
+   "checkedAt": "2026-12-15T03:59:21.217Z",
    "changedAt": "2026-12-15T03:29:24.134Z"
   },
   {
@@ -709,7 +709,7 @@
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-15T03:29:24.677Z",
+   "checkedAt": "2026-12-15T03:59:21.752Z",
    "changedAt": "2026-12-14T19:30:41.895Z"
   },
   {
@@ -723,7 +723,7 @@
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-15T03:29:25.255Z",
+   "checkedAt": "2026-12-15T03:59:22.307Z",
    "changedAt": "2026-12-14T19:00:52.704Z"
   },
   {
@@ -737,7 +737,7 @@
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-15T03:29:26.331Z",
+   "checkedAt": "2026-12-15T03:59:22.868Z",
    "changedAt": "2026-12-14T19:00:53.257Z"
   },
   {
@@ -751,7 +751,7 @@
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-15T03:29:27.651Z",
+   "checkedAt": "2026-12-15T03:59:23.408Z",
    "changedAt": "2026-12-14T19:00:53.760Z"
   },
   {
@@ -765,7 +765,7 @@
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-15T03:29:28.835Z",
+   "checkedAt": "2026-12-15T03:59:23.923Z",
    "changedAt": "2026-12-14T19:30:44.044Z"
   },
   {
@@ -785,7 +785,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 209,
+     "delayMinutes": 239,
      "notify": true
     },
     {
@@ -800,17 +800,17 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 209,
+     "delayMinutes": 239,
      "notify": true
     }
    ],
    "rowCount": 8,
    "lastDataAt": "2026-12-15T01:15:00.000Z",
-   "maxDelayMinutes": 209,
+   "maxDelayMinutes": 239,
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "2 筆異常：監測資料延遲超過 3 小時",
-   "checkedAt": "2026-12-15T03:29:29.624Z",
+   "checkedAt": "2026-12-15T03:59:24.604Z",
    "changedAt": "2026-12-15T01:30:00.269Z"
   },
   {
@@ -830,7 +830,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1265,
+     "delayMinutes": 1294,
      "notify": true
     },
     {
@@ -845,7 +845,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1265,
+     "delayMinutes": 1294,
      "notify": true
     },
     {
@@ -860,7 +860,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1265,
+     "delayMinutes": 1294,
      "notify": true
     },
     {
@@ -875,7 +875,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1265,
+     "delayMinutes": 1294,
      "notify": true
     },
     {
@@ -890,17 +890,17 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1265,
+     "delayMinutes": 1294,
      "notify": true
     }
    ],
    "rowCount": 5,
    "lastDataAt": "2026-12-14T06:25:00.000Z",
-   "maxDelayMinutes": 1265,
+   "maxDelayMinutes": 1294,
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "5 筆異常：監測資料延遲超過 3 小時",
-   "checkedAt": "2026-12-15T03:29:30.731Z",
+   "checkedAt": "2026-12-15T03:59:25.257Z",
    "changedAt": "2026-12-10T09:34:16.786Z"
   },
   {
@@ -943,7 +943,7 @@
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "2 筆異常：超限值",
-   "checkedAt": "2026-12-15T03:29:33.376Z",
+   "checkedAt": "2026-12-15T03:59:27.156Z",
    "changedAt": "2026-12-14T20:00:01.077Z"
   },
   {
@@ -963,7 +963,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 200,
+     "delayMinutes": 229,
      "notify": true
     },
     {
@@ -978,7 +978,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 200,
+     "delayMinutes": 229,
      "notify": true
     },
     {
@@ -993,7 +993,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 200,
+     "delayMinutes": 229,
      "notify": true
     },
     {
@@ -1008,7 +1008,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 200,
+     "delayMinutes": 229,
      "notify": true
     },
     {
@@ -1023,17 +1023,17 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 200,
+     "delayMinutes": 229,
      "notify": true
     }
    ],
    "rowCount": 5,
    "lastDataAt": "2026-12-15T00:10:00.000Z",
-   "maxDelayMinutes": 200,
+   "maxDelayMinutes": 229,
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "5 筆異常：監測資料延遲超過 3 小時、無效值",
-   "checkedAt": "2026-12-15T03:29:33.918Z",
+   "checkedAt": "2026-12-15T03:59:27.710Z",
    "changedAt": "2026-12-15T03:29:33.918Z"
   }
  ]
