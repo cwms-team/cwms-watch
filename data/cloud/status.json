@@ -1,8 +1,8 @@
 {
  "source": "cloud",
- "checkedAt": "2026-12-18T09:33:28.455Z",
+ "checkedAt": "2026-12-18T09:35:25.289Z",
  "trigger": "auto",
- "durationMs": 85639,
+ "durationMs": 85371,
  "delayMinutes": 180,
  "discordConfigured": true,
  "totals": {
@@ -60,14 +60,14 @@
    "state": "source_error",
    "error": "縣市網站無法連線：逾時 20 秒 (ETIMEDOUT)",
    "sourceErrorStreak": 2,
-   "lastSourceErrorAt": "2026-12-18T09:33:28.166Z",
+   "lastSourceErrorAt": "2026-12-18T09:35:24.901Z",
    "lastGood": {
     "state": "normal",
     "summary": "正常",
     "checkedAt": "2026-12-18T09:02:24.738Z"
    },
    "summary": "來源讀取失敗",
-   "checkedAt": "2026-12-18T09:33:28.166Z",
+   "checkedAt": "2026-12-18T09:35:24.901Z",
    "changedAt": "2026-12-18T09:27:31.151Z"
   },
   {
@@ -78,14 +78,14 @@
    "state": "source_error",
    "error": "縣市網站無法連線：逾時 20 秒 (ETIMEDOUT)",
    "sourceErrorStreak": 2,
-   "lastSourceErrorAt": "2026-12-18T09:33:28.166Z",
+   "lastSourceErrorAt": "2026-12-18T09:35:24.901Z",
    "lastGood": {
     "state": "abnormal",
     "summary": "13 筆異常：超限值",
     "checkedAt": "2026-12-18T09:02:42.698Z"
    },
    "summary": "來源讀取失敗",
-   "checkedAt": "2026-12-18T09:33:28.166Z",
+   "checkedAt": "2026-12-18T09:35:24.901Z",
    "changedAt": "2026-12-18T09:27:31.151Z"
   },
   {
@@ -96,14 +96,14 @@
    "state": "source_error",
    "error": "縣市網站無法連線：逾時 20 秒 (ETIMEDOUT)",
    "sourceErrorStreak": 2,
-   "lastSourceErrorAt": "2026-12-18T09:33:28.166Z",
+   "lastSourceErrorAt": "2026-12-18T09:35:24.901Z",
    "lastGood": {
     "state": "normal",
     "summary": "正常",
     "checkedAt": "2026-12-18T09:02:44.467Z"
    },
    "summary": "來源讀取失敗",
-   "checkedAt": "2026-12-18T09:33:28.166Z",
+   "checkedAt": "2026-12-18T09:35:24.901Z",
    "changedAt": "2026-12-18T09:27:31.151Z"
   },
   {
@@ -114,14 +114,14 @@
    "state": "source_error",
    "error": "縣市網站無法連線：逾時 20 秒 (ETIMEDOUT)",
    "sourceErrorStreak": 2,
-   "lastSourceErrorAt": "2026-12-18T09:33:28.166Z",
+   "lastSourceErrorAt": "2026-12-18T09:35:24.901Z",
    "lastGood": {
     "state": "normal",
     "summary": "正常",
     "checkedAt": "2026-12-18T09:02:46.501Z"
    },
    "summary": "來源讀取失敗",
-   "checkedAt": "2026-12-18T09:33:28.166Z",
+   "checkedAt": "2026-12-18T09:35:24.901Z",
    "changedAt": "2026-12-18T09:27:31.151Z"
   },
   {
@@ -132,14 +132,14 @@
    "state": "source_error",
    "error": "縣市網站無法連線：逾時 20 秒 (ETIMEDOUT)",
    "sourceErrorStreak": 2,
-   "lastSourceErrorAt": "2026-12-18T09:33:28.166Z",
+   "lastSourceErrorAt": "2026-12-18T09:35:24.901Z",
    "lastGood": {
     "state": "abnormal",
     "summary": "2 筆異常：無效值",
     "checkedAt": "2026-12-18T09:02:48.367Z"
    },
    "summary": "來源讀取失敗",
-   "checkedAt": "2026-12-18T09:33:28.166Z",
+   "checkedAt": "2026-12-18T09:35:24.901Z",
    "changedAt": "2026-12-18T09:27:31.151Z"
   },
   {
@@ -150,14 +150,14 @@
    "state": "source_error",
    "error": "縣市網站無法連線：逾時 20 秒 (ETIMEDOUT)",
    "sourceErrorStreak": 2,
-   "lastSourceErrorAt": "2026-12-18T09:33:28.166Z",
+   "lastSourceErrorAt": "2026-12-18T09:35:24.901Z",
    "lastGood": {
     "state": "normal",
     "summary": "正常",
     "checkedAt": "2026-12-18T09:02:50.093Z"
    },
    "summary": "來源讀取失敗",
-   "checkedAt": "2026-12-18T09:33:28.166Z",
+   "checkedAt": "2026-12-18T09:35:24.901Z",
    "changedAt": "2026-12-18T09:27:31.151Z"
   },
   {
@@ -168,14 +168,14 @@
    "state": "source_error",
    "error": "縣市網站無法連線：逾時 20 秒 (ETIMEDOUT)",
    "sourceErrorStreak": 2,
-   "lastSourceErrorAt": "2026-12-18T09:33:28.166Z",
+   "lastSourceErrorAt": "2026-12-18T09:35:24.901Z",
    "lastGood": {
     "state": "normal",
     "summary": "正常",
     "checkedAt": "2026-12-18T09:02:53.576Z"
    },
    "summary": "來源讀取失敗",
-   "checkedAt": "2026-12-18T09:33:28.166Z",
+   "checkedAt": "2026-12-18T09:35:24.901Z",
    "changedAt": "2026-12-18T09:27:31.151Z"
   },
   {
@@ -186,14 +186,14 @@
    "state": "source_error",
    "error": "縣市網站無法連線：逾時 20 秒 (ETIMEDOUT)",
    "sourceErrorStreak": 2,
-   "lastSourceErrorAt": "2026-12-18T09:33:28.166Z",
+   "lastSourceErrorAt": "2026-12-18T09:35:24.901Z",
    "lastGood": {
     "state": "normal",
     "summary": "正常",
     "checkedAt": "2026-12-18T09:02:55.792Z"
    },
    "summary": "來源讀取失敗",
-   "checkedAt": "2026-12-18T09:33:28.166Z",
+   "checkedAt": "2026-12-18T09:35:24.901Z",
    "changedAt": "2026-12-18T09:27:31.151Z"
   },
   {
@@ -204,14 +204,14 @@
    "state": "source_error",
    "error": "縣市網站無法連線：逾時 20 秒 (ETIMEDOUT)",
    "sourceErrorStreak": 2,
-   "lastSourceErrorAt": "2026-12-18T09:33:28.166Z",
+   "lastSourceErrorAt": "2026-12-18T09:35:24.901Z",
    "lastGood": {
     "state": "normal",
     "summary": "正常",
     "checkedAt": "2026-12-18T09:02:58.019Z"
    },
    "summary": "來源讀取失敗",
-   "checkedAt": "2026-12-18T09:33:28.166Z",
+   "checkedAt": "2026-12-18T09:35:24.901Z",
    "changedAt": "2026-12-18T09:27:31.151Z"
   },
   {
@@ -222,14 +222,14 @@
    "state": "source_error",
    "error": "縣市網站無法連線：逾時 20 秒 (ETIMEDOUT)",
    "sourceErrorStreak": 2,
-   "lastSourceErrorAt": "2026-12-18T09:33:28.166Z",
+   "lastSourceErrorAt": "2026-12-18T09:35:24.901Z",
    "lastGood": {
     "state": "normal",
     "summary": "正常",
     "checkedAt": "2026-12-18T09:03:00.127Z"
    },
    "summary": "來源讀取失敗",
-   "checkedAt": "2026-12-18T09:33:28.166Z",
+   "checkedAt": "2026-12-18T09:35:24.901Z",
    "changedAt": "2026-12-18T09:27:31.151Z"
   },
   {
@@ -240,14 +240,14 @@
    "state": "source_error",
    "error": "縣市網站無法連線：逾時 20 秒 (ETIMEDOUT)",
    "sourceErrorStreak": 2,
-   "lastSourceErrorAt": "2026-12-18T09:33:28.166Z",
+   "lastSourceErrorAt": "2026-12-18T09:35:24.901Z",
    "lastGood": {
     "state": "normal",
     "summary": "正常",
     "checkedAt": "2026-12-18T09:03:02.356Z"
    },
    "summary": "來源讀取失敗",
-   "checkedAt": "2026-12-18T09:33:28.166Z",
+   "checkedAt": "2026-12-18T09:35:24.901Z",
    "changedAt": "2026-12-18T09:27:31.151Z"
   },
   {
@@ -258,14 +258,14 @@
    "state": "source_error",
    "error": "縣市網站無法連線：逾時 20 秒 (ETIMEDOUT)",
    "sourceErrorStreak": 2,
-   "lastSourceErrorAt": "2026-12-18T09:33:28.166Z",
+   "lastSourceErrorAt": "2026-12-18T09:35:24.901Z",
    "lastGood": {
     "state": "abnormal",
     "summary": "1 筆異常：無效值",
     "checkedAt": "2026-12-18T09:03:04.863Z"
    },
    "summary": "來源讀取失敗",
-   "checkedAt": "2026-12-18T09:33:28.166Z",
+   "checkedAt": "2026-12-18T09:35:24.901Z",
    "changedAt": "2026-12-18T09:27:31.151Z"
   },
   {
@@ -276,14 +276,14 @@
    "state": "source_error",
    "error": "縣市網站無法連線：逾時 20 秒 (ETIMEDOUT)",
    "sourceErrorStreak": 2,
-   "lastSourceErrorAt": "2026-12-18T09:33:28.166Z",
+   "lastSourceErrorAt": "2026-12-18T09:35:24.901Z",
    "lastGood": {
     "state": "normal",
     "summary": "正常",
     "checkedAt": "2026-12-18T09:03:06.940Z"
    },
    "summary": "來源讀取失敗",
-   "checkedAt": "2026-12-18T09:33:28.166Z",
+   "checkedAt": "2026-12-18T09:35:24.901Z",
    "changedAt": "2026-12-18T09:27:31.151Z"
   },
   {
@@ -294,14 +294,14 @@
    "state": "source_error",
    "error": "縣市網站無法連線：逾時 20 秒 (ETIMEDOUT)",
    "sourceErrorStreak": 2,
-   "lastSourceErrorAt": "2026-12-18T09:33:28.166Z",
+   "lastSourceErrorAt": "2026-12-18T09:35:24.901Z",
    "lastGood": {
     "state": "normal",
     "summary": "正常",
     "checkedAt": "2026-12-18T09:03:09.253Z"
    },
    "summary": "來源讀取失敗",
-   "checkedAt": "2026-12-18T09:33:28.166Z",
+   "checkedAt": "2026-12-18T09:35:24.901Z",
    "changedAt": "2026-12-18T09:27:31.151Z"
   },
   {
@@ -312,14 +312,14 @@
    "state": "source_error",
    "error": "縣市網站無法連線：逾時 20 秒 (ETIMEDOUT)",
    "sourceErrorStreak": 2,
-   "lastSourceErrorAt": "2026-12-18T09:33:28.166Z",
+   "lastSourceErrorAt": "2026-12-18T09:35:24.901Z",
    "lastGood": {
     "state": "normal",
     "summary": "正常",
     "checkedAt": "2026-12-18T09:03:11.480Z"
    },
    "summary": "來源讀取失敗",
-   "checkedAt": "2026-12-18T09:33:28.166Z",
+   "checkedAt": "2026-12-18T09:35:24.901Z",
    "changedAt": "2026-12-18T09:27:31.151Z"
   },
   {
@@ -330,14 +330,14 @@
    "state": "source_error",
    "error": "縣市網站無法連線：逾時 20 秒 (ETIMEDOUT)",
    "sourceErrorStreak": 2,
-   "lastSourceErrorAt": "2026-12-18T09:33:28.166Z",
+   "lastSourceErrorAt": "2026-12-18T09:35:24.901Z",
    "lastGood": {
     "state": "abnormal",
     "summary": "1 筆異常：超限值",
     "checkedAt": "2026-12-18T09:03:13.569Z"
    },
    "summary": "來源讀取失敗",
-   "checkedAt": "2026-12-18T09:33:28.166Z",
+   "checkedAt": "2026-12-18T09:35:24.901Z",
    "changedAt": "2026-12-18T09:27:31.151Z"
   },
   {
@@ -348,14 +348,14 @@
    "state": "source_error",
    "error": "縣市網站無法連線：逾時 20 秒 (ETIMEDOUT)",
    "sourceErrorStreak": 2,
-   "lastSourceErrorAt": "2026-12-18T09:33:28.166Z",
+   "lastSourceErrorAt": "2026-12-18T09:35:24.901Z",
    "lastGood": {
     "state": "abnormal",
     "summary": "1 筆異常：無效值",
     "checkedAt": "2026-12-18T09:03:15.600Z"
    },
    "summary": "來源讀取失敗",
-   "checkedAt": "2026-12-18T09:33:28.166Z",
+   "checkedAt": "2026-12-18T09:35:24.901Z",
    "changedAt": "2026-12-18T09:27:31.151Z"
   },
   {
@@ -366,14 +366,14 @@
    "state": "source_error",
    "error": "縣市網站無法連線：逾時 20 秒 (ETIMEDOUT)",
    "sourceErrorStreak": 2,
-   "lastSourceErrorAt": "2026-12-18T09:33:28.166Z",
+   "lastSourceErrorAt": "2026-12-18T09:35:24.901Z",
    "lastGood": {
     "state": "normal",
     "summary": "正常",
     "checkedAt": "2026-12-18T09:03:17.485Z"
    },
    "summary": "來源讀取失敗",
-   "checkedAt": "2026-12-18T09:33:28.166Z",
+   "checkedAt": "2026-12-18T09:35:24.901Z",
    "changedAt": "2026-12-18T09:27:31.151Z"
   },
   {
@@ -384,14 +384,14 @@
    "state": "source_error",
    "error": "縣市網站無法連線：逾時 20 秒 (ETIMEDOUT)",
    "sourceErrorStreak": 2,
-   "lastSourceErrorAt": "2026-12-18T09:33:28.166Z",
+   "lastSourceErrorAt": "2026-12-18T09:35:24.901Z",
    "lastGood": {
     "state": "normal",
     "summary": "正常",
     "checkedAt": "2026-12-18T09:03:19.321Z"
    },
    "summary": "來源讀取失敗",
-   "checkedAt": "2026-12-18T09:33:28.166Z",
+   "checkedAt": "2026-12-18T09:35:24.901Z",
    "changedAt": "2026-12-18T09:27:31.151Z"
   },
   {
@@ -402,14 +402,14 @@
    "state": "source_error",
    "error": "縣市網站無法連線：逾時 20 秒 (ETIMEDOUT)",
    "sourceErrorStreak": 2,
-   "lastSourceErrorAt": "2026-12-18T09:33:28.166Z",
+   "lastSourceErrorAt": "2026-12-18T09:35:24.901Z",
    "lastGood": {
     "state": "abnormal",
     "summary": "12 筆異常：超限值",
     "checkedAt": "2026-12-18T09:03:40.796Z"
    },
    "summary": "來源讀取失敗",
-   "checkedAt": "2026-12-18T09:33:28.166Z",
+   "checkedAt": "2026-12-18T09:35:24.901Z",
    "changedAt": "2026-12-18T09:27:31.151Z"
   },
   {
@@ -420,14 +420,14 @@
    "state": "source_error",
    "error": "縣市網站無法連線：逾時 20 秒 (ETIMEDOUT)",
    "sourceErrorStreak": 2,
-   "lastSourceErrorAt": "2026-12-18T09:33:28.166Z",
+   "lastSourceErrorAt": "2026-12-18T09:35:24.901Z",
    "lastGood": {
     "state": "normal",
     "summary": "正常",
     "checkedAt": "2026-12-18T09:03:42.833Z"
    },
    "summary": "來源讀取失敗",
-   "checkedAt": "2026-12-18T09:33:28.166Z",
+   "checkedAt": "2026-12-18T09:35:24.901Z",
    "changedAt": "2026-12-18T09:27:31.151Z"
   },
   {
@@ -438,14 +438,14 @@
    "state": "source_error",
    "error": "縣市網站無法連線：逾時 20 秒 (ETIMEDOUT)",
    "sourceErrorStreak": 2,
-   "lastSourceErrorAt": "2026-12-18T09:33:28.166Z",
+   "lastSourceErrorAt": "2026-12-18T09:35:24.901Z",
    "lastGood": {
     "state": "normal",
     "summary": "正常",
     "checkedAt": "2026-12-18T09:03:44.864Z"
    },
    "summary": "來源讀取失敗",
-   "checkedAt": "2026-12-18T09:33:28.166Z",
+   "checkedAt": "2026-12-18T09:35:24.901Z",
    "changedAt": "2026-12-18T09:27:31.151Z"
   },
   {
@@ -456,14 +456,14 @@
    "state": "source_error",
    "error": "縣市網站無法連線：逾時 20 秒 (ETIMEDOUT)",
    "sourceErrorStreak": 2,
-   "lastSourceErrorAt": "2026-12-18T09:33:28.166Z",
+   "lastSourceErrorAt": "2026-12-18T09:35:24.901Z",
    "lastGood": {
     "state": "normal",
     "summary": "正常",
     "checkedAt": "2026-12-18T09:03:46.883Z"
    },
    "summary": "來源讀取失敗",
-   "checkedAt": "2026-12-18T09:33:28.166Z",
+   "checkedAt": "2026-12-18T09:35:24.901Z",
    "changedAt": "2026-12-18T09:27:31.151Z"
   },
   {
@@ -474,14 +474,14 @@
    "state": "source_error",
    "error": "縣市網站無法連線：逾時 20 秒 (ETIMEDOUT)",
    "sourceErrorStreak": 2,
-   "lastSourceErrorAt": "2026-12-18T09:33:28.166Z",
+   "lastSourceErrorAt": "2026-12-18T09:35:24.901Z",
    "lastGood": {
     "state": "normal",
     "summary": "正常",
     "checkedAt": "2026-12-18T09:03:49.101Z"
    },
    "summary": "來源讀取失敗",
-   "checkedAt": "2026-12-18T09:33:28.166Z",
+   "checkedAt": "2026-12-18T09:35:24.901Z",
    "changedAt": "2026-12-18T09:27:31.151Z"
   },
   {
@@ -492,14 +492,14 @@
    "state": "source_error",
    "error": "縣市網站無法連線：逾時 20 秒 (ETIMEDOUT)",
    "sourceErrorStreak": 2,
-   "lastSourceErrorAt": "2026-12-18T09:33:28.166Z",
+   "lastSourceErrorAt": "2026-12-18T09:35:24.901Z",
    "lastGood": {
     "state": "abnormal",
     "summary": "22 筆異常：超限值、無效值",
     "checkedAt": "2026-12-18T09:04:02.424Z"
    },
    "summary": "來源讀取失敗",
-   "checkedAt": "2026-12-18T09:33:28.166Z",
+   "checkedAt": "2026-12-18T09:35:24.901Z",
    "changedAt": "2026-12-18T09:27:31.151Z"
   },
   {
@@ -510,14 +510,14 @@
    "state": "source_error",
    "error": "縣市網站無法連線：逾時 20 秒 (ETIMEDOUT)",
    "sourceErrorStreak": 2,
-   "lastSourceErrorAt": "2026-12-18T09:33:28.166Z",
+   "lastSourceErrorAt": "2026-12-18T09:35:24.901Z",
    "lastGood": {
     "state": "abnormal",
     "summary": "1 筆異常：超限值",
     "checkedAt": "2026-12-18T09:04:11.128Z"
    },
    "summary": "來源讀取失敗",
-   "checkedAt": "2026-12-18T09:33:28.166Z",
+   "checkedAt": "2026-12-18T09:35:24.901Z",
    "changedAt": "2026-12-18T09:27:31.151Z"
   },
   {
@@ -528,14 +528,14 @@
    "state": "source_error",
    "error": "縣市網站無法連線：逾時 20 秒 (ETIMEDOUT)",
    "sourceErrorStreak": 2,
-   "lastSourceErrorAt": "2026-12-18T09:33:28.166Z",
+   "lastSourceErrorAt": "2026-12-18T09:35:24.901Z",
    "lastGood": {
     "state": "normal",
     "summary": "正常",
     "checkedAt": "2026-12-18T09:04:16.736Z"
    },
    "summary": "來源讀取失敗",
-   "checkedAt": "2026-12-18T09:33:28.166Z",
+   "checkedAt": "2026-12-18T09:35:24.901Z",
    "changedAt": "2026-12-18T09:27:31.151Z"
   },
   {
@@ -546,14 +546,14 @@
    "state": "source_error",
    "error": "縣市網站無法連線：逾時 20 秒 (ETIMEDOUT)",
    "sourceErrorStreak": 2,
-   "lastSourceErrorAt": "2026-12-18T09:33:28.166Z",
+   "lastSourceErrorAt": "2026-12-18T09:35:24.901Z",
    "lastGood": {
     "state": "abnormal",
     "summary": "1 筆異常：超限值",
     "checkedAt": "2026-12-18T09:04:20.183Z"
    },
    "summary": "來源讀取失敗",
-   "checkedAt": "2026-12-18T09:33:28.166Z",
+   "checkedAt": "2026-12-18T09:35:24.901Z",
    "changedAt": "2026-12-18T09:27:31.151Z"
   },
   {
@@ -564,14 +564,14 @@
    "state": "source_error",
    "error": "縣市網站無法連線：逾時 20 秒 (ETIMEDOUT)",
    "sourceErrorStreak": 2,
-   "lastSourceErrorAt": "2026-12-18T09:33:28.166Z",
+   "lastSourceErrorAt": "2026-12-18T09:35:24.901Z",
    "lastGood": {
     "state": "normal",
     "summary": "正常",
     "checkedAt": "2026-12-18T09:04:22.200Z"
    },
    "summary": "來源讀取失敗",
-   "checkedAt": "2026-12-18T09:33:28.166Z",
+   "checkedAt": "2026-12-18T09:35:24.901Z",
    "changedAt": "2026-12-18T09:27:31.151Z"
   },
   {
@@ -582,14 +582,14 @@
    "state": "source_error",
    "error": "縣市網站無法連線：逾時 20 秒 (ETIMEDOUT)",
    "sourceErrorStreak": 2,
-   "lastSourceErrorAt": "2026-12-18T09:33:28.166Z",
+   "lastSourceErrorAt": "2026-12-18T09:35:24.901Z",
    "lastGood": {
     "state": "abnormal",
     "summary": "3 筆異常：超限值",
     "checkedAt": "2026-12-18T09:04:25.451Z"
    },
    "summary": "來源讀取失敗",
-   "checkedAt": "2026-12-18T09:33:28.166Z",
+   "checkedAt": "2026-12-18T09:35:24.901Z",
    "changedAt": "2026-12-18T09:27:31.151Z"
   },
   {
@@ -600,14 +600,14 @@
    "state": "source_error",
    "error": "縣市網站無法連線：逾時 20 秒 (ETIMEDOUT)",
    "sourceErrorStreak": 2,
-   "lastSourceErrorAt": "2026-12-18T09:33:28.166Z",
+   "lastSourceErrorAt": "2026-12-18T09:35:24.901Z",
    "lastGood": {
     "state": "normal",
     "summary": "正常",
     "checkedAt": "2026-12-18T09:04:27.675Z"
    },
    "summary": "來源讀取失敗",
-   "checkedAt": "2026-12-18T09:33:28.166Z",
+   "checkedAt": "2026-12-18T09:35:24.901Z",
    "changedAt": "2026-12-18T09:27:31.151Z"
   },
   {
@@ -618,14 +618,14 @@
    "state": "source_error",
    "error": "縣市網站無法連線：逾時 20 秒 (ETIMEDOUT)",
    "sourceErrorStreak": 2,
-   "lastSourceErrorAt": "2026-12-18T09:33:28.166Z",
+   "lastSourceErrorAt": "2026-12-18T09:35:24.901Z",
    "lastGood": {
     "state": "normal",
     "summary": "正常",
     "checkedAt": "2026-12-18T09:04:29.401Z"
    },
    "summary": "來源讀取失敗",
-   "checkedAt": "2026-12-18T09:33:28.166Z",
+   "checkedAt": "2026-12-18T09:35:24.901Z",
    "changedAt": "2026-12-18T09:27:31.151Z"
   },
   {
@@ -639,7 +639,7 @@
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-18T09:32:04.604Z",
+   "checkedAt": "2026-12-18T09:34:01.753Z",
    "changedAt": "2026-12-14T19:30:16.352Z"
   },
   {
@@ -653,7 +653,7 @@
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-18T09:32:05.396Z",
+   "checkedAt": "2026-12-18T09:34:02.530Z",
    "changedAt": "2026-12-14T19:30:17.221Z"
   },
   {
@@ -752,7 +752,7 @@
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "6 筆異常：超限值",
-   "checkedAt": "2026-12-18T09:32:08.966Z",
+   "checkedAt": "2026-12-18T09:34:06.026Z",
    "changedAt": "2026-12-18T07:32:13.387Z"
   },
   {
@@ -766,7 +766,7 @@
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-18T09:32:09.747Z",
+   "checkedAt": "2026-12-18T09:34:06.797Z",
    "changedAt": "2026-12-14T19:30:22.150Z"
   },
   {
@@ -780,7 +780,7 @@
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-18T09:32:10.524Z",
+   "checkedAt": "2026-12-18T09:34:07.576Z",
    "changedAt": "2026-12-14T19:30:22.989Z"
   },
   {
@@ -794,7 +794,7 @@
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-18T09:32:11.296Z",
+   "checkedAt": "2026-12-18T09:34:08.330Z",
    "changedAt": "2026-12-14T19:30:23.851Z"
   },
   {
@@ -803,12 +803,12 @@
    "company": "連成預拌水泥工業有限公司",
    "details": [],
    "rowCount": 4,
-   "lastDataAt": "2026-12-18T09:20:00.000Z",
+   "lastDataAt": "2026-12-18T09:25:00.000Z",
    "maxDelayMinutes": 0,
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-18T09:32:12.070Z",
+   "checkedAt": "2026-12-18T09:34:09.099Z",
    "changedAt": "2026-12-14T19:30:24.715Z"
   },
   {
@@ -822,7 +822,7 @@
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-18T09:32:15.676Z",
+   "checkedAt": "2026-12-18T09:34:14.380Z",
    "changedAt": "2026-12-18T07:32:20.080Z"
   },
   {
@@ -836,7 +836,7 @@
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-18T09:32:16.446Z",
+   "checkedAt": "2026-12-18T09:34:15.150Z",
    "changedAt": "2026-12-14T19:30:29.375Z"
   },
   {
@@ -850,7 +850,7 @@
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-18T09:32:05.084Z",
+   "checkedAt": "2026-12-18T09:34:01.860Z",
    "changedAt": "2026-12-17T00:33:36.392Z"
   },
   {
@@ -864,7 +864,7 @@
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-18T09:32:04.719Z",
+   "checkedAt": "2026-12-18T09:34:02.069Z",
    "changedAt": "2026-12-14T19:30:16.537Z"
   },
   {
@@ -1005,7 +1005,7 @@
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "9 筆異常：超限值",
-   "checkedAt": "2026-12-18T09:32:07.172Z",
+   "checkedAt": "2026-12-18T09:34:04.549Z",
    "changedAt": "2026-12-18T08:02:03.663Z"
   },
   {
@@ -1017,8 +1017,8 @@
      "location": "T01-11處理單元(出流口)",
      "item": "水溫",
      "date": "1151218",
-     "time": "1720",
-     "value": "29.22",
+     "time": "1725",
+     "value": "29.10",
      "standard": "----",
      "unit": "℃",
      "status": "超限值",
@@ -1029,12 +1029,12 @@
     }
    ],
    "rowCount": 4,
-   "lastDataAt": "2026-12-18T09:20:00.000Z",
+   "lastDataAt": "2026-12-18T09:25:00.000Z",
    "maxDelayMinutes": 0,
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "1 筆異常：超限值",
-   "checkedAt": "2026-12-18T09:32:07.935Z",
+   "checkedAt": "2026-12-18T09:34:05.308Z",
    "changedAt": "2026-12-14T19:30:20.063Z"
   }
  ]
