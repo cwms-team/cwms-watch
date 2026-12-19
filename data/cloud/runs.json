@@ -1,6 +1,19 @@
 [
  {
   "source": "cloud",
+  "at": "2026-12-19T02:29:42.029Z",
+  "trigger": "auto",
+  "durationMs": 98035,
+  "watched": 45,
+  "abnormal": 14,
+  "delayed": 0,
+  "noData": 0,
+  "sourceError": 0,
+  "notify": 0,
+  "discordSent": 0
+ },
+ {
+  "source": "cloud",
   "at": "2026-12-19T01:59:39.177Z",
   "trigger": "auto",
   "durationMs": 94850,
@@ -1226,19 +1239,6 @@
   "at": "2026-12-17T07:50:43.376Z",
   "trigger": "auto",
   "durationMs": 59894,
-  "watched": 45,
-  "abnormal": 15,
-  "delayed": 1,
-  "noData": 0,
-  "sourceError": 0,
-  "notify": 1,
-  "discordSent": 0
- },
- {
-  "source": "cloud",
-  "at": "2026-12-17T07:44:51.385Z",
-  "trigger": "schedule",
-  "durationMs": 61903,
   "watched": 45,
   "abnormal": 15,
   "delayed": 1,
