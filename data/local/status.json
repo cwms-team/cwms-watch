@@ -1,16 +1,16 @@
 {
  "source": "local",
- "checkedAt": "2026-12-26T07:10:09.265Z",
+ "checkedAt": "2026-12-26T07:39:54.294Z",
  "trigger": "auto",
- "durationMs": 44572,
+ "durationMs": 29682,
  "delayMinutes": 180,
  "discordConfigured": true,
  "totals": {
   "watched": 30,
-  "abnormal": 0,
+  "abnormal": 11,
   "delayed": 0,
-  "noData": 0,
-  "sourceError": 30,
+  "noData": 4,
+  "sourceError": 0,
   "notify": 4
  },
  "regions": [
@@ -18,8 +18,8 @@
    "key": "changhua",
    "name": "彰化",
    "sourceUrl": "https://cwms-n.chepb.gov.tw/PUBLIC/RealTime/Get_AVGR.aspx",
-   "available": false,
-   "error": "逾時 20 秒 (ETIMEDOUT)",
+   "available": true,
+   "error": null,
    "operatorCount": 132,
    "watchedCount": 30
   }
@@ -30,540 +30,629 @@
    "cno": "N07A8534",
    "company": "賀山興業有限公司",
    "details": [],
-   "state": "source_error",
-   "error": "縣市網站無法連線：逾時 20 秒 (ETIMEDOUT)",
-   "sourceErrorStreak": 1,
-   "lastSourceErrorAt": "2026-12-26T07:10:09.243Z",
-   "lastGood": {
-    "state": "normal",
-    "summary": "正常",
-    "checkedAt": "2026-12-26T06:39:58.590Z"
-   },
-   "summary": "來源讀取失敗",
-   "checkedAt": "2026-12-26T07:10:09.244Z",
-   "changedAt": "2026-12-26T07:10:09.244Z"
+   "rowCount": 7,
+   "lastDataAt": "2026-12-26T06:55:00.000Z",
+   "maxDelayMinutes": 0,
+   "state": "normal",
+   "sourceErrorStreak": 0,
+   "summary": "正常",
+   "checkedAt": "2026-12-26T07:39:25.501Z",
+   "changedAt": "2026-12-26T07:39:25.501Z"
   },
   {
    "region": "changhua",
    "cno": "N08A5010",
    "company": "榮樹實業股份有限公司三廠",
    "details": [],
-   "state": "source_error",
-   "error": "縣市網站無法連線：逾時 20 秒 (ETIMEDOUT)",
-   "sourceErrorStreak": 1,
-   "lastSourceErrorAt": "2026-12-26T07:10:09.244Z",
-   "lastGood": {
-    "state": "normal",
-    "summary": "正常",
-    "checkedAt": "2026-12-26T06:39:59.304Z"
-   },
-   "summary": "來源讀取失敗",
-   "checkedAt": "2026-12-26T07:10:09.244Z",
-   "changedAt": "2026-12-26T07:10:09.244Z"
+   "rowCount": 8,
+   "lastDataAt": "2026-12-26T06:55:00.000Z",
+   "maxDelayMinutes": 0,
+   "state": "normal",
+   "sourceErrorStreak": 0,
+   "summary": "正常",
+   "checkedAt": "2026-12-26T07:39:26.074Z",
+   "changedAt": "2026-12-26T07:39:26.074Z"
   },
   {
    "region": "changhua",
    "cno": "N0912894",
    "company": "展興企業社",
-   "details": [],
-   "state": "source_error",
-   "error": "縣市網站無法連線：逾時 20 秒 (ETIMEDOUT)",
-   "sourceErrorStreak": 1,
-   "lastSourceErrorAt": "2026-12-26T07:10:09.244Z",
-   "lastGood": {
-    "state": "normal",
-    "summary": "正常",
-    "checkedAt": "2026-12-26T06:39:59.891Z"
-   },
-   "summary": "來源讀取失敗",
-   "checkedAt": "2026-12-26T07:10:09.244Z",
-   "changedAt": "2026-12-26T07:10:09.244Z"
+   "details": [
+    {
+     "location": "D01   放流口",
+     "item": "氫離子濃度指數",
+     "date": "1151226",
+     "time": "1455",
+     "value": "9.00",
+     "standard": "6~9",
+     "unit": "",
+     "status": "超限值",
+     "type": "事業",
+     "illegal": "否",
+     "delayed": false,
+     "notify": false
+    }
+   ],
+   "rowCount": 8,
+   "lastDataAt": "2026-12-26T06:55:00.000Z",
+   "maxDelayMinutes": 0,
+   "state": "abnormal",
+   "sourceErrorStreak": 0,
+   "summary": "1 筆異常：超限值",
+   "checkedAt": "2026-12-26T07:39:26.803Z",
+   "changedAt": "2026-12-26T07:39:26.803Z"
   },
   {
    "region": "changhua",
    "cno": "N09A2774",
    "company": "昌暉五金企業有限公司二廠",
    "details": [],
-   "state": "source_error",
-   "error": "縣市網站無法連線：逾時 20 秒 (ETIMEDOUT)",
-   "sourceErrorStreak": 1,
-   "lastSourceErrorAt": "2026-12-26T07:10:09.244Z",
-   "lastGood": {
-    "state": "no_data",
-    "summary": "No data（查無監測資料）",
-    "checkedAt": "2026-12-26T06:40:00.364Z"
-   },
-   "summary": "來源讀取失敗",
-   "checkedAt": "2026-12-26T07:10:09.244Z",
-   "changedAt": "2026-12-26T07:10:09.244Z"
+   "state": "no_data",
+   "sourceErrorStreak": 0,
+   "summary": "No data（查無監測資料）",
+   "checkedAt": "2026-12-26T07:39:27.478Z",
+   "changedAt": "2026-12-26T07:39:27.478Z"
   },
   {
    "region": "changhua",
    "cno": "N1007150",
    "company": "岱屴鑫企業有限公司",
    "details": [],
-   "state": "source_error",
-   "error": "縣市網站無法連線：逾時 20 秒 (ETIMEDOUT)",
-   "sourceErrorStreak": 1,
-   "lastSourceErrorAt": "2026-12-26T07:10:09.244Z",
-   "lastGood": {
-    "state": "no_data",
-    "summary": "No data（查無監測資料）",
-    "checkedAt": "2026-12-26T06:40:01.073Z"
-   },
-   "summary": "來源讀取失敗",
-   "checkedAt": "2026-12-26T07:10:09.244Z",
-   "changedAt": "2026-12-26T07:10:09.244Z"
+   "state": "no_data",
+   "sourceErrorStreak": 0,
+   "summary": "No data（查無監測資料）",
+   "checkedAt": "2026-12-26T07:39:28.040Z",
+   "changedAt": "2026-12-26T07:39:28.040Z"
   },
   {
    "region": "changhua",
    "cno": "N1008371",
    "company": "源大興業有限公司",
    "details": [],
-   "state": "source_error",
-   "error": "縣市網站無法連線：逾時 20 秒 (ETIMEDOUT)",
-   "sourceErrorStreak": 1,
-   "lastSourceErrorAt": "2026-12-26T07:10:09.244Z",
-   "lastGood": {
-    "state": "normal",
-    "summary": "正常",
-    "checkedAt": "2026-12-26T06:40:01.874Z"
-   },
-   "summary": "來源讀取失敗",
-   "checkedAt": "2026-12-26T07:10:09.244Z",
-   "changedAt": "2026-12-26T07:10:09.244Z"
+   "rowCount": 5,
+   "lastDataAt": "2026-12-26T06:55:00.000Z",
+   "maxDelayMinutes": 0,
+   "state": "normal",
+   "sourceErrorStreak": 0,
+   "summary": "正常",
+   "checkedAt": "2026-12-26T07:39:28.592Z",
+   "changedAt": "2026-12-26T07:39:28.592Z"
   },
   {
    "region": "changhua",
    "cno": "N1207061",
    "company": "達富興業有限公司",
    "details": [],
-   "state": "source_error",
-   "error": "縣市網站無法連線：逾時 20 秒 (ETIMEDOUT)",
-   "sourceErrorStreak": 1,
-   "lastSourceErrorAt": "2026-12-26T07:10:09.244Z",
-   "lastGood": {
-    "state": "normal",
-    "summary": "正常",
-    "checkedAt": "2026-12-26T06:40:03.102Z"
-   },
-   "summary": "來源讀取失敗",
-   "checkedAt": "2026-12-26T07:10:09.244Z",
-   "changedAt": "2026-12-26T07:10:09.244Z"
+   "rowCount": 8,
+   "lastDataAt": "2026-12-26T06:55:00.000Z",
+   "maxDelayMinutes": 0,
+   "state": "normal",
+   "sourceErrorStreak": 0,
+   "summary": "正常",
+   "checkedAt": "2026-12-26T07:39:29.144Z",
+   "changedAt": "2026-12-26T07:39:29.144Z"
   },
   {
    "region": "changhua",
    "cno": "N1500021",
    "company": "群天企業有限公司",
    "details": [],
-   "state": "source_error",
-   "error": "縣市網站無法連線：逾時 20 秒 (ETIMEDOUT)",
-   "sourceErrorStreak": 1,
-   "lastSourceErrorAt": "2026-12-26T07:10:09.244Z",
-   "lastGood": {
-    "state": "normal",
-    "summary": "正常",
-    "checkedAt": "2026-12-26T06:40:03.807Z"
-   },
-   "summary": "來源讀取失敗",
-   "checkedAt": "2026-12-26T07:10:09.244Z",
-   "changedAt": "2026-12-26T07:10:09.244Z"
+   "rowCount": 8,
+   "lastDataAt": "2026-12-26T06:55:00.000Z",
+   "maxDelayMinutes": 0,
+   "state": "normal",
+   "sourceErrorStreak": 0,
+   "summary": "正常",
+   "checkedAt": "2026-12-26T07:39:29.697Z",
+   "changedAt": "2026-12-26T07:39:29.697Z"
   },
   {
    "region": "changhua",
    "cno": "N1607285",
    "company": "順美織帶有限公司",
    "details": [],
-   "state": "source_error",
-   "error": "縣市網站無法連線：逾時 20 秒 (ETIMEDOUT)",
-   "sourceErrorStreak": 1,
-   "lastSourceErrorAt": "2026-12-26T07:10:09.244Z",
-   "lastGood": {
-    "state": "no_data",
-    "summary": "No data（查無監測資料）",
-    "checkedAt": "2026-12-26T06:40:04.363Z"
-   },
-   "summary": "來源讀取失敗",
-   "checkedAt": "2026-12-26T07:10:09.244Z",
-   "changedAt": "2026-12-26T07:10:09.244Z"
+   "state": "no_data",
+   "sourceErrorStreak": 0,
+   "summary": "No data（查無監測資料）",
+   "checkedAt": "2026-12-26T07:39:30.201Z",
+   "changedAt": "2026-12-26T07:39:30.201Z"
   },
   {
    "region": "changhua",
    "cno": "N1703719",
    "company": "春天種牛畜牧場",
    "details": [],
-   "state": "source_error",
-   "error": "縣市網站無法連線：逾時 20 秒 (ETIMEDOUT)",
-   "sourceErrorStreak": 1,
-   "lastSourceErrorAt": "2026-12-26T07:10:09.244Z",
-   "lastGood": {
-    "state": "normal",
-    "summary": "正常",
-    "checkedAt": "2026-12-26T06:40:05.836Z"
-   },
-   "summary": "來源讀取失敗",
-   "checkedAt": "2026-12-26T07:10:09.244Z",
-   "changedAt": "2026-12-26T07:10:09.244Z"
+   "rowCount": 34,
+   "lastDataAt": "2026-12-26T06:55:00.000Z",
+   "maxDelayMinutes": 0,
+   "state": "normal",
+   "sourceErrorStreak": 0,
+   "summary": "正常",
+   "checkedAt": "2026-12-26T07:39:31.615Z",
+   "changedAt": "2026-12-26T07:39:31.615Z"
   },
   {
    "region": "changhua",
    "cno": "N1706390",
    "company": "粘金治畜牧場",
    "details": [],
-   "state": "source_error",
-   "error": "縣市網站無法連線：逾時 20 秒 (ETIMEDOUT)",
-   "sourceErrorStreak": 1,
-   "lastSourceErrorAt": "2026-12-26T07:10:09.244Z",
-   "lastGood": {
-    "state": "normal",
-    "summary": "正常",
-    "checkedAt": "2026-12-26T06:40:07.220Z"
-   },
-   "summary": "來源讀取失敗",
-   "checkedAt": "2026-12-26T07:10:09.244Z",
-   "changedAt": "2026-12-26T07:10:09.244Z"
+   "rowCount": 31,
+   "lastDataAt": "2026-12-26T07:00:00.000Z",
+   "maxDelayMinutes": 0,
+   "state": "normal",
+   "sourceErrorStreak": 0,
+   "summary": "正常",
+   "checkedAt": "2026-12-26T07:39:33.563Z",
+   "changedAt": "2026-12-26T07:39:33.563Z"
   },
   {
    "region": "changhua",
    "cno": "N1706407",
    "company": "林樹枝種牛畜牧場",
-   "details": [],
-   "state": "source_error",
-   "error": "縣市網站無法連線：逾時 20 秒 (ETIMEDOUT)",
-   "sourceErrorStreak": 1,
-   "lastSourceErrorAt": "2026-12-26T07:10:09.244Z",
-   "lastGood": {
-    "state": "abnormal",
-    "summary": "2 筆異常：超限值",
-    "checkedAt": "2026-12-26T06:40:08.981Z"
-   },
-   "summary": "來源讀取失敗",
-   "checkedAt": "2026-12-26T07:10:09.244Z",
-   "changedAt": "2026-12-26T07:10:09.244Z"
+   "details": [
+    {
+     "location": "A01-21活性污泥池6",
+     "item": "氫離子濃度指數",
+     "date": "1151226",
+     "time": "1455",
+     "value": "0.483",
+     "standard": "----",
+     "unit": "",
+     "status": "超限值",
+     "type": "事業",
+     "illegal": "是",
+     "delayed": false,
+     "notify": false
+    },
+    {
+     "location": "D01   放流口",
+     "item": "水溫",
+     "date": "1151226",
+     "time": "1455",
+     "value": "11.131",
+     "standard": "35℃以下(10~4月)38℃以下(5~9月)海放42℃以下",
+     "unit": "℃",
+     "status": "超限值",
+     "type": "事業",
+     "illegal": "是",
+     "delayed": false,
+     "notify": false
+    }
+   ],
+   "rowCount": 41,
+   "lastDataAt": "2026-12-26T06:55:00.000Z",
+   "maxDelayMinutes": 0,
+   "state": "abnormal",
+   "sourceErrorStreak": 0,
+   "summary": "2 筆異常：超限值",
+   "checkedAt": "2026-12-26T07:39:36.510Z",
+   "changedAt": "2026-12-26T07:39:36.510Z"
   },
   {
    "region": "changhua",
    "cno": "N1706461",
    "company": "玴捷工業有限公司",
-   "details": [],
-   "state": "source_error",
-   "error": "縣市網站無法連線：逾時 20 秒 (ETIMEDOUT)",
-   "sourceErrorStreak": 1,
-   "lastSourceErrorAt": "2026-12-26T07:10:09.244Z",
-   "lastGood": {
-    "state": "abnormal",
-    "summary": "1 筆異常：超限值",
-    "checkedAt": "2026-12-26T06:40:09.665Z"
-   },
-   "summary": "來源讀取失敗",
-   "checkedAt": "2026-12-26T07:10:09.244Z",
-   "changedAt": "2026-12-26T07:10:09.244Z"
+   "details": [
+    {
+     "location": "A01-10T01-10濾桶出流/回收水",
+     "item": "水溫",
+     "date": "1151226",
+     "time": "1500",
+     "value": "17.00",
+     "standard": "----",
+     "unit": "℃",
+     "status": "超限值",
+     "type": "事業",
+     "illegal": "否",
+     "delayed": false,
+     "notify": false
+    }
+   ],
+   "rowCount": 10,
+   "lastDataAt": "2026-12-26T07:00:00.000Z",
+   "maxDelayMinutes": 0,
+   "state": "abnormal",
+   "sourceErrorStreak": 0,
+   "summary": "1 筆異常：超限值",
+   "checkedAt": "2026-12-26T07:39:37.101Z",
+   "changedAt": "2026-12-26T07:39:37.101Z"
   },
   {
    "region": "changhua",
    "cno": "N1708401",
    "company": "品質種牛畜牧場",
-   "details": [],
-   "state": "source_error",
-   "error": "縣市網站無法連線：逾時 20 秒 (ETIMEDOUT)",
-   "sourceErrorStreak": 1,
-   "lastSourceErrorAt": "2026-12-26T07:10:09.244Z",
-   "lastGood": {
-    "state": "abnormal",
-    "summary": "1 筆異常：超限值",
-    "checkedAt": "2026-12-26T06:40:11.506Z"
-   },
-   "summary": "來源讀取失敗",
-   "checkedAt": "2026-12-26T07:10:09.244Z",
-   "changedAt": "2026-12-26T07:10:09.244Z"
+   "details": [
+    {
+     "location": "B01-15生物沉澱槽",
+     "item": "氫離子濃度指數",
+     "date": "1151226",
+     "time": "1455",
+     "value": "4.341",
+     "standard": "----",
+     "unit": "",
+     "status": "超限值",
+     "type": "事業",
+     "illegal": "是",
+     "delayed": false,
+     "notify": false
+    }
+   ],
+   "rowCount": 47,
+   "lastDataAt": "2026-12-26T06:55:00.000Z",
+   "maxDelayMinutes": 0,
+   "state": "abnormal",
+   "sourceErrorStreak": 0,
+   "summary": "1 筆異常：超限值",
+   "checkedAt": "2026-12-26T07:39:38.951Z",
+   "changedAt": "2026-12-26T07:39:38.951Z"
   },
   {
    "region": "changhua",
    "cno": "N1708625",
    "company": "豐樂種牛畜牧場二場",
-   "details": [],
-   "state": "source_error",
-   "error": "縣市網站無法連線：逾時 20 秒 (ETIMEDOUT)",
-   "sourceErrorStreak": 1,
-   "lastSourceErrorAt": "2026-12-26T07:10:09.244Z",
-   "lastGood": {
-    "state": "abnormal",
-    "summary": "1 筆異常：超限值",
-    "checkedAt": "2026-12-26T06:40:13.373Z"
-   },
-   "summary": "來源讀取失敗",
-   "checkedAt": "2026-12-26T07:10:09.244Z",
-   "changedAt": "2026-12-26T07:10:09.244Z"
+   "details": [
+    {
+     "location": "A01-04初級沉澱池3",
+     "item": "氫離子濃度指數",
+     "date": "1151226",
+     "time": "1455",
+     "value": "3.955",
+     "standard": "----",
+     "unit": "",
+     "status": "超限值",
+     "type": "事業",
+     "illegal": "是",
+     "delayed": false,
+     "notify": false
+    }
+   ],
+   "rowCount": 50,
+   "lastDataAt": "2026-12-26T06:55:00.000Z",
+   "maxDelayMinutes": 0,
+   "state": "abnormal",
+   "sourceErrorStreak": 0,
+   "summary": "1 筆異常：超限值",
+   "checkedAt": "2026-12-26T07:39:40.881Z",
+   "changedAt": "2026-12-26T07:39:40.881Z"
   },
   {
    "region": "changhua",
    "cno": "N1708965",
    "company": "恆欣預拌混凝土有限公司",
    "details": [],
-   "state": "source_error",
-   "error": "縣市網站無法連線：逾時 20 秒 (ETIMEDOUT)",
-   "sourceErrorStreak": 1,
-   "lastSourceErrorAt": "2026-12-26T07:10:09.244Z",
-   "lastGood": {
-    "state": "normal",
-    "summary": "正常",
-    "checkedAt": "2026-12-26T06:40:13.975Z"
-   },
-   "summary": "來源讀取失敗",
-   "checkedAt": "2026-12-26T07:10:09.244Z",
-   "changedAt": "2026-12-26T07:10:09.244Z"
+   "rowCount": 9,
+   "lastDataAt": "2026-12-26T06:55:00.000Z",
+   "maxDelayMinutes": 0,
+   "state": "normal",
+   "sourceErrorStreak": 0,
+   "summary": "正常",
+   "checkedAt": "2026-12-26T07:39:41.467Z",
+   "changedAt": "2026-12-26T07:39:41.467Z"
   },
   {
    "region": "changhua",
    "cno": "N17A0049",
    "company": "鴻勁富企業社",
-   "details": [],
-   "state": "source_error",
-   "error": "縣市網站無法連線：逾時 20 秒 (ETIMEDOUT)",
-   "sourceErrorStreak": 1,
-   "lastSourceErrorAt": "2026-12-26T07:10:09.244Z",
-   "lastGood": {
-    "state": "abnormal",
-    "summary": "1 筆異常：超限值",
-    "checkedAt": "2026-12-26T06:40:14.568Z"
-   },
-   "summary": "來源讀取失敗",
-   "checkedAt": "2026-12-26T07:10:09.244Z",
-   "changedAt": "2026-12-26T07:10:09.244Z"
+   "details": [
+    {
+     "location": "D01   放流口",
+     "item": "水溫",
+     "date": "1151226",
+     "time": "1455",
+     "value": "18.25",
+     "standard": "35℃以下(10~4月)38℃以下(5~9月)海放42℃以下",
+     "unit": "℃",
+     "status": "超限值",
+     "type": "事業",
+     "illegal": "否",
+     "delayed": false,
+     "notify": false
+    }
+   ],
+   "rowCount": 8,
+   "lastDataAt": "2026-12-26T06:55:00.000Z",
+   "maxDelayMinutes": 0,
+   "state": "abnormal",
+   "sourceErrorStreak": 0,
+   "summary": "1 筆異常：超限值",
+   "checkedAt": "2026-12-26T07:39:42.051Z",
+   "changedAt": "2026-12-26T07:39:42.051Z"
   },
   {
    "region": "changhua",
    "cno": "N17A0138",
    "company": "吉福畜牧場",
    "details": [],
-   "state": "source_error",
-   "error": "縣市網站無法連線：逾時 20 秒 (ETIMEDOUT)",
-   "sourceErrorStreak": 1,
-   "lastSourceErrorAt": "2026-12-26T07:10:09.244Z",
-   "lastGood": {
-    "state": "normal",
-    "summary": "正常",
-    "checkedAt": "2026-12-26T06:40:15.108Z"
-   },
-   "summary": "來源讀取失敗",
-   "checkedAt": "2026-12-26T07:10:09.244Z",
-   "changedAt": "2026-12-26T07:10:09.244Z"
+   "rowCount": 5,
+   "lastDataAt": "2026-12-26T07:05:00.000Z",
+   "maxDelayMinutes": 0,
+   "state": "normal",
+   "sourceErrorStreak": 0,
+   "summary": "正常",
+   "checkedAt": "2026-12-26T07:39:42.598Z",
+   "changedAt": "2026-12-26T07:39:42.598Z"
   },
   {
    "region": "changhua",
    "cno": "N17A0742",
    "company": "玴捷工業有限公司二廠",
    "details": [],
-   "state": "source_error",
-   "error": "縣市網站無法連線：逾時 20 秒 (ETIMEDOUT)",
-   "sourceErrorStreak": 1,
-   "lastSourceErrorAt": "2026-12-26T07:10:09.244Z",
-   "lastGood": {
-    "state": "normal",
-    "summary": "正常",
-    "checkedAt": "2026-12-26T06:40:15.961Z"
-   },
-   "summary": "來源讀取失敗",
-   "checkedAt": "2026-12-26T07:10:09.244Z",
-   "changedAt": "2026-12-26T07:10:09.244Z"
+   "rowCount": 17,
+   "lastDataAt": "2026-12-26T07:00:00.000Z",
+   "maxDelayMinutes": 0,
+   "state": "normal",
+   "sourceErrorStreak": 0,
+   "summary": "正常",
+   "checkedAt": "2026-12-26T07:39:43.438Z",
+   "changedAt": "2026-12-26T07:39:43.438Z"
   },
   {
    "region": "changhua",
    "cno": "N17A1700",
    "company": "玉光畜牧場",
-   "details": [],
-   "state": "source_error",
-   "error": "縣市網站無法連線：逾時 20 秒 (ETIMEDOUT)",
-   "sourceErrorStreak": 1,
-   "lastSourceErrorAt": "2026-12-26T07:10:09.244Z",
-   "lastGood": {
-    "state": "abnormal",
-    "summary": "2 筆異常：超限值",
-    "checkedAt": "2026-12-26T06:40:17.414Z"
-   },
-   "summary": "來源讀取失敗",
-   "checkedAt": "2026-12-26T07:10:09.244Z",
-   "changedAt": "2026-12-26T07:10:09.244Z"
+   "details": [
+    {
+     "location": "A01-15厭氣池12",
+     "item": "氫離子濃度指數",
+     "date": "1151226",
+     "time": "1455",
+     "value": "5.149",
+     "standard": "----",
+     "unit": "",
+     "status": "超限值",
+     "type": "事業",
+     "illegal": "是",
+     "delayed": false,
+     "notify": false
+    },
+    {
+     "location": "B01-16活性污泥曝氣池1",
+     "item": "氫離子濃度指數",
+     "date": "1151226",
+     "time": "1455",
+     "value": "5.537",
+     "standard": "----",
+     "unit": "",
+     "status": "超限值",
+     "type": "事業",
+     "illegal": "是",
+     "delayed": false,
+     "notify": false
+    }
+   ],
+   "rowCount": 34,
+   "lastDataAt": "2026-12-26T06:55:00.000Z",
+   "maxDelayMinutes": 0,
+   "state": "abnormal",
+   "sourceErrorStreak": 0,
+   "summary": "2 筆異常：超限值",
+   "checkedAt": "2026-12-26T07:39:45.750Z",
+   "changedAt": "2026-12-26T07:39:45.750Z"
   },
   {
    "region": "changhua",
    "cno": "N17A3172",
    "company": "菘豐畜牧場",
    "details": [],
-   "state": "source_error",
-   "error": "縣市網站無法連線：逾時 20 秒 (ETIMEDOUT)",
-   "sourceErrorStreak": 1,
-   "lastSourceErrorAt": "2026-12-26T07:10:09.244Z",
-   "lastGood": {
-    "state": "normal",
-    "summary": "正常",
-    "checkedAt": "2026-12-26T06:40:18.885Z"
-   },
-   "summary": "來源讀取失敗",
-   "checkedAt": "2026-12-26T07:10:09.244Z",
-   "changedAt": "2026-12-26T07:10:09.244Z"
+   "rowCount": 38,
+   "lastDataAt": "2026-12-26T06:55:00.000Z",
+   "maxDelayMinutes": 0,
+   "state": "normal",
+   "sourceErrorStreak": 0,
+   "summary": "正常",
+   "checkedAt": "2026-12-26T07:39:47.273Z",
+   "changedAt": "2026-12-26T07:39:47.273Z"
   },
   {
    "region": "changhua",
    "cno": "N17A3330",
    "company": "宏源富畜牧場",
    "details": [],
-   "state": "source_error",
-   "error": "縣市網站無法連線：逾時 20 秒 (ETIMEDOUT)",
-   "sourceErrorStreak": 1,
-   "lastSourceErrorAt": "2026-12-26T07:10:09.244Z",
-   "lastGood": {
-    "state": "normal",
-    "summary": "正常",
-    "checkedAt": "2026-12-26T06:40:19.417Z"
-   },
-   "summary": "來源讀取失敗",
-   "checkedAt": "2026-12-26T07:10:09.244Z",
-   "changedAt": "2026-12-26T07:10:09.244Z"
+   "rowCount": 5,
+   "lastDataAt": "2026-12-26T06:55:00.000Z",
+   "maxDelayMinutes": 0,
+   "state": "normal",
+   "sourceErrorStreak": 0,
+   "summary": "正常",
+   "checkedAt": "2026-12-26T07:39:47.956Z",
+   "changedAt": "2026-12-26T07:39:47.956Z"
   },
   {
    "region": "changhua",
    "cno": "N1804239",
    "company": "茂田精密有限公司",
-   "details": [],
-   "state": "source_error",
-   "error": "縣市網站無法連線：逾時 20 秒 (ETIMEDOUT)",
-   "sourceErrorStreak": 1,
-   "lastSourceErrorAt": "2026-12-26T07:10:09.244Z",
-   "lastGood": {
-    "state": "abnormal",
-    "summary": "1 筆異常：超限值",
-    "checkedAt": "2026-12-26T06:40:19.966Z"
-   },
-   "summary": "來源讀取失敗",
-   "checkedAt": "2026-12-26T07:10:09.244Z",
-   "changedAt": "2026-12-26T07:10:09.244Z"
+   "details": [
+    {
+     "location": "T01-12放流槽",
+     "item": "水溫",
+     "date": "1151226",
+     "time": "1500",
+     "value": "57.75",
+     "standard": "----",
+     "unit": "℃",
+     "status": "超限值",
+     "type": "事業",
+     "illegal": "是",
+     "delayed": false,
+     "notify": false
+    }
+   ],
+   "rowCount": 5,
+   "lastDataAt": "2026-12-26T07:00:00.000Z",
+   "maxDelayMinutes": 0,
+   "state": "abnormal",
+   "sourceErrorStreak": 0,
+   "summary": "1 筆異常：超限值",
+   "checkedAt": "2026-12-26T07:39:48.579Z",
+   "changedAt": "2026-12-26T07:39:48.579Z"
   },
   {
    "region": "changhua",
    "cno": "N1804300",
    "company": "美崙工業股份有限公司",
    "details": [],
-   "state": "source_error",
-   "error": "縣市網站無法連線：逾時 20 秒 (ETIMEDOUT)",
-   "sourceErrorStreak": 1,
-   "lastSourceErrorAt": "2026-12-26T07:10:09.244Z",
-   "lastGood": {
-    "state": "normal",
-    "summary": "正常",
-    "checkedAt": "2026-12-26T06:40:20.529Z"
-   },
-   "summary": "來源讀取失敗",
-   "checkedAt": "2026-12-26T07:10:09.244Z",
-   "changedAt": "2026-12-26T07:10:09.244Z"
+   "rowCount": 5,
+   "lastDataAt": "2026-12-26T07:00:00.000Z",
+   "maxDelayMinutes": 0,
+   "state": "normal",
+   "sourceErrorStreak": 0,
+   "summary": "正常",
+   "checkedAt": "2026-12-26T07:39:49.096Z",
+   "changedAt": "2026-12-26T07:39:49.096Z"
   },
   {
    "region": "changhua",
    "cno": "N1905053",
    "company": "印昇股份有限公司",
-   "details": [],
-   "state": "source_error",
-   "error": "縣市網站無法連線：逾時 20 秒 (ETIMEDOUT)",
-   "sourceErrorStreak": 1,
-   "lastSourceErrorAt": "2026-12-26T07:10:09.244Z",
-   "lastGood": {
-    "state": "abnormal",
-    "summary": "1 筆異常：無效值",
-    "checkedAt": "2026-12-26T06:40:21.154Z"
-   },
-   "summary": "來源讀取失敗",
-   "checkedAt": "2026-12-26T07:10:09.244Z",
-   "changedAt": "2026-12-26T07:10:09.244Z"
+   "details": [
+    {
+     "location": "D01   放流口",
+     "item": "攝錄影機",
+     "date": "1151226",
+     "time": "1455",
+     "value": "222",
+     "standard": "999999",
+     "unit": "",
+     "status": "無效值",
+     "type": "事業",
+     "illegal": "是",
+     "delayed": false,
+     "notify": false
+    }
+   ],
+   "rowCount": 5,
+   "lastDataAt": "2026-12-26T06:55:00.000Z",
+   "maxDelayMinutes": 0,
+   "state": "abnormal",
+   "sourceErrorStreak": 0,
+   "summary": "1 筆異常：無效值",
+   "checkedAt": "2026-12-26T07:39:49.664Z",
+   "changedAt": "2026-12-26T07:39:49.664Z"
   },
   {
    "region": "changhua",
    "cno": "N2004288",
    "company": "台灣自來水股份有限公司第十一區管理處彰化給水廠嘉興淨水場",
    "details": [],
-   "state": "source_error",
-   "error": "縣市網站無法連線：逾時 20 秒 (ETIMEDOUT)",
-   "sourceErrorStreak": 1,
-   "lastSourceErrorAt": "2026-12-26T07:10:09.244Z",
-   "lastGood": {
-    "state": "no_data",
-    "summary": "No data（查無監測資料）",
-    "checkedAt": "2026-12-26T06:40:21.637Z"
-   },
-   "summary": "來源讀取失敗",
-   "checkedAt": "2026-12-26T07:10:09.244Z",
-   "changedAt": "2026-12-26T07:10:09.244Z"
+   "state": "no_data",
+   "sourceErrorStreak": 0,
+   "summary": "No data（查無監測資料）",
+   "checkedAt": "2026-12-26T07:39:50.137Z",
+   "changedAt": "2026-12-26T07:39:50.137Z"
   },
   {
    "region": "changhua",
    "cno": "N2205203",
    "company": "金亨泰企業有限公司",
    "details": [],
-   "state": "source_error",
-   "error": "縣市網站無法連線：逾時 20 秒 (ETIMEDOUT)",
-   "sourceErrorStreak": 1,
-   "lastSourceErrorAt": "2026-12-26T07:10:09.244Z",
-   "lastGood": {
-    "state": "normal",
-    "summary": "正常",
-    "checkedAt": "2026-12-26T06:40:22.286Z"
-   },
-   "summary": "來源讀取失敗",
-   "checkedAt": "2026-12-26T07:10:09.244Z",
-   "changedAt": "2026-12-26T07:10:09.244Z"
+   "rowCount": 8,
+   "lastDataAt": "2026-12-26T06:55:00.000Z",
+   "maxDelayMinutes": 0,
+   "state": "normal",
+   "sourceErrorStreak": 0,
+   "summary": "正常",
+   "checkedAt": "2026-12-26T07:39:50.760Z",
+   "changedAt": "2026-12-26T07:39:50.760Z"
   },
   {
    "region": "changhua",
    "cno": "N2800940",
    "company": "廣德牧場",
    "details": [],
-   "state": "source_error",
-   "error": "縣市網站無法連線：逾時 20 秒 (ETIMEDOUT)",
-   "sourceErrorStreak": 1,
-   "lastSourceErrorAt": "2026-12-26T07:10:09.244Z",
-   "lastGood": {
-    "state": "normal",
-    "summary": "正常",
-    "checkedAt": "2026-12-26T06:40:22.934Z"
-   },
-   "summary": "來源讀取失敗",
-   "checkedAt": "2026-12-26T07:10:09.244Z",
-   "changedAt": "2026-12-26T07:10:09.244Z"
+   "rowCount": 5,
+   "lastDataAt": "2026-12-26T07:15:00.000Z",
+   "maxDelayMinutes": 0,
+   "state": "normal",
+   "sourceErrorStreak": 0,
+   "summary": "正常",
+   "checkedAt": "2026-12-26T07:39:51.470Z",
+   "changedAt": "2026-12-26T07:39:51.470Z"
   },
   {
    "region": "changhua",
    "cno": "N2806148",
    "company": "東杭畜產有限公司",
-   "details": [],
-   "state": "source_error",
-   "error": "縣市網站無法連線：逾時 20 秒 (ETIMEDOUT)",
-   "sourceErrorStreak": 1,
-   "lastSourceErrorAt": "2026-12-26T07:10:09.244Z",
-   "lastGood": {
-    "state": "abnormal",
-    "summary": "3 筆異常：超限值、無效值",
-    "checkedAt": "2026-12-26T06:40:24.806Z"
-   },
-   "summary": "來源讀取失敗",
-   "checkedAt": "2026-12-26T07:10:09.244Z",
-   "changedAt": "2026-12-26T07:10:09.244Z"
+   "details": [
+    {
+     "location": "T01-02集水井",
+     "item": "氫離子濃度指數",
+     "date": "1151226",
+     "time": "1500",
+     "value": "5.01",
+     "standard": "----",
+     "unit": "",
+     "status": "超限值",
+     "type": "事業",
+     "illegal": "是",
+     "delayed": false,
+     "notify": false
+    },
+    {
+     "location": "T01-04廢水調整池",
+     "item": "導電度",
+     "date": "1151226",
+     "time": "1500",
+     "value": "1091.89",
+     "standard": "----",
+     "unit": "umho/cm",
+     "status": "無效值",
+     "type": "事業",
+     "illegal": "是",
+     "delayed": false,
+     "notify": false
+    },
+    {
+     "location": "T01-06兼氣水解槽(2)",
+     "item": "氫離子濃度指數",
+     "date": "1151226",
+     "time": "1500",
+     "value": "5.52",
+     "standard": "----",
+     "unit": "",
+     "status": "超限值",
+     "type": "事業",
+     "illegal": "是",
+     "delayed": false,
+     "notify": false
+    }
+   ],
+   "rowCount": 42,
+   "lastDataAt": "2026-12-26T07:00:00.000Z",
+   "maxDelayMinutes": 0,
+   "state": "abnormal",
+   "sourceErrorStreak": 0,
+   "summary": "3 筆異常：超限值、無效值",
+   "checkedAt": "2026-12-26T07:39:53.317Z",
+   "changedAt": "2026-12-26T07:39:53.317Z"
   },
   {
    "region": "changhua",
    "cno": "N2900909",
    "company": "永勝畜牧場",
-   "details": [],
-   "state": "source_error",
-   "error": "縣市網站無法連線：逾時 20 秒 (ETIMEDOUT)",
-   "sourceErrorStreak": 1,
-   "lastSourceErrorAt": "2026-12-26T07:10:09.245Z",
-   "lastGood": {
-    "state": "abnormal",
-    "summary": "1 筆異常：無效值",
-    "checkedAt": "2026-12-26T06:40:25.356Z"
-   },
-   "summary": "來源讀取失敗",
-   "checkedAt": "2026-12-26T07:10:09.245Z",
-   "changedAt": "2026-12-26T07:10:09.245Z"
+   "details": [
+    {
+     "location": "D01   放流口",
+     "item": "攝錄影機",
+     "date": "1151226",
+     "time": "1500",
+     "value": "222",
+     "standard": "9999",
+     "unit": "",
+     "status": "無效值",
+     "type": "事業",
+     "illegal": "是",
+     "delayed": false,
+     "notify": false
+    }
+   ],
+   "rowCount": 5,
+   "lastDataAt": "2026-12-26T07:00:00.000Z",
+   "maxDelayMinutes": 0,
+   "state": "abnormal",
+   "sourceErrorStreak": 0,
+   "summary": "1 筆異常：無效值",
+   "checkedAt": "2026-12-26T07:39:53.963Z",
+   "changedAt": "2026-12-26T07:39:53.963Z"
   }
  ]
 }
