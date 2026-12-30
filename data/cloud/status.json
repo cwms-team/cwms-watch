@@ -1,8 +1,8 @@
 {
  "source": "cloud",
- "checkedAt": "2026-12-30T01:06:58.503Z",
- "trigger": "auto",
- "durationMs": 90819,
+ "checkedAt": "2026-12-30T01:19:43.847Z",
+ "trigger": "schedule",
+ "durationMs": 125835,
  "delayMinutes": 180,
  "discordConfigured": true,
  "totals": {
@@ -69,7 +69,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 906,
+     "delayMinutes": 918,
      "notify": true
     },
     {
@@ -84,7 +84,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     },
     {
@@ -99,7 +99,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     },
     {
@@ -114,7 +114,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     },
     {
@@ -129,7 +129,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1033,
      "notify": true
     },
     {
@@ -144,7 +144,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     },
     {
@@ -159,17 +159,17 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     }
    ],
    "rowCount": 7,
    "lastDataAt": "2026-12-29T11:15:00.000Z",
-   "maxDelayMinutes": 1021,
+   "maxDelayMinutes": 1033,
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "7 筆異常：監測資料延遲超過 3 小時",
-   "checkedAt": "2026-12-30T01:05:30.106Z",
+   "checkedAt": "2026-12-30T01:17:42.708Z",
    "changedAt": "2026-12-29T18:44:55.681Z"
   },
   {
@@ -189,7 +189,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -204,7 +204,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -219,7 +219,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1033,
      "notify": true
     },
     {
@@ -234,7 +234,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -249,7 +249,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -264,7 +264,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -279,7 +279,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1033,
      "notify": true
     },
     {
@@ -294,7 +294,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -309,7 +309,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -324,7 +324,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -339,7 +339,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1033,
      "notify": true
     },
     {
@@ -354,7 +354,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -369,7 +369,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -384,7 +384,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -399,7 +399,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1033,
      "notify": true
     },
     {
@@ -414,7 +414,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -429,7 +429,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -444,7 +444,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -459,7 +459,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1033,
      "notify": true
     },
     {
@@ -474,7 +474,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -489,7 +489,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -504,7 +504,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -519,7 +519,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1033,
      "notify": true
     },
     {
@@ -534,7 +534,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -549,7 +549,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1033,
      "notify": true
     },
     {
@@ -564,7 +564,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -579,7 +579,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1033,
      "notify": true
     },
     {
@@ -594,7 +594,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -609,7 +609,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -624,7 +624,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1033,
      "notify": true
     },
     {
@@ -639,7 +639,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1033,
      "notify": true
     },
     {
@@ -654,7 +654,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -669,7 +669,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -684,7 +684,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -699,7 +699,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1033,
      "notify": true
     },
     {
@@ -714,7 +714,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -729,7 +729,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -744,7 +744,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -759,7 +759,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1033,
      "notify": true
     },
     {
@@ -774,7 +774,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -789,7 +789,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -804,7 +804,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -819,7 +819,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1033,
      "notify": true
     },
     {
@@ -834,7 +834,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -849,7 +849,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -864,7 +864,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -879,7 +879,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1033,
      "notify": true
     },
     {
@@ -894,7 +894,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -909,7 +909,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -924,7 +924,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -939,7 +939,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1033,
      "notify": true
     },
     {
@@ -954,7 +954,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -969,7 +969,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 911,
+     "delayMinutes": 923,
      "notify": true
     },
     {
@@ -984,7 +984,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -999,7 +999,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1033,
      "notify": true
     },
     {
@@ -1014,7 +1014,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -1029,7 +1029,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1033,
      "notify": true
     },
     {
@@ -1044,7 +1044,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -1059,7 +1059,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1033,
      "notify": true
     },
     {
@@ -1074,7 +1074,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -1089,7 +1089,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1033,
      "notify": true
     },
     {
@@ -1104,7 +1104,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -1119,7 +1119,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -1134,7 +1134,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -1149,7 +1149,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1033,
      "notify": true
     },
     {
@@ -1164,7 +1164,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -1179,7 +1179,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1033,
      "notify": true
     },
     {
@@ -1194,7 +1194,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -1209,7 +1209,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -1224,7 +1224,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -1239,7 +1239,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1033,
      "notify": true
     },
     {
@@ -1254,7 +1254,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -1269,7 +1269,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -1284,7 +1284,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -1299,7 +1299,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1033,
      "notify": true
     },
     {
@@ -1314,7 +1314,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -1329,7 +1329,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -1344,7 +1344,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -1359,7 +1359,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1033,
      "notify": true
     },
     {
@@ -1374,7 +1374,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -1389,7 +1389,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -1404,7 +1404,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -1419,7 +1419,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1033,
      "notify": true
     },
     {
@@ -1434,7 +1434,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -1449,7 +1449,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -1464,7 +1464,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -1479,7 +1479,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1033,
      "notify": true
     },
     {
@@ -1494,7 +1494,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -1509,7 +1509,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1033,
      "notify": true
     },
     {
@@ -1524,7 +1524,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -1539,7 +1539,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1033,
      "notify": true
     },
     {
@@ -1554,7 +1554,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -1569,7 +1569,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1033,
      "notify": true
     },
     {
@@ -1584,7 +1584,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -1599,7 +1599,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1033,
      "notify": true
     },
     {
@@ -1614,7 +1614,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -1629,7 +1629,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -1644,7 +1644,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -1659,7 +1659,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1033,
      "notify": true
     },
     {
@@ -1674,7 +1674,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -1689,7 +1689,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1033,
      "notify": true
     },
     {
@@ -1704,7 +1704,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -1719,7 +1719,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -1734,7 +1734,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -1749,7 +1749,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1033,
      "notify": true
     },
     {
@@ -1764,7 +1764,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -1779,7 +1779,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -1794,7 +1794,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -1809,7 +1809,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1033,
      "notify": true
     },
     {
@@ -1824,7 +1824,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -1839,7 +1839,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1033,
      "notify": true
     },
     {
@@ -1854,7 +1854,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -1869,7 +1869,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -1884,7 +1884,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -1899,7 +1899,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1033,
      "notify": true
     },
     {
@@ -1914,7 +1914,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -1929,7 +1929,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -1944,7 +1944,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -1959,7 +1959,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1033,
      "notify": true
     },
     {
@@ -1974,7 +1974,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -1989,7 +1989,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1033,
      "notify": true
     },
     {
@@ -2004,7 +2004,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -2019,7 +2019,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -2034,7 +2034,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -2049,7 +2049,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1033,
      "notify": true
     },
     {
@@ -2064,7 +2064,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -2079,7 +2079,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -2094,7 +2094,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -2109,7 +2109,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1033,
      "notify": true
     },
     {
@@ -2124,7 +2124,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -2139,7 +2139,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1033,
      "notify": true
     },
     {
@@ -2154,7 +2154,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -2169,7 +2169,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -2184,7 +2184,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -2199,7 +2199,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1033,
      "notify": true
     },
     {
@@ -2214,7 +2214,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -2229,7 +2229,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -2244,7 +2244,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -2259,7 +2259,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1033,
      "notify": true
     },
     {
@@ -2274,17 +2274,17 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     }
    ],
    "rowCount": 140,
    "lastDataAt": "2026-12-29T11:10:00.000Z",
-   "maxDelayMinutes": 1021,
+   "maxDelayMinutes": 1033,
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "140 筆異常：監測資料延遲超過 3 小時、超限值",
-   "checkedAt": "2026-12-30T01:05:39.507Z",
+   "checkedAt": "2026-12-30T01:18:02.899Z",
    "changedAt": "2026-12-29T18:45:09.802Z"
   },
   {
@@ -2304,7 +2304,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     },
     {
@@ -2319,7 +2319,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     },
     {
@@ -2334,7 +2334,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     },
     {
@@ -2349,7 +2349,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     },
     {
@@ -2364,7 +2364,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     },
     {
@@ -2379,17 +2379,17 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     }
    ],
    "rowCount": 6,
    "lastDataAt": "2026-12-29T11:15:00.000Z",
-   "maxDelayMinutes": 831,
+   "maxDelayMinutes": 843,
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "6 筆異常：監測資料延遲超過 3 小時",
-   "checkedAt": "2026-12-30T01:05:41.137Z",
+   "checkedAt": "2026-12-30T01:18:04.840Z",
    "changedAt": "2026-12-29T18:45:11.284Z"
   },
   {
@@ -2409,7 +2409,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 906,
+     "delayMinutes": 918,
      "notify": true
     },
     {
@@ -2424,7 +2424,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 906,
+     "delayMinutes": 918,
      "notify": true
     },
     {
@@ -2439,7 +2439,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     },
     {
@@ -2454,17 +2454,17 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     }
    ],
    "rowCount": 4,
    "lastDataAt": "2026-12-29T11:15:00.000Z",
-   "maxDelayMinutes": 906,
+   "maxDelayMinutes": 918,
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "4 筆異常：監測資料延遲超過 3 小時",
-   "checkedAt": "2026-12-30T01:05:42.755Z",
+   "checkedAt": "2026-12-30T01:18:06.747Z",
    "changedAt": "2026-12-29T18:45:12.669Z"
   },
   {
@@ -2484,7 +2484,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     },
     {
@@ -2499,7 +2499,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     },
     {
@@ -2514,7 +2514,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     },
     {
@@ -2529,7 +2529,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     },
     {
@@ -2544,7 +2544,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     },
     {
@@ -2559,7 +2559,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     },
     {
@@ -2574,7 +2574,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     },
     {
@@ -2589,17 +2589,17 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     }
    ],
    "rowCount": 8,
    "lastDataAt": "2026-12-29T11:15:00.000Z",
-   "maxDelayMinutes": 831,
+   "maxDelayMinutes": 843,
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "8 筆異常：監測資料延遲超過 3 小時、無效值",
-   "checkedAt": "2026-12-30T01:05:44.366Z",
+   "checkedAt": "2026-12-30T01:18:09.035Z",
    "changedAt": "2026-12-29T18:45:14.112Z"
   },
   {
@@ -2619,7 +2619,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 906,
+     "delayMinutes": 918,
      "notify": true
     },
     {
@@ -2634,7 +2634,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 906,
+     "delayMinutes": 918,
      "notify": true
     },
     {
@@ -2649,7 +2649,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     },
     {
@@ -2664,7 +2664,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     },
     {
@@ -2679,7 +2679,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     },
     {
@@ -2694,7 +2694,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1033,
      "notify": true
     },
     {
@@ -2709,7 +2709,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     },
     {
@@ -2724,17 +2724,17 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     }
    ],
    "rowCount": 8,
    "lastDataAt": "2026-12-29T11:15:00.000Z",
-   "maxDelayMinutes": 1021,
+   "maxDelayMinutes": 1033,
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "8 筆異常：監測資料延遲超過 3 小時",
-   "checkedAt": "2026-12-30T01:05:45.992Z",
+   "checkedAt": "2026-12-30T01:18:10.949Z",
    "changedAt": "2026-12-29T18:45:15.627Z"
   },
   {
@@ -2754,7 +2754,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     },
     {
@@ -2769,7 +2769,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     },
     {
@@ -2784,7 +2784,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1033,
      "notify": true
     },
     {
@@ -2799,7 +2799,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     },
     {
@@ -2814,7 +2814,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     },
     {
@@ -2829,7 +2829,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     },
     {
@@ -2844,7 +2844,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     },
     {
@@ -2859,7 +2859,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     },
     {
@@ -2874,7 +2874,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     },
     {
@@ -2889,7 +2889,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     },
     {
@@ -2904,7 +2904,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     },
     {
@@ -2919,7 +2919,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     },
     {
@@ -2934,7 +2934,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     },
     {
@@ -2949,7 +2949,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     },
     {
@@ -2964,17 +2964,17 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     }
    ],
    "rowCount": 15,
    "lastDataAt": "2026-12-29T11:15:00.000Z",
-   "maxDelayMinutes": 1021,
+   "maxDelayMinutes": 1033,
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "15 筆異常：監測資料延遲超過 3 小時",
-   "checkedAt": "2026-12-30T01:05:48.680Z",
+   "checkedAt": "2026-12-30T01:18:14.216Z",
    "changedAt": "2026-12-29T18:45:18.030Z"
   },
   {
@@ -2994,7 +2994,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 848,
      "notify": true
     },
     {
@@ -3009,7 +3009,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     },
     {
@@ -3024,7 +3024,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     },
     {
@@ -3039,7 +3039,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     },
     {
@@ -3054,7 +3054,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     },
     {
@@ -3069,7 +3069,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     },
     {
@@ -3084,7 +3084,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     },
     {
@@ -3099,17 +3099,17 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     }
    ],
    "rowCount": 8,
    "lastDataAt": "2026-12-29T11:15:00.000Z",
-   "maxDelayMinutes": 836,
+   "maxDelayMinutes": 848,
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "8 筆異常：監測資料延遲超過 3 小時",
-   "checkedAt": "2026-12-30T01:05:50.286Z",
+   "checkedAt": "2026-12-30T01:18:16.285Z",
    "changedAt": "2026-12-29T18:45:19.552Z"
   },
   {
@@ -3129,7 +3129,7 @@
      "type": "工業區",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     },
     {
@@ -3144,7 +3144,7 @@
      "type": "工業區",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     },
     {
@@ -3159,7 +3159,7 @@
      "type": "工業區",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     },
     {
@@ -3174,7 +3174,7 @@
      "type": "工業區",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     },
     {
@@ -3189,7 +3189,7 @@
      "type": "工業區",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     },
     {
@@ -3204,7 +3204,7 @@
      "type": "工業區",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     },
     {
@@ -3219,7 +3219,7 @@
      "type": "工業區",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     },
     {
@@ -3234,17 +3234,17 @@
      "type": "工業區",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     }
    ],
    "rowCount": 8,
    "lastDataAt": "2026-12-29T11:15:00.000Z",
-   "maxDelayMinutes": 831,
+   "maxDelayMinutes": 843,
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "8 筆異常：監測資料延遲超過 3 小時",
-   "checkedAt": "2026-12-30T01:05:51.912Z",
+   "checkedAt": "2026-12-30T01:18:18.589Z",
    "changedAt": "2026-12-29T18:45:21.041Z"
   },
   {
@@ -3264,7 +3264,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     },
     {
@@ -3279,7 +3279,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     },
     {
@@ -3294,7 +3294,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     },
     {
@@ -3309,7 +3309,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1033,
      "notify": true
     },
     {
@@ -3324,7 +3324,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     },
     {
@@ -3339,7 +3339,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     },
     {
@@ -3354,17 +3354,17 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     }
    ],
    "rowCount": 7,
    "lastDataAt": "2026-12-29T11:15:00.000Z",
-   "maxDelayMinutes": 1021,
+   "maxDelayMinutes": 1033,
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "7 筆異常：監測資料延遲超過 3 小時",
-   "checkedAt": "2026-12-30T01:05:53.534Z",
+   "checkedAt": "2026-12-30T01:18:20.652Z",
    "changedAt": "2026-12-29T18:45:22.516Z"
   },
   {
@@ -3376,7 +3376,7 @@
      "location": "GW01  地下水",
      "item": "水量",
      "date": "1151229",
-     "time": "1910",
+     "time": "1915",
      "value": "0.00",
      "standard": "----",
      "unit": "5分鐘差值(M³)",
@@ -3384,14 +3384,14 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 843,
      "notify": true
     },
     {
      "location": "ST08  雨水排放口",
      "item": "氫離子濃度指數",
      "date": "1151229",
-     "time": "1910",
+     "time": "1915",
      "value": "11.85",
      "standard": "----",
      "unit": "---",
@@ -3399,22 +3399,22 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 843,
      "notify": true
     },
     {
      "location": "ST08  雨水排放口",
      "item": "導電度",
      "date": "1151229",
-     "time": "1910",
-     "value": "444.60",
+     "time": "1915",
+     "value": "444.55",
      "standard": "----",
      "unit": "μmho/cm",
      "status": "正常值",
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 843,
      "notify": true
     },
     {
@@ -3429,14 +3429,14 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1033,
      "notify": true
     },
     {
      "location": "ST08  雨水排放口",
      "item": "影像",
      "date": "1151229",
-     "time": "1910",
+     "time": "1915",
      "value": "111",
      "standard": "----",
      "unit": "--",
@@ -3444,17 +3444,17 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 843,
      "notify": true
     }
    ],
    "rowCount": 5,
-   "lastDataAt": "2026-12-29T11:10:00.000Z",
-   "maxDelayMinutes": 1021,
+   "lastDataAt": "2026-12-29T11:15:00.000Z",
+   "maxDelayMinutes": 1033,
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "5 筆異常：監測資料延遲超過 3 小時",
-   "checkedAt": "2026-12-30T01:05:55.156Z",
+   "checkedAt": "2026-12-30T01:18:22.723Z",
    "changedAt": "2026-12-29T18:45:24.132Z"
   },
   {
@@ -3474,7 +3474,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 906,
+     "delayMinutes": 918,
      "notify": true
     },
     {
@@ -3489,7 +3489,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 906,
+     "delayMinutes": 918,
      "notify": true
     },
     {
@@ -3504,7 +3504,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     },
     {
@@ -3519,7 +3519,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     },
     {
@@ -3534,7 +3534,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     },
     {
@@ -3549,7 +3549,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1033,
      "notify": true
     },
     {
@@ -3564,7 +3564,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     },
     {
@@ -3579,17 +3579,17 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     }
    ],
    "rowCount": 8,
    "lastDataAt": "2026-12-29T11:15:00.000Z",
-   "maxDelayMinutes": 1021,
+   "maxDelayMinutes": 1033,
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "8 筆異常：監測資料延遲超過 3 小時、無效值",
-   "checkedAt": "2026-12-30T01:05:56.943Z",
+   "checkedAt": "2026-12-30T01:18:24.787Z",
    "changedAt": "2026-12-29T18:45:25.611Z"
   },
   {
@@ -3609,7 +3609,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 906,
+     "delayMinutes": 918,
      "notify": true
     },
     {
@@ -3624,7 +3624,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 906,
+     "delayMinutes": 918,
      "notify": true
     },
     {
@@ -3639,7 +3639,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     },
     {
@@ -3654,7 +3654,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     },
     {
@@ -3669,7 +3669,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     },
     {
@@ -3684,7 +3684,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1033,
      "notify": true
     },
     {
@@ -3699,7 +3699,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     },
     {
@@ -3714,17 +3714,17 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     }
    ],
    "rowCount": 8,
    "lastDataAt": "2026-12-29T11:15:00.000Z",
-   "maxDelayMinutes": 1021,
+   "maxDelayMinutes": 1033,
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "8 筆異常：監測資料延遲超過 3 小時",
-   "checkedAt": "2026-12-30T01:05:58.373Z",
+   "checkedAt": "2026-12-30T01:18:26.910Z",
    "changedAt": "2026-12-29T18:45:27.115Z"
   },
   {
@@ -3744,7 +3744,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 846,
+     "delayMinutes": 858,
      "notify": true
     },
     {
@@ -3759,7 +3759,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 846,
+     "delayMinutes": 858,
      "notify": true
     },
     {
@@ -3774,17 +3774,17 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 843,
      "notify": true
     }
    ],
    "rowCount": 3,
    "lastDataAt": "2026-12-29T11:15:00.000Z",
-   "maxDelayMinutes": 846,
+   "maxDelayMinutes": 858,
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "3 筆異常：監測資料延遲超過 3 小時",
-   "checkedAt": "2026-12-30T01:05:59.830Z",
+   "checkedAt": "2026-12-30T01:18:28.809Z",
    "changedAt": "2026-12-29T18:45:28.493Z"
   },
   {
@@ -3804,7 +3804,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 906,
+     "delayMinutes": 919,
      "notify": true
     },
     {
@@ -3819,7 +3819,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 906,
+     "delayMinutes": 919,
      "notify": true
     },
     {
@@ -3834,7 +3834,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -3849,7 +3849,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -3864,7 +3864,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -3879,7 +3879,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
@@ -3894,7 +3894,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -3909,17 +3909,17 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 844,
      "notify": true
     }
    ],
    "rowCount": 8,
    "lastDataAt": "2026-12-29T11:15:00.000Z",
-   "maxDelayMinutes": 1021,
+   "maxDelayMinutes": 1034,
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "8 筆異常：監測資料延遲超過 3 小時",
-   "checkedAt": "2026-12-30T01:06:01.471Z",
+   "checkedAt": "2026-12-30T01:18:30.944Z",
    "changedAt": "2026-12-29T18:45:30.036Z"
   },
   {
@@ -3939,7 +3939,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -3954,7 +3954,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -3969,7 +3969,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -3984,7 +3984,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
@@ -3999,7 +3999,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -4014,17 +4014,17 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 844,
      "notify": true
     }
    ],
    "rowCount": 6,
    "lastDataAt": "2026-12-29T11:15:00.000Z",
-   "maxDelayMinutes": 1021,
+   "maxDelayMinutes": 1034,
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "6 筆異常：監測資料延遲超過 3 小時",
-   "checkedAt": "2026-12-30T01:06:02.975Z",
+   "checkedAt": "2026-12-30T01:18:33.252Z",
    "changedAt": "2026-12-29T18:45:31.516Z"
   },
   {
@@ -4044,7 +4044,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 906,
+     "delayMinutes": 919,
      "notify": true
     },
     {
@@ -4059,7 +4059,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 906,
+     "delayMinutes": 919,
      "notify": true
     },
     {
@@ -4074,7 +4074,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -4089,7 +4089,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -4104,7 +4104,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -4119,7 +4119,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
@@ -4134,17 +4134,17 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 844,
      "notify": true
     }
    ],
    "rowCount": 7,
    "lastDataAt": "2026-12-29T11:15:00.000Z",
-   "maxDelayMinutes": 1021,
+   "maxDelayMinutes": 1034,
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "7 筆異常：監測資料延遲超過 3 小時、無效值",
-   "checkedAt": "2026-12-30T01:06:04.603Z",
+   "checkedAt": "2026-12-30T01:18:35.185Z",
    "changedAt": "2026-12-29T18:45:33.008Z"
   },
   {
@@ -4164,7 +4164,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 906,
+     "delayMinutes": 919,
      "notify": true
     },
     {
@@ -4179,7 +4179,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 906,
+     "delayMinutes": 919,
      "notify": true
     },
     {
@@ -4194,7 +4194,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -4209,7 +4209,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -4224,7 +4224,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -4239,7 +4239,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
@@ -4254,7 +4254,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -4269,17 +4269,17 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 844,
      "notify": true
     }
    ],
    "rowCount": 8,
    "lastDataAt": "2026-12-29T11:15:00.000Z",
-   "maxDelayMinutes": 1021,
+   "maxDelayMinutes": 1034,
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "8 筆異常：監測資料延遲超過 3 小時、超限值",
-   "checkedAt": "2026-12-30T01:06:06.211Z",
+   "checkedAt": "2026-12-30T01:18:37.259Z",
    "changedAt": "2026-12-29T18:45:34.555Z"
   },
   {
@@ -4299,7 +4299,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -4314,7 +4314,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -4329,7 +4329,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -4344,7 +4344,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
@@ -4359,17 +4359,17 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 844,
      "notify": true
     }
    ],
    "rowCount": 5,
    "lastDataAt": "2026-12-29T11:15:00.000Z",
-   "maxDelayMinutes": 1021,
+   "maxDelayMinutes": 1034,
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "5 筆異常：監測資料延遲超過 3 小時",
-   "checkedAt": "2026-12-30T01:06:07.729Z",
+   "checkedAt": "2026-12-30T01:18:39.146Z",
    "changedAt": "2026-12-29T18:45:36.031Z"
   },
   {
@@ -4381,7 +4381,7 @@
      "location": "A01-01氰系抽水站(出流口)",
      "item": "氫離子濃度指數",
      "date": "1151229",
-     "time": "1910",
+     "time": "1915",
      "value": "9.10",
      "standard": "----",
      "unit": "---",
@@ -4389,14 +4389,14 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
      "location": "A01-01氰系抽水站(出流口)",
      "item": "導電度",
      "date": "1151229",
-     "time": "1910",
+     "time": "1915",
      "value": "1610.00",
      "standard": "----",
      "unit": "μmho/cm",
@@ -4404,7 +4404,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -4419,14 +4419,14 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
      "location": "A01-01氰系抽水站(出流口)",
      "item": "影像",
      "date": "1151229",
-     "time": "1910",
+     "time": "1915",
      "value": "111",
      "standard": "----",
      "unit": "--",
@@ -4434,14 +4434,14 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
      "location": "A01-02氰系調勻槽(出流口)",
      "item": "氫離子濃度指數",
      "date": "1151229",
-     "time": "1910",
+     "time": "1915",
      "value": "11.12",
      "standard": "----",
      "unit": "---",
@@ -4449,7 +4449,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -4464,7 +4464,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
@@ -4479,14 +4479,14 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
      "location": "A01-02氰系調勻槽(出流口)",
      "item": "影像",
      "date": "1151229",
-     "time": "1910",
+     "time": "1915",
      "value": "111",
      "standard": "----",
      "unit": "--",
@@ -4494,37 +4494,37 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
      "location": "A01-03氰系第一氧化槽(出流口)",
      "item": "氫離子濃度指數",
      "date": "1151229",
-     "time": "1910",
-     "value": "10.12",
+     "time": "1915",
+     "value": "10.07",
      "standard": "----",
      "unit": "---",
      "status": "正常值",
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
      "location": "A01-03氰系第一氧化槽(出流口)",
      "item": "導電度",
      "date": "1151229",
-     "time": "1910",
-     "value": "1180.00",
+     "time": "1915",
+     "value": "1170.00",
      "standard": "----",
      "unit": "μmho/cm",
      "status": "正常值",
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -4539,14 +4539,14 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
      "location": "A01-03氰系第一氧化槽(出流口)",
      "item": "影像",
      "date": "1151229",
-     "time": "1910",
+     "time": "1915",
      "value": "111",
      "standard": "----",
      "unit": "--",
@@ -4554,7 +4554,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -4569,22 +4569,22 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 886,
+     "delayMinutes": 899,
      "notify": true
     },
     {
      "location": "A01-04氰系第二氧化槽(出流口)",
      "item": "導電度",
      "date": "1151229",
-     "time": "1910",
-     "value": "1996.00",
+     "time": "1915",
+     "value": "1872.00",
      "standard": "----",
      "unit": "μmho/cm",
      "status": "正常值",
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -4599,37 +4599,37 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
      "location": "A01-05酸鹼系調勻槽(出流口)",
      "item": "氫離子濃度指數",
      "date": "1151229",
-     "time": "1910",
-     "value": "2.81",
+     "time": "1915",
+     "value": "2.80",
      "standard": "----",
      "unit": "---",
      "status": "正常值",
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
      "location": "A01-05酸鹼系調勻槽(出流口)",
      "item": "導電度",
      "date": "1151229",
-     "time": "1910",
-     "value": "7662.00",
+     "time": "1915",
+     "value": "8068.00",
      "standard": "----",
      "unit": "μmho/cm",
      "status": "正常值",
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -4644,14 +4644,14 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
      "location": "A01-05酸鹼系調勻槽(出流口)",
      "item": "影像",
      "date": "1151229",
-     "time": "1910",
+     "time": "1915",
      "value": "111",
      "standard": "----",
      "unit": "--",
@@ -4659,14 +4659,14 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
      "location": "A01-06鎳系抽水站(出流口)",
      "item": "氫離子濃度指數",
      "date": "1151229",
-     "time": "1910",
+     "time": "1915",
      "value": "7.45",
      "standard": "----",
      "unit": "---",
@@ -4674,14 +4674,14 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
      "location": "A01-06鎳系抽水站(出流口)",
      "item": "導電度",
      "date": "1151229",
-     "time": "1910",
+     "time": "1915",
      "value": "2200.00",
      "standard": "----",
      "unit": "μmho/cm",
@@ -4689,7 +4689,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -4704,37 +4704,37 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
      "location": "A01-07鎳系調勻槽(出流口)",
      "item": "氫離子濃度指數",
      "date": "1151229",
-     "time": "1910",
-     "value": "4.84",
+     "time": "1915",
+     "value": "4.82",
      "standard": "----",
      "unit": "---",
      "status": "正常值",
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
      "location": "A01-07鎳系調勻槽(出流口)",
      "item": "導電度",
      "date": "1151229",
-     "time": "1910",
-     "value": "1420.00",
+     "time": "1915",
+     "value": "1414.00",
      "standard": "----",
      "unit": "μmho/cm",
      "status": "正常值",
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -4749,7 +4749,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
@@ -4764,14 +4764,14 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
      "location": "A01-08鉻系調勻槽(出流口)",
      "item": "導電度",
      "date": "1151229",
-     "time": "1910",
+     "time": "1915",
      "value": "942.00",
      "standard": "----",
      "unit": "μmho/cm",
@@ -4779,7 +4779,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -4794,14 +4794,14 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
      "location": "A01-09鉻系還原槽(出流口)",
      "item": "氫離子濃度指數",
      "date": "1151229",
-     "time": "1910",
+     "time": "1915",
      "value": "2.32",
      "standard": "----",
      "unit": "---",
@@ -4809,22 +4809,22 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
      "location": "A01-09鉻系還原槽(出流口)",
      "item": "導電度",
      "date": "1151229",
-     "time": "1910",
-     "value": "2776.00",
+     "time": "1915",
+     "value": "2788.00",
      "standard": "----",
      "unit": "μmho/cm",
      "status": "正常值",
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -4839,14 +4839,14 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
      "location": "A01-09鉻系還原槽(出流口)",
      "item": "影像",
      "date": "1151229",
-     "time": "1910",
+     "time": "1915",
      "value": "111",
      "standard": "----",
      "unit": "--",
@@ -4854,37 +4854,37 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
      "location": "A01-10pH調整槽(一)(出流口)",
      "item": "氫離子濃度指數",
      "date": "1151229",
-     "time": "1910",
-     "value": "2.52",
+     "time": "1915",
+     "value": "2.54",
      "standard": "----",
      "unit": "---",
      "status": "正常值",
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
      "location": "A01-10pH調整槽(一)(出流口)",
      "item": "導電度",
      "date": "1151229",
-     "time": "1910",
-     "value": "7582.00",
+     "time": "1915",
+     "value": "7518.00",
      "standard": "----",
      "unit": "μmho/cm",
      "status": "正常值",
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -4899,37 +4899,37 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
      "location": "A01-11pH調整槽(二)(出流口)",
      "item": "氫離子濃度指數",
      "date": "1151229",
-     "time": "1910",
-     "value": "9.44",
+     "time": "1915",
+     "value": "9.18",
      "standard": "----",
      "unit": "---",
      "status": "正常值",
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
      "location": "A01-11pH調整槽(二)(出流口)",
      "item": "導電度",
      "date": "1151229",
-     "time": "1910",
-     "value": "5278.00",
+     "time": "1915",
+     "value": "5298.00",
      "standard": "----",
      "unit": "μmho/cm",
      "status": "正常值",
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -4944,14 +4944,14 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
      "location": "A01-12中間水池(一)(出流口)",
      "item": "氫離子濃度指數",
      "date": "1151229",
-     "time": "1910",
+     "time": "1915",
      "value": "9.19",
      "standard": "----",
      "unit": "---",
@@ -4959,22 +4959,22 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
      "location": "A01-12中間水池(一)(出流口)",
      "item": "導電度",
      "date": "1151229",
-     "time": "1910",
-     "value": "4282.00",
+     "time": "1915",
+     "value": "4300.00",
      "standard": "----",
      "unit": "μmho/cm",
      "status": "正常值",
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -4989,14 +4989,14 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
      "location": "A01-13化學沉澱槽(一)(出流口)",
      "item": "氫離子濃度指數",
      "date": "1151229",
-     "time": "1910",
+     "time": "1915",
      "value": "9.06",
      "standard": "----",
      "unit": "---",
@@ -5004,22 +5004,22 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
      "location": "A01-13化學沉澱槽(一)(出流口)",
      "item": "導電度",
      "date": "1151229",
-     "time": "1910",
-     "value": "1110.00",
+     "time": "1915",
+     "value": "1114.00",
      "standard": "----",
      "unit": "μmho/cm",
      "status": "正常值",
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -5034,7 +5034,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
@@ -5049,22 +5049,22 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
      "location": "A01-14pH調整槽(三)(出流口)",
      "item": "導電度",
      "date": "1151229",
-     "time": "1910",
-     "value": "2042.00",
+     "time": "1915",
+     "value": "1958.00",
      "standard": "----",
      "unit": "μmho/cm",
      "status": "正常值",
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -5079,37 +5079,37 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
      "location": "A01-15pH調整槽(四)(出流口)",
      "item": "氫離子濃度指數",
      "date": "1151229",
-     "time": "1910",
-     "value": "10.28",
+     "time": "1915",
+     "value": "10.13",
      "standard": "----",
      "unit": "---",
      "status": "正常值",
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
      "location": "A01-15pH調整槽(四)(出流口)",
      "item": "導電度",
      "date": "1151229",
-     "time": "1910",
-     "value": "3718.00",
+     "time": "1915",
+     "value": "3610.00",
      "standard": "----",
      "unit": "μmho/cm",
      "status": "正常值",
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -5124,14 +5124,14 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
      "location": "A01-16中間水池(二)(出流口)",
      "item": "氫離子濃度指數",
      "date": "1151229",
-     "time": "1910",
+     "time": "1915",
      "value": "11.17",
      "standard": "----",
      "unit": "---",
@@ -5139,22 +5139,22 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
      "location": "A01-16中間水池(二)(出流口)",
      "item": "導電度",
      "date": "1151229",
-     "time": "1910",
-     "value": "4178.00",
+     "time": "1915",
+     "value": "4110.00",
      "standard": "----",
      "unit": "μmho/cm",
      "status": "正常值",
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -5169,14 +5169,14 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
      "location": "A01-17化學沉澱槽(二)(出流口)",
      "item": "氫離子濃度指數",
      "date": "1151229",
-     "time": "1910",
+     "time": "1915",
      "value": "11.06",
      "standard": "----",
      "unit": "---",
@@ -5184,22 +5184,22 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
      "location": "A01-17化學沉澱槽(二)(出流口)",
      "item": "導電度",
      "date": "1151229",
-     "time": "1910",
-     "value": "4838.00",
+     "time": "1915",
+     "value": "4822.00",
      "standard": "----",
      "unit": "μmho/cm",
      "status": "正常值",
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -5214,37 +5214,37 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
      "location": "A01-18過濾抽水站(出流口)",
      "item": "氫離子濃度指數",
      "date": "1151229",
-     "time": "1910",
-     "value": "10.92",
+     "time": "1915",
+     "value": "10.98",
      "standard": "----",
      "unit": "---",
      "status": "正常值",
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
      "location": "A01-18過濾抽水站(出流口)",
      "item": "導電度",
      "date": "1151229",
-     "time": "1910",
-     "value": "4912.00",
+     "time": "1915",
+     "value": "4918.00",
      "standard": "----",
      "unit": "μmho/cm",
      "status": "正常值",
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -5259,37 +5259,37 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
      "location": "A01-20中和放流槽(出流口)",
      "item": "氫離子濃度指數",
      "date": "1151229",
-     "time": "1910",
-     "value": "7.27",
+     "time": "1915",
+     "value": "7.09",
      "standard": "----",
      "unit": "---",
      "status": "正常值",
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
      "location": "A01-20中和放流槽(出流口)",
      "item": "導電度",
      "date": "1151229",
-     "time": "1910",
-     "value": "4806.00",
+     "time": "1915",
+     "value": "4958.00",
      "standard": "----",
      "unit": "μmho/cm",
      "status": "正常值",
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -5304,7 +5304,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
@@ -5319,7 +5319,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
@@ -5334,7 +5334,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -5349,29 +5349,29 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
      "location": "A01-22預存槽(出流口)",
      "item": "氫離子濃度指數",
      "date": "1151229",
-     "time": "1910",
-     "value": "4.84",
+     "time": "1915",
+     "value": "4.83",
      "standard": "----",
      "unit": "---",
      "status": "正常值",
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
      "location": "A01-22預存槽(出流口)",
      "item": "導電度",
      "date": "1151229",
-     "time": "1910",
+     "time": "1915",
      "value": "32.00",
      "standard": "----",
      "unit": "μmho/cm",
@@ -5379,7 +5379,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -5394,14 +5394,14 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 946,
+     "delayMinutes": 959,
      "notify": true
     },
     {
      "location": "A01-22預存槽(出流口)",
      "item": "影像",
      "date": "1151229",
-     "time": "1910",
+     "time": "1915",
      "value": "111",
      "standard": "----",
      "unit": "--",
@@ -5409,14 +5409,14 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
      "location": "A01-23廢液批次處理槽(出流口)",
      "item": "氫離子濃度指數",
      "date": "1151229",
-     "time": "1910",
+     "time": "1915",
      "value": "7.38",
      "standard": "----",
      "unit": "---",
@@ -5424,67 +5424,67 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
      "location": "A01-23廢液批次處理槽(出流口)",
      "item": "導電度",
      "date": "1151229",
-     "time": "1910",
-     "value": "2878.00",
+     "time": "1915",
+     "value": "2880.00",
      "standard": "----",
      "unit": "μmho/cm",
      "status": "正常值",
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
      "location": "A01-23廢液批次處理槽(出流口)",
      "item": "水溫",
      "date": "1151229",
-     "time": "1910",
-     "value": "18.52",
+     "time": "1915",
+     "value": "18.50",
      "standard": "----",
      "unit": "℃",
      "status": "正常值",
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
      "location": "A01-24暫存桶(一)(出流口)",
      "item": "氫離子濃度指數",
      "date": "1151229",
-     "time": "1910",
-     "value": "8.39",
+     "time": "1915",
+     "value": "8.37",
      "standard": "----",
      "unit": "---",
      "status": "正常值",
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
      "location": "A01-24暫存桶(一)(出流口)",
      "item": "導電度",
      "date": "1151229",
-     "time": "1910",
-     "value": "560.00",
+     "time": "1915",
+     "value": "554.00",
      "standard": "----",
      "unit": "μmho/cm",
      "status": "正常值",
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -5499,14 +5499,14 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
      "location": "A01-26污泥壓濾式脫水機(一)(出流口)",
      "item": "影像",
      "date": "1151229",
-     "time": "1910",
+     "time": "1915",
      "value": "111",
      "standard": "----",
      "unit": "--",
@@ -5514,14 +5514,14 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
      "location": "A01-28暫存桶(二)(出流口)",
      "item": "氫離子濃度指數",
      "date": "1151229",
-     "time": "1910",
+     "time": "1915",
      "value": "7.27",
      "standard": "----",
      "unit": "---",
@@ -5529,14 +5529,14 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
      "location": "A01-28暫存桶(二)(出流口)",
      "item": "導電度",
      "date": "1151229",
-     "time": "1910",
+     "time": "1915",
      "value": "20000.00",
      "standard": "----",
      "unit": "μmho/cm",
@@ -5544,14 +5544,14 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
      "location": "A01-28暫存桶(二)(出流口)",
      "item": "水溫",
      "date": "1151229",
-     "time": "1910",
+     "time": "1915",
      "value": "19.00",
      "standard": "----",
      "unit": "℃",
@@ -5559,14 +5559,14 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
      "location": "A01-30氰系滯留槽(出流口)",
      "item": "氫離子濃度指數",
      "date": "1151229",
-     "time": "1910",
+     "time": "1915",
      "value": "10.51",
      "standard": "----",
      "unit": "---",
@@ -5574,29 +5574,29 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
      "location": "A01-30氰系滯留槽(出流口)",
      "item": "導電度",
      "date": "1151229",
-     "time": "1910",
-     "value": "8222.00",
+     "time": "1915",
+     "value": "8396.00",
      "standard": "----",
      "unit": "μmho/cm",
      "status": "正常值",
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
      "location": "A01-30氰系滯留槽(出流口)",
      "item": "水溫",
      "date": "1151229",
-     "time": "1910",
+     "time": "1915",
      "value": "19.30",
      "standard": "----",
      "unit": "℃",
@@ -5604,7 +5604,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -5619,22 +5619,22 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
      "location": "B01-02氰系調勻槽(進流口)",
      "item": "導電度",
      "date": "1151229",
-     "time": "1910",
-     "value": "13968.00",
+     "time": "1915",
+     "value": "13966.00",
      "standard": "----",
      "unit": "μmho/cm",
      "status": "正常值",
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -5649,29 +5649,29 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
      "location": "B01-03氰系第一氧化槽(進ˋ流口)",
      "item": "氫離子濃度指數",
      "date": "1151229",
-     "time": "1910",
-     "value": "10.05",
+     "time": "1915",
+     "value": "10.04",
      "standard": "----",
      "unit": "---",
      "status": "正常值",
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
      "location": "B01-03氰系第一氧化槽(進ˋ流口)",
      "item": "導電度",
      "date": "1151229",
-     "time": "1910",
+     "time": "1915",
      "value": "1088.00",
      "standard": "----",
      "unit": "μmho/cm",
@@ -5679,7 +5679,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -5694,22 +5694,22 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
      "location": "B01-05酸鹼系調勻槽(進流口)",
      "item": "氫離子濃度指數",
      "date": "1151229",
-     "time": "1910",
-     "value": "2.85",
+     "time": "1915",
+     "value": "2.83",
      "standard": "----",
      "unit": "---",
      "status": "正常值",
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -5724,7 +5724,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 876,
+     "delayMinutes": 889,
      "notify": true
     },
     {
@@ -5739,29 +5739,29 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
      "location": "B01-07鎳系調勻槽(進流口)",
      "item": "氫離子濃度指數",
      "date": "1151229",
-     "time": "1910",
-     "value": "6.11",
+     "time": "1915",
+     "value": "6.10",
      "standard": "----",
      "unit": "---",
      "status": "正常值",
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
      "location": "B01-07鎳系調勻槽(進流口)",
      "item": "導電度",
      "date": "1151229",
-     "time": "1910",
+     "time": "1915",
      "value": "1508.00",
      "standard": "----",
      "unit": "μmho/cm",
@@ -5769,7 +5769,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -5784,7 +5784,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
@@ -5799,22 +5799,22 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 961,
+     "delayMinutes": 974,
      "notify": true
     },
     {
      "location": "B01-08鉻系調勻槽(進流口)",
      "item": "導電度",
      "date": "1151229",
-     "time": "1910",
-     "value": "1744.00",
+     "time": "1915",
+     "value": "1760.00",
      "standard": "----",
      "unit": "μmho/cm",
      "status": "正常值",
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -5829,14 +5829,14 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
      "location": "B01-09鉻系還原槽(進流口)",
      "item": "氫離子濃度指數",
      "date": "1151229",
-     "time": "1910",
+     "time": "1915",
      "value": "2.53",
      "standard": "----",
      "unit": "---",
@@ -5844,22 +5844,22 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
      "location": "B01-09鉻系還原槽(進流口)",
      "item": "導電度",
      "date": "1151229",
-     "time": "1910",
-     "value": "2948.00",
+     "time": "1915",
+     "value": "2930.00",
      "standard": "----",
      "unit": "μmho/cm",
      "status": "正常值",
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -5874,7 +5874,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
@@ -5889,14 +5889,14 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
      "location": "A01-03氰系第一氧化槽(出流口)",
      "item": "影像",
      "date": "1151229",
-     "time": "1910",
+     "time": "1915",
      "value": "111",
      "standard": "----",
      "unit": "--",
@@ -5904,7 +5904,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -5919,22 +5919,22 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 886,
+     "delayMinutes": 899,
      "notify": true
     },
     {
      "location": "A01-04氰系第二氧化槽(出流口)",
      "item": "導電度",
      "date": "1151229",
-     "time": "1910",
-     "value": "1996.00",
+     "time": "1915",
+     "value": "1872.00",
      "standard": "----",
      "unit": "μmho/cm",
      "status": "正常值",
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -5949,37 +5949,37 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
      "location": "A01-05酸鹼系調勻槽(出流口)",
      "item": "氫離子濃度指數",
      "date": "1151229",
-     "time": "1910",
-     "value": "2.81",
+     "time": "1915",
+     "value": "2.80",
      "standard": "----",
      "unit": "---",
      "status": "正常值",
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
      "location": "A01-05酸鹼系調勻槽(出流口)",
      "item": "導電度",
      "date": "1151229",
-     "time": "1910",
-     "value": "7662.00",
+     "time": "1915",
+     "value": "8068.00",
      "standard": "----",
      "unit": "μmho/cm",
      "status": "正常值",
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -5994,14 +5994,14 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
      "location": "A01-05酸鹼系調勻槽(出流口)",
      "item": "影像",
      "date": "1151229",
-     "time": "1910",
+     "time": "1915",
      "value": "111",
      "standard": "----",
      "unit": "--",
@@ -6009,14 +6009,14 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
      "location": "A01-06鎳系抽水站(出流口)",
      "item": "氫離子濃度指數",
      "date": "1151229",
-     "time": "1910",
+     "time": "1915",
      "value": "7.45",
      "standard": "----",
      "unit": "---",
@@ -6024,7 +6024,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -6039,14 +6039,14 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
      "location": "A01-03氰系第一氧化槽(出流口)",
      "item": "影像",
      "date": "1151229",
-     "time": "1910",
+     "time": "1915",
      "value": "111",
      "standard": "----",
      "unit": "--",
@@ -6054,7 +6054,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -6069,22 +6069,22 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 886,
+     "delayMinutes": 899,
      "notify": true
     },
     {
      "location": "A01-04氰系第二氧化槽(出流口)",
      "item": "導電度",
      "date": "1151229",
-     "time": "1910",
-     "value": "1996.00",
+     "time": "1915",
+     "value": "1872.00",
      "standard": "----",
      "unit": "μmho/cm",
      "status": "正常值",
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -6099,37 +6099,37 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
      "location": "A01-05酸鹼系調勻槽(出流口)",
      "item": "氫離子濃度指數",
      "date": "1151229",
-     "time": "1910",
-     "value": "2.81",
+     "time": "1915",
+     "value": "2.80",
      "standard": "----",
      "unit": "---",
      "status": "正常值",
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
      "location": "A01-05酸鹼系調勻槽(出流口)",
      "item": "導電度",
      "date": "1151229",
-     "time": "1910",
-     "value": "7662.00",
+     "time": "1915",
+     "value": "8068.00",
      "standard": "----",
      "unit": "μmho/cm",
      "status": "正常值",
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -6144,14 +6144,14 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
      "location": "A01-05酸鹼系調勻槽(出流口)",
      "item": "影像",
      "date": "1151229",
-     "time": "1910",
+     "time": "1915",
      "value": "111",
      "standard": "----",
      "unit": "--",
@@ -6159,14 +6159,14 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
      "location": "A01-06鎳系抽水站(出流口)",
      "item": "氫離子濃度指數",
      "date": "1151229",
-     "time": "1910",
+     "time": "1915",
      "value": "7.45",
      "standard": "----",
      "unit": "---",
@@ -6174,7 +6174,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -6189,14 +6189,14 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
      "location": "A01-03氰系第一氧化槽(出流口)",
      "item": "影像",
      "date": "1151229",
-     "time": "1910",
+     "time": "1915",
      "value": "111",
      "standard": "----",
      "unit": "--",
@@ -6204,7 +6204,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -6219,22 +6219,22 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 886,
+     "delayMinutes": 899,
      "notify": true
     },
     {
      "location": "A01-04氰系第二氧化槽(出流口)",
      "item": "導電度",
      "date": "1151229",
-     "time": "1910",
-     "value": "1996.00",
+     "time": "1915",
+     "value": "1872.00",
      "standard": "----",
      "unit": "μmho/cm",
      "status": "正常值",
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -6249,37 +6249,37 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
      "location": "A01-05酸鹼系調勻槽(出流口)",
      "item": "氫離子濃度指數",
      "date": "1151229",
-     "time": "1910",
-     "value": "2.81",
+     "time": "1915",
+     "value": "2.80",
      "standard": "----",
      "unit": "---",
      "status": "正常值",
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
      "location": "A01-05酸鹼系調勻槽(出流口)",
      "item": "導電度",
      "date": "1151229",
-     "time": "1910",
-     "value": "7662.00",
+     "time": "1915",
+     "value": "8068.00",
      "standard": "----",
      "unit": "μmho/cm",
      "status": "正常值",
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -6294,14 +6294,14 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
      "location": "A01-05酸鹼系調勻槽(出流口)",
      "item": "影像",
      "date": "1151229",
-     "time": "1910",
+     "time": "1915",
      "value": "111",
      "standard": "----",
      "unit": "--",
@@ -6309,14 +6309,14 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
      "location": "A01-06鎳系抽水站(出流口)",
      "item": "氫離子濃度指數",
      "date": "1151229",
-     "time": "1910",
+     "time": "1915",
      "value": "7.45",
      "standard": "----",
      "unit": "---",
@@ -6324,7 +6324,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -6339,14 +6339,14 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
      "location": "A01-03氰系第一氧化槽(出流口)",
      "item": "影像",
      "date": "1151229",
-     "time": "1910",
+     "time": "1915",
      "value": "111",
      "standard": "----",
      "unit": "--",
@@ -6354,7 +6354,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -6369,22 +6369,22 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 886,
+     "delayMinutes": 899,
      "notify": true
     },
     {
      "location": "A01-04氰系第二氧化槽(出流口)",
      "item": "導電度",
      "date": "1151229",
-     "time": "1910",
-     "value": "1996.00",
+     "time": "1915",
+     "value": "1872.00",
      "standard": "----",
      "unit": "μmho/cm",
      "status": "正常值",
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -6399,37 +6399,37 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
      "location": "A01-05酸鹼系調勻槽(出流口)",
      "item": "氫離子濃度指數",
      "date": "1151229",
-     "time": "1910",
-     "value": "2.81",
+     "time": "1915",
+     "value": "2.80",
      "standard": "----",
      "unit": "---",
      "status": "正常值",
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
      "location": "A01-05酸鹼系調勻槽(出流口)",
      "item": "導電度",
      "date": "1151229",
-     "time": "1910",
-     "value": "7662.00",
+     "time": "1915",
+     "value": "8068.00",
      "standard": "----",
      "unit": "μmho/cm",
      "status": "正常值",
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -6444,14 +6444,14 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1021,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
      "location": "A01-05酸鹼系調勻槽(出流口)",
      "item": "影像",
      "date": "1151229",
-     "time": "1910",
+     "time": "1915",
      "value": "111",
      "standard": "----",
      "unit": "--",
@@ -6459,14 +6459,14 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     },
     {
      "location": "A01-06鎳系抽水站(出流口)",
      "item": "氫離子濃度指數",
      "date": "1151229",
-     "time": "1910",
+     "time": "1915",
      "value": "7.45",
      "standard": "----",
      "unit": "---",
@@ -6474,17 +6474,17 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 836,
+     "delayMinutes": 844,
      "notify": true
     }
    ],
    "rowCount": 140,
    "lastDataAt": "2026-12-29T11:15:00.000Z",
-   "maxDelayMinutes": 1021,
+   "maxDelayMinutes": 1034,
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "140 筆異常：監測資料延遲超過 3 小時、超限值",
-   "checkedAt": "2026-12-30T01:06:22.998Z",
+   "checkedAt": "2026-12-30T01:18:59.158Z",
    "changedAt": "2026-12-29T18:45:49.995Z"
   },
   {
@@ -6504,7 +6504,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 1026,
+     "delayMinutes": 1039,
      "notify": true
     },
     {
@@ -6519,7 +6519,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 961,
+     "delayMinutes": 974,
      "notify": true
     },
     {
@@ -6534,7 +6534,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 961,
+     "delayMinutes": 974,
      "notify": true
     },
     {
@@ -6549,7 +6549,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 961,
+     "delayMinutes": 974,
      "notify": true
     },
     {
@@ -6564,7 +6564,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 961,
+     "delayMinutes": 974,
      "notify": true
     },
     {
@@ -6579,7 +6579,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 961,
+     "delayMinutes": 974,
      "notify": true
     },
     {
@@ -6594,7 +6594,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 961,
+     "delayMinutes": 974,
      "notify": true
     },
     {
@@ -6609,17 +6609,17 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 961,
+     "delayMinutes": 974,
      "notify": true
     }
    ],
    "rowCount": 8,
    "lastDataAt": "2026-12-29T09:05:00.000Z",
-   "maxDelayMinutes": 1026,
+   "maxDelayMinutes": 1039,
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "8 筆異常：監測資料延遲超過 3 小時、超限值",
-   "checkedAt": "2026-12-30T01:06:24.679Z",
+   "checkedAt": "2026-12-30T01:19:01.281Z",
    "changedAt": "2026-12-29T18:45:51.600Z"
   },
   {
@@ -6639,7 +6639,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 906,
+     "delayMinutes": 919,
      "notify": true
     },
     {
@@ -6654,7 +6654,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 906,
+     "delayMinutes": 919,
      "notify": true
     },
     {
@@ -6669,7 +6669,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -6684,7 +6684,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -6699,7 +6699,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -6714,7 +6714,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -6729,7 +6729,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -6744,17 +6744,17 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 844,
      "notify": true
     }
    ],
    "rowCount": 8,
    "lastDataAt": "2026-12-29T11:15:00.000Z",
-   "maxDelayMinutes": 906,
+   "maxDelayMinutes": 919,
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "8 筆異常：監測資料延遲超過 3 小時",
-   "checkedAt": "2026-12-30T01:06:26.483Z",
+   "checkedAt": "2026-12-30T01:19:03.385Z",
    "changedAt": "2026-12-29T18:45:53.220Z"
   },
   {
@@ -6774,7 +6774,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 906,
+     "delayMinutes": 919,
      "notify": true
     },
     {
@@ -6789,7 +6789,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 906,
+     "delayMinutes": 919,
      "notify": true
     },
     {
@@ -6804,7 +6804,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -6819,7 +6819,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -6834,7 +6834,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -6849,7 +6849,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -6864,17 +6864,17 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 844,
      "notify": true
     }
    ],
    "rowCount": 7,
    "lastDataAt": "2026-12-29T11:15:00.000Z",
-   "maxDelayMinutes": 906,
+   "maxDelayMinutes": 919,
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "7 筆異常：監測資料延遲超過 3 小時",
-   "checkedAt": "2026-12-30T01:06:28.007Z",
+   "checkedAt": "2026-12-30T01:19:05.507Z",
    "changedAt": "2026-12-29T18:45:54.694Z"
   },
   {
@@ -6894,7 +6894,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -6909,7 +6909,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -6924,7 +6924,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 1026,
+     "delayMinutes": 1039,
      "notify": true
     },
     {
@@ -6939,7 +6939,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -6954,7 +6954,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -6969,7 +6969,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -6984,7 +6984,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -6999,7 +6999,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -7014,17 +7014,17 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 831,
+     "delayMinutes": 844,
      "notify": true
     }
    ],
    "rowCount": 9,
    "lastDataAt": "2026-12-29T11:15:00.000Z",
-   "maxDelayMinutes": 1026,
+   "maxDelayMinutes": 1039,
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "9 筆異常：監測資料延遲超過 3 小時、超限值",
-   "checkedAt": "2026-12-30T01:06:29.673Z",
+   "checkedAt": "2026-12-30T01:19:07.572Z",
    "changedAt": "2026-12-29T18:45:56.305Z"
   },
   {
@@ -7044,7 +7044,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 912,
+     "delayMinutes": 924,
      "notify": true
     },
     {
@@ -7059,7 +7059,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1022,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
@@ -7074,7 +7074,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1022,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
@@ -7089,7 +7089,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -7104,7 +7104,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1022,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
@@ -7119,7 +7119,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -7134,7 +7134,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1022,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
@@ -7149,7 +7149,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -7164,7 +7164,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1007,
+     "delayMinutes": 1019,
      "notify": true
     },
     {
@@ -7179,7 +7179,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -7194,7 +7194,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1022,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
@@ -7209,7 +7209,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -7224,7 +7224,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1002,
+     "delayMinutes": 1014,
      "notify": true
     },
     {
@@ -7239,7 +7239,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -7254,7 +7254,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1022,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
@@ -7269,7 +7269,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -7284,7 +7284,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1022,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
@@ -7299,7 +7299,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -7314,7 +7314,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1022,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
@@ -7329,7 +7329,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -7344,7 +7344,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -7359,7 +7359,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -7374,7 +7374,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1022,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
@@ -7389,7 +7389,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -7404,7 +7404,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -7419,7 +7419,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -7434,7 +7434,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1022,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
@@ -7449,7 +7449,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -7464,7 +7464,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -7479,7 +7479,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -7494,7 +7494,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1022,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
@@ -7509,7 +7509,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -7524,7 +7524,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 907,
+     "delayMinutes": 919,
      "notify": true
     },
     {
@@ -7539,7 +7539,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -7554,7 +7554,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1022,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
@@ -7569,7 +7569,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -7584,7 +7584,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -7599,7 +7599,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -7614,7 +7614,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1022,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
@@ -7629,7 +7629,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -7644,7 +7644,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -7659,7 +7659,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -7674,7 +7674,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1022,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
@@ -7689,7 +7689,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -7704,7 +7704,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1022,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
@@ -7719,7 +7719,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -7734,7 +7734,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1022,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
@@ -7749,7 +7749,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -7764,7 +7764,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -7779,7 +7779,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -7794,7 +7794,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1022,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
@@ -7809,7 +7809,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -7824,7 +7824,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1022,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
@@ -7839,7 +7839,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -7854,7 +7854,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1022,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
@@ -7869,7 +7869,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -7884,7 +7884,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1012,
+     "delayMinutes": 1024,
      "notify": true
     },
     {
@@ -7899,7 +7899,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -7914,7 +7914,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1022,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
@@ -7929,7 +7929,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -7944,7 +7944,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -7959,7 +7959,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -7974,7 +7974,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1022,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
@@ -7989,7 +7989,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -8004,7 +8004,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -8019,7 +8019,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -8034,7 +8034,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1022,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
@@ -8049,7 +8049,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -8064,7 +8064,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1022,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
@@ -8079,7 +8079,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -8094,7 +8094,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1022,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
@@ -8109,7 +8109,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -8124,7 +8124,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -8139,7 +8139,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -8154,7 +8154,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -8169,7 +8169,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -8184,7 +8184,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 844,
      "notify": true
     },
     {
@@ -8199,17 +8199,17 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 844,
      "notify": true
     }
    ],
    "rowCount": 78,
    "lastDataAt": "2026-12-29T11:15:00.000Z",
-   "maxDelayMinutes": 1022,
+   "maxDelayMinutes": 1034,
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "78 筆異常：超限值、監測資料延遲超過 3 小時、無效值",
-   "checkedAt": "2026-12-30T01:06:38.941Z",
+   "checkedAt": "2026-12-30T01:19:19.331Z",
    "changedAt": "2026-12-29T18:46:04.452Z"
   },
   {
@@ -8229,7 +8229,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 837,
+     "delayMinutes": 849,
      "notify": true
     },
     {
@@ -8244,7 +8244,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 837,
+     "delayMinutes": 849,
      "notify": true
     },
     {
@@ -8259,7 +8259,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1022,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
@@ -8274,7 +8274,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 837,
+     "delayMinutes": 849,
      "notify": true
     },
     {
@@ -8289,7 +8289,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 837,
+     "delayMinutes": 849,
      "notify": true
     },
     {
@@ -8304,7 +8304,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 837,
+     "delayMinutes": 849,
      "notify": true
     },
     {
@@ -8319,7 +8319,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1022,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
@@ -8334,7 +8334,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 837,
+     "delayMinutes": 849,
      "notify": true
     },
     {
@@ -8349,7 +8349,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 837,
+     "delayMinutes": 849,
      "notify": true
     },
     {
@@ -8364,7 +8364,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 837,
+     "delayMinutes": 849,
      "notify": true
     },
     {
@@ -8379,7 +8379,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1022,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
@@ -8394,7 +8394,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 837,
+     "delayMinutes": 849,
      "notify": true
     },
     {
@@ -8409,7 +8409,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 837,
+     "delayMinutes": 849,
      "notify": true
     },
     {
@@ -8424,7 +8424,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 837,
+     "delayMinutes": 849,
      "notify": true
     },
     {
@@ -8439,7 +8439,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1022,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
@@ -8454,7 +8454,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 837,
+     "delayMinutes": 849,
      "notify": true
     },
     {
@@ -8469,7 +8469,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 837,
+     "delayMinutes": 849,
      "notify": true
     },
     {
@@ -8484,7 +8484,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 837,
+     "delayMinutes": 849,
      "notify": true
     },
     {
@@ -8499,7 +8499,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1022,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
@@ -8514,7 +8514,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 837,
+     "delayMinutes": 849,
      "notify": true
     },
     {
@@ -8529,7 +8529,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 837,
+     "delayMinutes": 849,
      "notify": true
     },
     {
@@ -8544,7 +8544,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 837,
+     "delayMinutes": 849,
      "notify": true
     },
     {
@@ -8559,7 +8559,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1022,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
@@ -8574,7 +8574,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 837,
+     "delayMinutes": 849,
      "notify": true
     },
     {
@@ -8589,7 +8589,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 837,
+     "delayMinutes": 849,
      "notify": true
     },
     {
@@ -8604,7 +8604,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1022,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
@@ -8619,7 +8619,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1022,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
@@ -8634,7 +8634,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 837,
+     "delayMinutes": 849,
      "notify": true
     },
     {
@@ -8649,7 +8649,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 837,
+     "delayMinutes": 849,
      "notify": true
     },
     {
@@ -8664,7 +8664,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 837,
+     "delayMinutes": 849,
      "notify": true
     },
     {
@@ -8679,7 +8679,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1022,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
@@ -8694,7 +8694,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 837,
+     "delayMinutes": 849,
      "notify": true
     },
     {
@@ -8709,7 +8709,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 837,
+     "delayMinutes": 849,
      "notify": true
     },
     {
@@ -8724,7 +8724,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1022,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
@@ -8739,7 +8739,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 837,
+     "delayMinutes": 849,
      "notify": true
     },
     {
@@ -8754,7 +8754,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 837,
+     "delayMinutes": 849,
      "notify": true
     },
     {
@@ -8769,7 +8769,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 837,
+     "delayMinutes": 849,
      "notify": true
     },
     {
@@ -8784,7 +8784,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1022,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
@@ -8799,7 +8799,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 837,
+     "delayMinutes": 849,
      "notify": true
     },
     {
@@ -8814,7 +8814,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 837,
+     "delayMinutes": 849,
      "notify": true
     },
     {
@@ -8829,7 +8829,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 837,
+     "delayMinutes": 849,
      "notify": true
     },
     {
@@ -8844,7 +8844,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 837,
+     "delayMinutes": 849,
      "notify": true
     },
     {
@@ -8859,7 +8859,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1022,
+     "delayMinutes": 1034,
      "notify": true
     },
     {
@@ -8874,7 +8874,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 837,
+     "delayMinutes": 849,
      "notify": true
     },
     {
@@ -8889,17 +8889,17 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 837,
+     "delayMinutes": 849,
      "notify": true
     }
    ],
    "rowCount": 45,
    "lastDataAt": "2026-12-29T11:10:00.000Z",
-   "maxDelayMinutes": 1022,
+   "maxDelayMinutes": 1034,
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "45 筆異常：監測資料延遲超過 3 小時、超限值",
-   "checkedAt": "2026-12-30T01:06:44.670Z",
+   "checkedAt": "2026-12-30T01:19:26.414Z",
    "changedAt": "2026-12-29T18:46:09.722Z"
   },
   {
@@ -8919,7 +8919,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 837,
+     "delayMinutes": 850,
      "notify": true
     },
     {
@@ -8934,7 +8934,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 837,
+     "delayMinutes": 850,
      "notify": true
     },
     {
@@ -8949,7 +8949,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1022,
+     "delayMinutes": 1035,
      "notify": true
     },
     {
@@ -8964,7 +8964,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 837,
+     "delayMinutes": 850,
      "notify": true
     },
     {
@@ -8979,7 +8979,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 837,
+     "delayMinutes": 850,
      "notify": true
     },
     {
@@ -8994,7 +8994,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 837,
+     "delayMinutes": 850,
      "notify": true
     },
     {
@@ -9009,7 +9009,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1022,
+     "delayMinutes": 1035,
      "notify": true
     },
     {
@@ -9024,7 +9024,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 837,
+     "delayMinutes": 850,
      "notify": true
     },
     {
@@ -9039,7 +9039,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 837,
+     "delayMinutes": 850,
      "notify": true
     },
     {
@@ -9054,7 +9054,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 837,
+     "delayMinutes": 850,
      "notify": true
     },
     {
@@ -9069,7 +9069,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1022,
+     "delayMinutes": 1035,
      "notify": true
     },
     {
@@ -9084,7 +9084,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 837,
+     "delayMinutes": 850,
      "notify": true
     },
     {
@@ -9099,7 +9099,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 837,
+     "delayMinutes": 850,
      "notify": true
     },
     {
@@ -9114,7 +9114,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1022,
+     "delayMinutes": 1035,
      "notify": true
     },
     {
@@ -9129,7 +9129,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 837,
+     "delayMinutes": 850,
      "notify": true
     },
     {
@@ -9144,7 +9144,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 837,
+     "delayMinutes": 850,
      "notify": true
     },
     {
@@ -9159,7 +9159,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 837,
+     "delayMinutes": 850,
      "notify": true
     },
     {
@@ -9174,7 +9174,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1022,
+     "delayMinutes": 1035,
      "notify": true
     },
     {
@@ -9189,7 +9189,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 837,
+     "delayMinutes": 850,
      "notify": true
     },
     {
@@ -9204,7 +9204,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 837,
+     "delayMinutes": 850,
      "notify": true
     },
     {
@@ -9219,7 +9219,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 837,
+     "delayMinutes": 850,
      "notify": true
     },
     {
@@ -9234,7 +9234,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1022,
+     "delayMinutes": 1035,
      "notify": true
     },
     {
@@ -9249,7 +9249,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 837,
+     "delayMinutes": 850,
      "notify": true
     },
     {
@@ -9264,7 +9264,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 837,
+     "delayMinutes": 850,
      "notify": true
     },
     {
@@ -9279,7 +9279,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 837,
+     "delayMinutes": 850,
      "notify": true
     },
     {
@@ -9294,7 +9294,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 837,
+     "delayMinutes": 850,
      "notify": true
     },
     {
@@ -9309,7 +9309,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1022,
+     "delayMinutes": 1035,
      "notify": true
     },
     {
@@ -9324,7 +9324,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 837,
+     "delayMinutes": 850,
      "notify": true
     },
     {
@@ -9339,17 +9339,17 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 837,
+     "delayMinutes": 850,
      "notify": true
     }
    ],
    "rowCount": 29,
    "lastDataAt": "2026-12-29T11:10:00.000Z",
-   "maxDelayMinutes": 1022,
+   "maxDelayMinutes": 1035,
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "29 筆異常：監測資料延遲超過 3 小時",
-   "checkedAt": "2026-12-30T01:06:48.347Z",
+   "checkedAt": "2026-12-30T01:19:31.082Z",
    "changedAt": "2026-12-29T18:46:13.016Z"
   },
   {
@@ -9369,7 +9369,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 845,
      "notify": true
     },
     {
@@ -9384,7 +9384,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 845,
      "notify": true
     },
     {
@@ -9399,7 +9399,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 845,
      "notify": true
     },
     {
@@ -9414,7 +9414,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 845,
      "notify": true
     },
     {
@@ -9429,7 +9429,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 845,
      "notify": true
     },
     {
@@ -9444,7 +9444,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 845,
      "notify": true
     },
     {
@@ -9459,7 +9459,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 845,
      "notify": true
     },
     {
@@ -9474,7 +9474,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 845,
      "notify": true
     },
     {
@@ -9489,7 +9489,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 845,
      "notify": true
     },
     {
@@ -9504,7 +9504,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 845,
      "notify": true
     },
     {
@@ -9519,17 +9519,17 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 845,
      "notify": true
     }
    ],
    "rowCount": 11,
    "lastDataAt": "2026-12-29T11:15:00.000Z",
-   "maxDelayMinutes": 832,
+   "maxDelayMinutes": 845,
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "11 筆異常：監測資料延遲超過 3 小時",
-   "checkedAt": "2026-12-30T01:06:50.746Z",
+   "checkedAt": "2026-12-30T01:19:34.059Z",
    "changedAt": "2026-12-29T18:46:15.170Z"
   },
   {
@@ -9549,7 +9549,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 907,
+     "delayMinutes": 920,
      "notify": true
     },
     {
@@ -9564,7 +9564,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 907,
+     "delayMinutes": 920,
      "notify": true
     },
     {
@@ -9579,7 +9579,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 845,
      "notify": true
     },
     {
@@ -9594,7 +9594,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 845,
      "notify": true
     },
     {
@@ -9609,7 +9609,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 845,
      "notify": true
     },
     {
@@ -9624,7 +9624,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 1022,
+     "delayMinutes": 1035,
      "notify": true
     },
     {
@@ -9639,7 +9639,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 845,
      "notify": true
     },
     {
@@ -9654,17 +9654,17 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 845,
      "notify": true
     }
    ],
    "rowCount": 8,
    "lastDataAt": "2026-12-29T11:15:00.000Z",
-   "maxDelayMinutes": 1022,
+   "maxDelayMinutes": 1035,
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "8 筆異常：監測資料延遲超過 3 小時",
-   "checkedAt": "2026-12-30T01:06:52.378Z",
+   "checkedAt": "2026-12-30T01:19:36.134Z",
    "changedAt": "2026-12-29T18:46:16.695Z"
   },
   {
@@ -9684,7 +9684,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1022,
+     "delayMinutes": 1035,
      "notify": true
     },
     {
@@ -9699,7 +9699,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 837,
+     "delayMinutes": 850,
      "notify": true
     },
     {
@@ -9714,7 +9714,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1022,
+     "delayMinutes": 1035,
      "notify": true
     },
     {
@@ -9729,7 +9729,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1022,
+     "delayMinutes": 1035,
      "notify": true
     },
     {
@@ -9744,7 +9744,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 837,
+     "delayMinutes": 850,
      "notify": true
     },
     {
@@ -9759,7 +9759,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1022,
+     "delayMinutes": 1035,
      "notify": true
     },
     {
@@ -9774,7 +9774,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 837,
+     "delayMinutes": 850,
      "notify": true
     },
     {
@@ -9789,7 +9789,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 837,
+     "delayMinutes": 850,
      "notify": true
     },
     {
@@ -9804,7 +9804,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 837,
+     "delayMinutes": 850,
      "notify": true
     },
     {
@@ -9819,7 +9819,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 837,
+     "delayMinutes": 850,
      "notify": true
     },
     {
@@ -9834,7 +9834,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 837,
+     "delayMinutes": 850,
      "notify": true
     },
     {
@@ -9849,7 +9849,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 947,
+     "delayMinutes": 960,
      "notify": true
     },
     {
@@ -9864,7 +9864,7 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 837,
+     "delayMinutes": 850,
      "notify": true
     },
     {
@@ -9879,17 +9879,17 @@
      "type": "事業",
      "illegal": "是",
      "delayed": true,
-     "delayMinutes": 1022,
+     "delayMinutes": 1035,
      "notify": true
     }
    ],
    "rowCount": 14,
    "lastDataAt": "2026-12-29T11:10:00.000Z",
-   "maxDelayMinutes": 1022,
+   "maxDelayMinutes": 1035,
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "14 筆異常：超限值、監測資料延遲超過 3 小時",
-   "checkedAt": "2026-12-30T01:06:54.731Z",
+   "checkedAt": "2026-12-30T01:19:39.364Z",
    "changedAt": "2026-12-29T18:46:18.970Z"
   },
   {
@@ -9909,7 +9909,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 907,
+     "delayMinutes": 920,
      "notify": true
     },
     {
@@ -9924,7 +9924,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 907,
+     "delayMinutes": 920,
      "notify": true
     },
     {
@@ -9939,7 +9939,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 845,
      "notify": true
     },
     {
@@ -9954,7 +9954,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 845,
      "notify": true
     },
     {
@@ -9969,7 +9969,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 845,
      "notify": true
     },
     {
@@ -9984,7 +9984,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 1022,
+     "delayMinutes": 1035,
      "notify": true
     },
     {
@@ -9999,7 +9999,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 845,
      "notify": true
     },
     {
@@ -10014,17 +10014,17 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 845,
      "notify": true
     }
    ],
    "rowCount": 8,
    "lastDataAt": "2026-12-29T11:15:00.000Z",
-   "maxDelayMinutes": 1022,
+   "maxDelayMinutes": 1035,
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "8 筆異常：監測資料延遲超過 3 小時、超限值",
-   "checkedAt": "2026-12-30T01:06:56.385Z",
+   "checkedAt": "2026-12-30T01:19:41.456Z",
    "changedAt": "2026-12-29T18:46:20.465Z"
   },
   {
@@ -10044,7 +10044,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 907,
+     "delayMinutes": 920,
      "notify": true
     },
     {
@@ -10059,7 +10059,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 845,
      "notify": true
     },
     {
@@ -10074,7 +10074,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 845,
      "notify": true
     },
     {
@@ -10089,7 +10089,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 845,
      "notify": true
     },
     {
@@ -10104,7 +10104,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 845,
      "notify": true
     },
     {
@@ -10119,7 +10119,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 845,
      "notify": true
     },
     {
@@ -10134,7 +10134,7 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 845,
      "notify": true
     },
     {
@@ -10149,17 +10149,17 @@
      "type": "事業",
      "illegal": "否",
      "delayed": true,
-     "delayMinutes": 832,
+     "delayMinutes": 845,
      "notify": true
     }
    ],
    "rowCount": 8,
    "lastDataAt": "2026-12-29T11:15:00.000Z",
-   "maxDelayMinutes": 907,
+   "maxDelayMinutes": 920,
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "8 筆異常：監測資料延遲超過 3 小時",
-   "checkedAt": "2026-12-30T01:06:58.175Z",
+   "checkedAt": "2026-12-30T01:19:43.513Z",
    "changedAt": "2026-12-29T18:46:21.948Z"
   },
   {
@@ -10168,12 +10168,12 @@
    "company": "福懋興業股份有限公司第二廠",
    "details": [],
    "rowCount": 4,
-   "lastDataAt": "2026-12-30T00:55:00.000Z",
+   "lastDataAt": "2026-12-30T01:05:00.000Z",
    "maxDelayMinutes": 0,
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-30T01:05:29.588Z",
+   "checkedAt": "2026-12-30T01:17:40.206Z",
    "changedAt": "2026-12-19T19:32:14.740Z"
   },
   {
@@ -10182,12 +10182,12 @@
    "company": "冠林砂石行",
    "details": [],
    "rowCount": 5,
-   "lastDataAt": "2026-12-30T00:55:00.000Z",
+   "lastDataAt": "2026-12-30T01:10:00.000Z",
    "maxDelayMinutes": 0,
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-30T01:05:30.373Z",
+   "checkedAt": "2026-12-30T01:17:41.118Z",
    "changedAt": "2026-12-19T19:32:15.608Z"
   },
   {
@@ -10196,12 +10196,12 @@
    "company": "美達食品工業股份有限公司土庫工廠",
    "details": [],
    "rowCount": 52,
-   "lastDataAt": "2026-12-30T00:55:00.000Z",
+   "lastDataAt": "2026-12-30T01:10:00.000Z",
    "maxDelayMinutes": 0,
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-30T01:05:36.161Z",
+   "checkedAt": "2026-12-30T01:17:45.480Z",
    "changedAt": "2026-12-29T19:14:57.848Z"
   },
   {
@@ -10210,12 +10210,12 @@
    "company": "台榮產業股份有限公司雲林廠",
    "details": [],
    "rowCount": 4,
-   "lastDataAt": "2026-12-30T00:55:00.000Z",
+   "lastDataAt": "2026-12-30T01:10:00.000Z",
    "maxDelayMinutes": 0,
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-30T01:05:38.227Z",
+   "checkedAt": "2026-12-30T01:17:46.392Z",
    "changedAt": "2026-12-19T19:32:20.446Z"
   },
   {
@@ -10224,12 +10224,12 @@
    "company": "甲森牧場",
    "details": [],
    "rowCount": 1,
-   "lastDataAt": "2026-12-30T00:50:00.000Z",
+   "lastDataAt": "2026-12-30T01:00:00.000Z",
    "maxDelayMinutes": 0,
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-30T01:05:39.480Z",
+   "checkedAt": "2026-12-30T01:17:47.297Z",
    "changedAt": "2026-12-19T19:32:21.293Z"
   },
   {
@@ -10238,12 +10238,12 @@
    "company": "恆闊畜牧場",
    "details": [],
    "rowCount": 1,
-   "lastDataAt": "2026-12-30T00:50:00.000Z",
+   "lastDataAt": "2026-12-30T01:00:00.000Z",
    "maxDelayMinutes": 0,
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-30T01:05:40.417Z",
+   "checkedAt": "2026-12-30T01:17:48.195Z",
    "changedAt": "2026-12-22T04:02:41.666Z"
   },
   {
@@ -10252,12 +10252,12 @@
    "company": "連成預拌水泥工業有限公司",
    "details": [],
    "rowCount": 4,
-   "lastDataAt": "2026-12-30T00:55:00.000Z",
+   "lastDataAt": "2026-12-30T01:05:00.000Z",
    "maxDelayMinutes": 0,
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-30T01:05:41.216Z",
+   "checkedAt": "2026-12-30T01:17:49.196Z",
    "changedAt": "2026-12-19T19:32:22.983Z"
   },
   {
@@ -10266,12 +10266,12 @@
    "company": "金海龍生物科技股份有限公司",
    "details": [],
    "rowCount": 51,
-   "lastDataAt": "2026-12-30T00:55:00.000Z",
+   "lastDataAt": "2026-12-30T01:10:00.000Z",
    "maxDelayMinutes": 0,
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-30T01:05:44.776Z",
+   "checkedAt": "2026-12-30T01:17:53.699Z",
    "changedAt": "2026-12-28T18:25:49.746Z"
   },
   {
@@ -10280,12 +10280,12 @@
    "company": "暢展實業有限公司",
    "details": [],
    "rowCount": 5,
-   "lastDataAt": "2026-12-30T00:55:00.000Z",
+   "lastDataAt": "2026-12-30T01:05:00.000Z",
    "maxDelayMinutes": 0,
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-30T01:05:45.560Z",
+   "checkedAt": "2026-12-30T01:17:54.618Z",
    "changedAt": "2026-12-23T03:53:46.947Z"
   },
   {
@@ -10294,12 +10294,12 @@
    "company": "丁山砂場",
    "details": [],
    "rowCount": 4,
-   "lastDataAt": "2026-12-30T01:00:00.000Z",
+   "lastDataAt": "2026-12-30T01:10:00.000Z",
    "maxDelayMinutes": 0,
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-30T01:05:29.947Z",
+   "checkedAt": "2026-12-30T01:17:40.425Z",
    "changedAt": "2026-12-29T01:26:39.750Z"
   },
   {
@@ -10308,12 +10308,12 @@
    "company": "伍中食品廠股份有限公司南投廠",
    "details": [],
    "rowCount": 5,
-   "lastDataAt": "2026-12-30T00:55:00.000Z",
+   "lastDataAt": "2026-12-30T01:10:00.000Z",
    "maxDelayMinutes": 0,
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-30T01:05:29.765Z",
+   "checkedAt": "2026-12-30T01:17:39.950Z",
    "changedAt": "2026-12-19T19:32:15.178Z"
   },
   {
@@ -10324,7 +10324,7 @@
    "state": "no_data",
    "sourceErrorStreak": 0,
    "summary": "No data（查無監測資料）",
-   "checkedAt": "2026-12-30T01:05:30.521Z",
+   "checkedAt": "2026-12-30T01:17:40.740Z",
    "changedAt": "2026-12-29T19:14:54.087Z"
   },
   {
@@ -10336,8 +10336,8 @@
      "location": "T01-11處理單元(出流口)",
      "item": "水溫",
      "date": "1151230",
-     "time": "0855",
-     "value": "25.19",
+     "time": "0905",
+     "value": "25.17",
      "standard": "----",
      "unit": "℃",
      "status": "超限值",
@@ -10348,12 +10348,12 @@
     }
    ],
    "rowCount": 4,
-   "lastDataAt": "2026-12-30T00:55:00.000Z",
+   "lastDataAt": "2026-12-30T01:05:00.000Z",
    "maxDelayMinutes": 0,
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "1 筆異常：超限值",
-   "checkedAt": "2026-12-30T01:05:31.275Z",
+   "checkedAt": "2026-12-30T01:17:41.531Z",
    "changedAt": "2026-12-19T19:32:18.840Z"
   }
  ]
