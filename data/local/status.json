@@ -1,8 +1,8 @@
 {
  "source": "local",
- "checkedAt": "2026-12-30T06:50:45.888Z",
+ "checkedAt": "2026-12-30T07:20:45.161Z",
  "trigger": "auto",
- "durationMs": 31755,
+ "durationMs": 32272,
  "delayMinutes": 180,
  "discordConfigured": true,
  "totals": {
@@ -31,12 +31,12 @@
    "company": "賀山興業有限公司",
    "details": [],
    "rowCount": 7,
-   "lastDataAt": "2026-12-30T06:40:00.000Z",
+   "lastDataAt": "2026-12-30T07:10:00.000Z",
    "maxDelayMinutes": 0,
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-30T06:50:15.040Z",
+   "checkedAt": "2026-12-30T07:20:13.692Z",
    "changedAt": "2026-12-26T07:39:25.501Z"
   },
   {
@@ -45,12 +45,12 @@
    "company": "榮樹實業股份有限公司三廠",
    "details": [],
    "rowCount": 8,
-   "lastDataAt": "2026-12-30T06:40:00.000Z",
+   "lastDataAt": "2026-12-30T07:10:00.000Z",
    "maxDelayMinutes": 0,
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-30T06:50:15.846Z",
+   "checkedAt": "2026-12-30T07:20:14.337Z",
    "changedAt": "2026-12-30T05:34:45.578Z"
   },
   {
@@ -59,12 +59,12 @@
    "company": "展興企業社",
    "details": [],
    "rowCount": 8,
-   "lastDataAt": "2026-12-30T06:40:00.000Z",
+   "lastDataAt": "2026-12-30T07:10:00.000Z",
    "maxDelayMinutes": 0,
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-30T06:50:16.889Z",
+   "checkedAt": "2026-12-30T07:20:15.144Z",
    "changedAt": "2026-12-28T05:03:45.948Z"
   },
   {
@@ -76,22 +76,36 @@
      "location": "SA01  貯留設施出流口",
      "item": "懸浮固體",
      "date": "1151230",
-     "time": "1300",
-     "value": "31.48",
+     "time": "1400",
+     "value": "28.76",
      "standard": "----",
      "unit": "mg/L",
-     "status": "超限值",
+     "status": "校正值",
      "type": "事業",
      "illegal": "否",
      "delayed": false,
-     "notify": false
+     "notify": true
+    },
+    {
+     "location": "SA01  貯留設施出流口",
+     "item": "化學需氧量",
+     "date": "1151230",
+     "time": "1400",
+     "value": "63.88",
+     "standard": "----",
+     "unit": "mg/L",
+     "status": "校正值",
+     "type": "事業",
+     "illegal": "否",
+     "delayed": false,
+     "notify": true
     },
     {
      "location": "SA01  貯留設施出流口",
      "item": "氫離子濃度指數",
      "date": "1151230",
-     "time": "1440",
-     "value": "7.53",
+     "time": "1510",
+     "value": "7.66",
      "standard": "----",
      "unit": "",
      "status": "校正值",
@@ -104,8 +118,8 @@
      "location": "SA01  貯留設施出流口",
      "item": "導電度",
      "date": "1151230",
-     "time": "1440",
-     "value": "3625.00",
+     "time": "1510",
+     "value": "3640.63",
      "standard": "----",
      "unit": "umho/cm",
      "status": "校正值",
@@ -118,7 +132,7 @@
      "location": "SA01  貯留設施出流口",
      "item": "水溫",
      "date": "1151230",
-     "time": "1440",
+     "time": "1510",
      "value": "18.88",
      "standard": "----",
      "unit": "℃",
@@ -130,13 +144,13 @@
     }
    ],
    "rowCount": 9,
-   "lastDataAt": "2026-12-30T06:40:00.000Z",
+   "lastDataAt": "2026-12-30T07:10:00.000Z",
    "maxDelayMinutes": 0,
    "state": "abnormal",
    "sourceErrorStreak": 0,
-   "summary": "4 筆異常：超限值、校正值",
-   "checkedAt": "2026-12-30T06:50:17.598Z",
-   "changedAt": "2026-12-30T06:20:16.081Z"
+   "summary": "5 筆異常：校正值",
+   "checkedAt": "2026-12-30T07:20:15.714Z",
+   "changedAt": "2026-12-30T07:20:15.714Z"
   },
   {
    "region": "changhua",
@@ -146,7 +160,7 @@
    "state": "no_data",
    "sourceErrorStreak": 0,
    "summary": "No data（查無監測資料）",
-   "checkedAt": "2026-12-30T06:50:18.726Z",
+   "checkedAt": "2026-12-30T07:20:16.233Z",
    "changedAt": "2026-12-26T07:39:28.040Z"
   },
   {
@@ -155,12 +169,12 @@
    "company": "源大興業有限公司",
    "details": [],
    "rowCount": 5,
-   "lastDataAt": "2026-12-30T06:40:00.000Z",
+   "lastDataAt": "2026-12-30T07:10:00.000Z",
    "maxDelayMinutes": 0,
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-30T06:50:19.523Z",
+   "checkedAt": "2026-12-30T07:20:16.764Z",
    "changedAt": "2026-12-29T04:55:57.879Z"
   },
   {
@@ -169,12 +183,12 @@
    "company": "達富興業有限公司",
    "details": [],
    "rowCount": 8,
-   "lastDataAt": "2026-12-30T06:40:00.000Z",
+   "lastDataAt": "2026-12-30T07:10:00.000Z",
    "maxDelayMinutes": 0,
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-30T06:50:20.363Z",
+   "checkedAt": "2026-12-30T07:20:17.352Z",
    "changedAt": "2026-12-27T05:17:18.145Z"
   },
   {
@@ -183,12 +197,12 @@
    "company": "群天企業有限公司",
    "details": [],
    "rowCount": 8,
-   "lastDataAt": "2026-12-30T06:40:00.000Z",
+   "lastDataAt": "2026-12-30T07:10:00.000Z",
    "maxDelayMinutes": 0,
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-30T06:50:21.053Z",
+   "checkedAt": "2026-12-30T07:20:18.317Z",
    "changedAt": "2026-12-26T07:39:29.697Z"
   },
   {
@@ -199,7 +213,7 @@
    "state": "no_data",
    "sourceErrorStreak": 0,
    "summary": "No data（查無監測資料）",
-   "checkedAt": "2026-12-30T06:50:21.660Z",
+   "checkedAt": "2026-12-30T07:20:18.844Z",
    "changedAt": "2026-12-26T07:39:30.201Z"
   },
   {
@@ -208,12 +222,12 @@
    "company": "春天種牛畜牧場",
    "details": [],
    "rowCount": 34,
-   "lastDataAt": "2026-12-30T06:40:00.000Z",
+   "lastDataAt": "2026-12-30T07:10:00.000Z",
    "maxDelayMinutes": 0,
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-30T06:50:23.226Z",
+   "checkedAt": "2026-12-30T07:20:20.510Z",
    "changedAt": "2026-12-26T07:39:31.615Z"
   },
   {
@@ -222,12 +236,12 @@
    "company": "粘金治畜牧場",
    "details": [],
    "rowCount": 31,
-   "lastDataAt": "2026-12-30T06:40:00.000Z",
+   "lastDataAt": "2026-12-30T07:10:00.000Z",
    "maxDelayMinutes": 0,
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-30T06:50:24.929Z",
+   "checkedAt": "2026-12-30T07:20:22.239Z",
    "changedAt": "2026-12-26T20:40:05.580Z"
   },
   {
@@ -239,8 +253,8 @@
      "location": "D01   放流口",
      "item": "水溫",
      "date": "1151230",
-     "time": "1440",
-     "value": "18.942",
+     "time": "1510",
+     "value": "18.958",
      "standard": "35℃以下(10~4月)38℃以下(5~9月)海放42℃以下",
      "unit": "℃",
      "status": "超限值",
@@ -251,12 +265,12 @@
     }
    ],
    "rowCount": 41,
-   "lastDataAt": "2026-12-30T06:40:00.000Z",
+   "lastDataAt": "2026-12-30T07:10:00.000Z",
    "maxDelayMinutes": 0,
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "1 筆異常：超限值",
-   "checkedAt": "2026-12-30T06:50:26.908Z",
+   "checkedAt": "2026-12-30T07:20:24.722Z",
    "changedAt": "2026-12-30T01:35:27.287Z"
   },
   {
@@ -268,8 +282,8 @@
      "location": "A01-10T01-10濾桶出流/回收水",
      "item": "氫離子濃度指數",
      "date": "1151230",
-     "time": "1440",
-     "value": "6.97",
+     "time": "1510",
+     "value": "6.96",
      "standard": "----",
      "unit": "",
      "status": "超限值",
@@ -282,8 +296,8 @@
      "location": "A01-10T01-10濾桶出流/回收水",
      "item": "水溫",
      "date": "1151230",
-     "time": "1440",
-     "value": "17.63",
+     "time": "1510",
+     "value": "17.75",
      "standard": "----",
      "unit": "℃",
      "status": "超限值",
@@ -294,12 +308,12 @@
     }
    ],
    "rowCount": 10,
-   "lastDataAt": "2026-12-30T06:40:00.000Z",
+   "lastDataAt": "2026-12-30T07:10:00.000Z",
    "maxDelayMinutes": 0,
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "2 筆異常：超限值",
-   "checkedAt": "2026-12-30T06:50:27.681Z",
+   "checkedAt": "2026-12-30T07:20:25.480Z",
    "changedAt": "2026-12-30T05:35:09.607Z"
   },
   {
@@ -311,8 +325,8 @@
      "location": "B01-15生物沉澱槽",
      "item": "氫離子濃度指數",
      "date": "1151230",
-     "time": "1440",
-     "value": "5.694",
+     "time": "1510",
+     "value": "5.491",
      "standard": "----",
      "unit": "",
      "status": "超限值",
@@ -323,12 +337,12 @@
     }
    ],
    "rowCount": 47,
-   "lastDataAt": "2026-12-30T06:40:00.000Z",
+   "lastDataAt": "2026-12-30T07:10:00.000Z",
    "maxDelayMinutes": 0,
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "1 筆異常：超限值",
-   "checkedAt": "2026-12-30T06:50:29.742Z",
+   "checkedAt": "2026-12-30T07:20:27.663Z",
    "changedAt": "2026-12-30T04:35:30.831Z"
   },
   {
@@ -337,10 +351,24 @@
    "company": "豐樂種牛畜牧場二場",
    "details": [
     {
+     "location": "B01-03初級沉澱池2",
+     "item": "氫離子濃度指數",
+     "date": "1151230",
+     "time": "1510",
+     "value": "11.645",
+     "standard": "----",
+     "unit": "",
+     "status": "超限值",
+     "type": "事業",
+     "illegal": "是",
+     "delayed": false,
+     "notify": false
+    },
+    {
      "location": "B01-05原水槽2",
      "item": "攝錄影機",
      "date": "1151230",
-     "time": "1440",
+     "time": "1510",
      "value": "201",
      "standard": "----",
      "unit": "",
@@ -352,13 +380,13 @@
     }
    ],
    "rowCount": 50,
-   "lastDataAt": "2026-12-30T06:40:00.000Z",
+   "lastDataAt": "2026-12-30T07:10:00.000Z",
    "maxDelayMinutes": 0,
    "state": "abnormal",
    "sourceErrorStreak": 0,
-   "summary": "1 筆異常：無效值",
-   "checkedAt": "2026-12-30T06:50:31.766Z",
-   "changedAt": "2026-12-30T06:20:29.254Z"
+   "summary": "2 筆異常：超限值、無效值",
+   "checkedAt": "2026-12-30T07:20:29.917Z",
+   "changedAt": "2026-12-30T07:20:29.917Z"
   },
   {
    "region": "changhua",
@@ -366,12 +394,12 @@
    "company": "恆欣預拌混凝土有限公司",
    "details": [],
    "rowCount": 9,
-   "lastDataAt": "2026-12-30T06:40:00.000Z",
+   "lastDataAt": "2026-12-30T07:10:00.000Z",
    "maxDelayMinutes": 0,
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-30T06:50:32.409Z",
+   "checkedAt": "2026-12-30T07:20:30.563Z",
    "changedAt": "2026-12-26T07:39:41.467Z"
   },
   {
@@ -380,12 +408,12 @@
    "company": "鴻勁富企業社",
    "details": [],
    "rowCount": 8,
-   "lastDataAt": "2026-12-30T06:40:00.000Z",
+   "lastDataAt": "2026-12-30T07:10:00.000Z",
    "maxDelayMinutes": 0,
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-30T06:50:32.980Z",
+   "checkedAt": "2026-12-30T07:20:31.194Z",
    "changedAt": "2026-12-29T09:33:30.775Z"
   },
   {
@@ -394,12 +422,12 @@
    "company": "吉福畜牧場",
    "details": [],
    "rowCount": 5,
-   "lastDataAt": "2026-12-30T06:40:00.000Z",
+   "lastDataAt": "2026-12-30T07:10:00.000Z",
    "maxDelayMinutes": 0,
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-30T06:50:33.542Z",
+   "checkedAt": "2026-12-30T07:20:32.025Z",
    "changedAt": "2026-12-28T20:25:28.534Z"
   },
   {
@@ -408,12 +436,12 @@
    "company": "玴捷工業有限公司二廠",
    "details": [],
    "rowCount": 17,
-   "lastDataAt": "2026-12-30T06:40:00.000Z",
+   "lastDataAt": "2026-12-30T07:10:00.000Z",
    "maxDelayMinutes": 0,
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-30T06:50:34.553Z",
+   "checkedAt": "2026-12-30T07:20:33.538Z",
    "changedAt": "2026-12-29T00:56:45.667Z"
   },
   {
@@ -425,8 +453,8 @@
      "location": "A01-15厭氣池12",
      "item": "氫離子濃度指數",
      "date": "1151230",
-     "time": "1440",
-     "value": "5.218",
+     "time": "1510",
+     "value": "5.186",
      "standard": "----",
      "unit": "",
      "status": "超限值",
@@ -439,8 +467,8 @@
      "location": "B01-19生物沉澱池",
      "item": "氫離子濃度指數",
      "date": "1151230",
-     "time": "1440",
-     "value": "2.334",
+     "time": "1510",
+     "value": "2.342",
      "standard": "----",
      "unit": "",
      "status": "超限值",
@@ -451,12 +479,12 @@
     }
    ],
    "rowCount": 34,
-   "lastDataAt": "2026-12-30T06:40:00.000Z",
+   "lastDataAt": "2026-12-30T07:10:00.000Z",
    "maxDelayMinutes": 0,
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "2 筆異常：超限值",
-   "checkedAt": "2026-12-30T06:50:36.416Z",
+   "checkedAt": "2026-12-30T07:20:35.514Z",
    "changedAt": "2026-12-30T06:50:36.416Z"
   },
   {
@@ -465,12 +493,12 @@
    "company": "菘豐畜牧場",
    "details": [],
    "rowCount": 38,
-   "lastDataAt": "2026-12-30T06:40:00.000Z",
+   "lastDataAt": "2026-12-30T07:10:00.000Z",
    "maxDelayMinutes": 0,
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-30T06:50:38.221Z",
+   "checkedAt": "2026-12-30T07:20:36.970Z",
    "changedAt": "2026-12-30T06:50:38.221Z"
   },
   {
@@ -479,12 +507,12 @@
    "company": "宏源富畜牧場",
    "details": [],
    "rowCount": 5,
-   "lastDataAt": "2026-12-30T06:40:00.000Z",
+   "lastDataAt": "2026-12-30T07:05:00.000Z",
    "maxDelayMinutes": 0,
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-30T06:50:38.787Z",
+   "checkedAt": "2026-12-30T07:20:37.637Z",
    "changedAt": "2026-12-30T01:05:39.092Z"
   },
   {
@@ -493,12 +521,12 @@
    "company": "茂田精密有限公司",
    "details": [],
    "rowCount": 5,
-   "lastDataAt": "2026-12-30T06:45:00.000Z",
+   "lastDataAt": "2026-12-30T07:10:00.000Z",
    "maxDelayMinutes": 0,
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-30T06:50:39.505Z",
+   "checkedAt": "2026-12-30T07:20:38.245Z",
    "changedAt": "2026-12-29T07:33:37.163Z"
   },
   {
@@ -507,12 +535,12 @@
    "company": "美崙工業股份有限公司",
    "details": [],
    "rowCount": 5,
-   "lastDataAt": "2026-12-30T06:40:00.000Z",
+   "lastDataAt": "2026-12-30T07:10:00.000Z",
    "maxDelayMinutes": 0,
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-30T06:50:40.131Z",
+   "checkedAt": "2026-12-30T07:20:39.104Z",
    "changedAt": "2026-12-26T20:40:19.491Z"
   },
   {
@@ -524,7 +552,7 @@
      "location": "D01   放流口",
      "item": "攝錄影機",
      "date": "1151230",
-     "time": "1440",
+     "time": "1510",
      "value": "222",
      "standard": "999999",
      "unit": "",
@@ -536,12 +564,12 @@
     }
    ],
    "rowCount": 5,
-   "lastDataAt": "2026-12-30T06:40:00.000Z",
+   "lastDataAt": "2026-12-30T07:10:00.000Z",
    "maxDelayMinutes": 0,
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "1 筆異常：無效值",
-   "checkedAt": "2026-12-30T06:50:40.824Z",
+   "checkedAt": "2026-12-30T07:20:39.636Z",
    "changedAt": "2026-12-26T07:39:49.664Z"
   },
   {
@@ -552,7 +580,7 @@
    "state": "no_data",
    "sourceErrorStreak": 0,
    "summary": "No data（查無監測資料）",
-   "checkedAt": "2026-12-30T06:50:41.427Z",
+   "checkedAt": "2026-12-30T07:20:40.154Z",
    "changedAt": "2026-12-26T07:39:50.137Z"
   },
   {
@@ -561,12 +589,12 @@
    "company": "金亨泰企業有限公司",
    "details": [],
    "rowCount": 8,
-   "lastDataAt": "2026-12-30T06:40:00.000Z",
+   "lastDataAt": "2026-12-30T07:10:00.000Z",
    "maxDelayMinutes": 0,
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-30T06:50:42.218Z",
+   "checkedAt": "2026-12-30T07:20:40.712Z",
    "changedAt": "2026-12-26T19:40:19.625Z"
   },
   {
@@ -575,12 +603,12 @@
    "company": "廣德牧場",
    "details": [],
    "rowCount": 5,
-   "lastDataAt": "2026-12-30T06:45:00.000Z",
+   "lastDataAt": "2026-12-30T07:15:00.000Z",
    "maxDelayMinutes": 0,
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2026-12-30T06:50:42.818Z",
+   "checkedAt": "2026-12-30T07:20:41.274Z",
    "changedAt": "2026-12-26T07:39:51.470Z"
   },
   {
@@ -592,7 +620,7 @@
      "location": "T01-04廢水調整池",
      "item": "導電度",
      "date": "1151230",
-     "time": "1440",
+     "time": "1510",
      "value": "302.08",
      "standard": "----",
      "unit": "umho/cm",
@@ -606,8 +634,8 @@
      "location": "T01-08活性污泥槽",
      "item": "水溫",
      "date": "1151230",
-     "time": "1440",
-     "value": "42.05",
+     "time": "1510",
+     "value": "60.27",
      "standard": "----",
      "unit": "℃",
      "status": "超限值",
@@ -618,12 +646,12 @@
     }
    ],
    "rowCount": 42,
-   "lastDataAt": "2026-12-30T06:40:00.000Z",
+   "lastDataAt": "2026-12-30T07:10:00.000Z",
    "maxDelayMinutes": 0,
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "2 筆異常：無效值、超限值",
-   "checkedAt": "2026-12-30T06:50:44.965Z",
+   "checkedAt": "2026-12-30T07:20:43.200Z",
    "changedAt": "2026-12-30T04:05:45.111Z"
   },
   {
@@ -635,7 +663,7 @@
      "location": "D01   放流口",
      "item": "攝錄影機",
      "date": "1151230",
-     "time": "1440",
+     "time": "1510",
      "value": "222",
      "standard": "9999",
      "unit": "",
@@ -647,12 +675,12 @@
     }
    ],
    "rowCount": 5,
-   "lastDataAt": "2026-12-30T06:40:00.000Z",
+   "lastDataAt": "2026-12-30T07:10:00.000Z",
    "maxDelayMinutes": 0,
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "1 筆異常：無效值",
-   "checkedAt": "2026-12-30T06:50:45.553Z",
+   "checkedAt": "2026-12-30T07:20:43.758Z",
    "changedAt": "2026-12-26T07:39:53.963Z"
   }
  ]
