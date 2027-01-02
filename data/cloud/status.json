@@ -1,17 +1,17 @@
 {
  "source": "cloud",
- "checkedAt": "2027-01-02T14:10:48.059Z",
+ "checkedAt": "2027-01-02T14:41:02.255Z",
  "trigger": "auto",
- "durationMs": 33844,
+ "durationMs": 48793,
  "delayMinutes": 180,
  "discordConfigured": true,
  "totals": {
   "watched": 45,
-  "abnormal": 1,
-  "delayed": 0,
+  "abnormal": 3,
+  "delayed": 2,
   "noData": 33,
   "sourceError": 0,
-  "notify": 33
+  "notify": 35
  },
  "regions": [
   {
@@ -60,7 +60,7 @@
    "state": "no_data",
    "sourceErrorStreak": 0,
    "summary": "No data（查無監測資料）",
-   "checkedAt": "2027-01-02T14:10:16.217Z",
+   "checkedAt": "2027-01-02T14:40:15.194Z",
    "changedAt": "2027-01-01T19:22:40.860Z"
   },
   {
@@ -71,7 +71,7 @@
    "state": "no_data",
    "sourceErrorStreak": 0,
    "summary": "No data（查無監測資料）",
-   "checkedAt": "2027-01-02T14:10:16.998Z",
+   "checkedAt": "2027-01-02T14:40:16.250Z",
    "changedAt": "2027-01-01T19:22:41.654Z"
   },
   {
@@ -82,7 +82,7 @@
    "state": "no_data",
    "sourceErrorStreak": 0,
    "summary": "No data（查無監測資料）",
-   "checkedAt": "2027-01-02T14:10:17.801Z",
+   "checkedAt": "2027-01-02T14:40:17.739Z",
    "changedAt": "2027-01-01T19:22:42.435Z"
   },
   {
@@ -93,7 +93,7 @@
    "state": "no_data",
    "sourceErrorStreak": 0,
    "summary": "No data（查無監測資料）",
-   "checkedAt": "2027-01-02T14:10:18.609Z",
+   "checkedAt": "2027-01-02T14:40:19.243Z",
    "changedAt": "2027-01-01T19:22:43.222Z"
   },
   {
@@ -104,7 +104,7 @@
    "state": "no_data",
    "sourceErrorStreak": 0,
    "summary": "No data（查無監測資料）",
-   "checkedAt": "2027-01-02T14:10:19.406Z",
+   "checkedAt": "2027-01-02T14:40:20.749Z",
    "changedAt": "2027-01-01T19:22:44.011Z"
   },
   {
@@ -115,7 +115,7 @@
    "state": "no_data",
    "sourceErrorStreak": 0,
    "summary": "No data（查無監測資料）",
-   "checkedAt": "2027-01-02T14:10:20.207Z",
+   "checkedAt": "2027-01-02T14:40:22.243Z",
    "changedAt": "2027-01-01T19:22:44.818Z"
   },
   {
@@ -126,7 +126,7 @@
    "state": "no_data",
    "sourceErrorStreak": 0,
    "summary": "No data（查無監測資料）",
-   "checkedAt": "2027-01-02T14:10:21.013Z",
+   "checkedAt": "2027-01-02T14:40:23.729Z",
    "changedAt": "2027-01-01T19:22:45.603Z"
   },
   {
@@ -137,7 +137,7 @@
    "state": "no_data",
    "sourceErrorStreak": 0,
    "summary": "No data（查無監測資料）",
-   "checkedAt": "2027-01-02T14:10:21.818Z",
+   "checkedAt": "2027-01-02T14:40:25.201Z",
    "changedAt": "2027-01-01T19:22:46.390Z"
   },
   {
@@ -148,7 +148,7 @@
    "state": "no_data",
    "sourceErrorStreak": 0,
    "summary": "No data（查無監測資料）",
-   "checkedAt": "2027-01-02T14:10:22.620Z",
+   "checkedAt": "2027-01-02T14:40:26.690Z",
    "changedAt": "2027-01-01T19:22:47.458Z"
   },
   {
@@ -159,7 +159,7 @@
    "state": "no_data",
    "sourceErrorStreak": 0,
    "summary": "No data（查無監測資料）",
-   "checkedAt": "2027-01-02T14:10:23.417Z",
+   "checkedAt": "2027-01-02T14:40:28.064Z",
    "changedAt": "2027-01-01T19:22:48.708Z"
   },
   {
@@ -170,7 +170,7 @@
    "state": "no_data",
    "sourceErrorStreak": 0,
    "summary": "No data（查無監測資料）",
-   "checkedAt": "2027-01-02T14:10:24.219Z",
+   "checkedAt": "2027-01-02T14:40:29.426Z",
    "changedAt": "2027-01-01T19:22:50.051Z"
   },
   {
@@ -181,7 +181,7 @@
    "state": "no_data",
    "sourceErrorStreak": 0,
    "summary": "No data（查無監測資料）",
-   "checkedAt": "2027-01-02T14:10:25.039Z",
+   "checkedAt": "2027-01-02T14:40:30.808Z",
    "changedAt": "2027-01-01T19:22:51.398Z"
   },
   {
@@ -192,7 +192,7 @@
    "state": "no_data",
    "sourceErrorStreak": 0,
    "summary": "No data（查無監測資料）",
-   "checkedAt": "2027-01-02T14:10:25.866Z",
+   "checkedAt": "2027-01-02T14:40:32.290Z",
    "changedAt": "2027-01-01T19:22:52.746Z"
   },
   {
@@ -203,7 +203,7 @@
    "state": "no_data",
    "sourceErrorStreak": 0,
    "summary": "No data（查無監測資料）",
-   "checkedAt": "2027-01-02T14:10:26.685Z",
+   "checkedAt": "2027-01-02T14:40:33.777Z",
    "changedAt": "2027-01-01T19:22:54.084Z"
   },
   {
@@ -214,7 +214,7 @@
    "state": "no_data",
    "sourceErrorStreak": 0,
    "summary": "No data（查無監測資料）",
-   "checkedAt": "2027-01-02T14:10:27.484Z",
+   "checkedAt": "2027-01-02T14:40:35.258Z",
    "changedAt": "2027-01-01T19:22:55.707Z"
   },
   {
@@ -225,7 +225,7 @@
    "state": "no_data",
    "sourceErrorStreak": 0,
    "summary": "No data（查無監測資料）",
-   "checkedAt": "2027-01-02T14:10:28.286Z",
+   "checkedAt": "2027-01-02T14:40:36.740Z",
    "changedAt": "2027-01-01T19:22:57.057Z"
   },
   {
@@ -236,7 +236,7 @@
    "state": "no_data",
    "sourceErrorStreak": 0,
    "summary": "No data（查無監測資料）",
-   "checkedAt": "2027-01-02T14:10:29.082Z",
+   "checkedAt": "2027-01-02T14:40:38.241Z",
    "changedAt": "2027-01-01T19:22:58.445Z"
   },
   {
@@ -247,7 +247,7 @@
    "state": "no_data",
    "sourceErrorStreak": 0,
    "summary": "No data（查無監測資料）",
-   "checkedAt": "2027-01-02T14:10:29.893Z",
+   "checkedAt": "2027-01-02T14:40:39.730Z",
    "changedAt": "2027-01-01T19:22:59.819Z"
   },
   {
@@ -258,7 +258,7 @@
    "state": "no_data",
    "sourceErrorStreak": 0,
    "summary": "No data（查無監測資料）",
-   "checkedAt": "2027-01-02T14:10:30.702Z",
+   "checkedAt": "2027-01-02T14:40:41.213Z",
    "changedAt": "2027-01-01T19:23:01.170Z"
   },
   {
@@ -269,7 +269,7 @@
    "state": "no_data",
    "sourceErrorStreak": 0,
    "summary": "No data（查無監測資料）",
-   "checkedAt": "2027-01-02T14:10:31.507Z",
+   "checkedAt": "2027-01-02T14:40:42.701Z",
    "changedAt": "2027-01-01T19:23:02.513Z"
   },
   {
@@ -280,7 +280,7 @@
    "state": "no_data",
    "sourceErrorStreak": 0,
    "summary": "No data（查無監測資料）",
-   "checkedAt": "2027-01-02T14:10:32.513Z",
+   "checkedAt": "2027-01-02T14:40:44.191Z",
    "changedAt": "2027-01-01T19:23:03.868Z"
   },
   {
@@ -291,7 +291,7 @@
    "state": "no_data",
    "sourceErrorStreak": 0,
    "summary": "No data（查無監測資料）",
-   "checkedAt": "2027-01-02T14:10:33.901Z",
+   "checkedAt": "2027-01-02T14:40:45.681Z",
    "changedAt": "2027-01-01T19:23:05.217Z"
   },
   {
@@ -302,7 +302,7 @@
    "state": "no_data",
    "sourceErrorStreak": 0,
    "summary": "No data（查無監測資料）",
-   "checkedAt": "2027-01-02T14:10:35.316Z",
+   "checkedAt": "2027-01-02T14:40:47.176Z",
    "changedAt": "2027-01-01T19:23:06.568Z"
   },
   {
@@ -313,7 +313,7 @@
    "state": "no_data",
    "sourceErrorStreak": 0,
    "summary": "No data（查無監測資料）",
-   "checkedAt": "2027-01-02T14:10:36.517Z",
+   "checkedAt": "2027-01-02T14:40:48.693Z",
    "changedAt": "2027-01-01T19:23:07.915Z"
   },
   {
@@ -324,7 +324,7 @@
    "state": "no_data",
    "sourceErrorStreak": 0,
    "summary": "No data（查無監測資料）",
-   "checkedAt": "2027-01-02T14:10:37.816Z",
+   "checkedAt": "2027-01-02T14:40:50.214Z",
    "changedAt": "2027-01-01T19:23:09.272Z"
   },
   {
@@ -335,7 +335,7 @@
    "state": "no_data",
    "sourceErrorStreak": 0,
    "summary": "No data（查無監測資料）",
-   "checkedAt": "2027-01-02T14:10:39.229Z",
+   "checkedAt": "2027-01-02T14:40:51.864Z",
    "changedAt": "2027-01-01T19:23:10.611Z"
   },
   {
@@ -346,7 +346,7 @@
    "state": "no_data",
    "sourceErrorStreak": 0,
    "summary": "No data（查無監測資料）",
-   "checkedAt": "2027-01-02T14:10:40.635Z",
+   "checkedAt": "2027-01-02T14:40:53.367Z",
    "changedAt": "2027-01-01T19:23:11.957Z"
   },
   {
@@ -357,7 +357,7 @@
    "state": "no_data",
    "sourceErrorStreak": 0,
    "summary": "No data（查無監測資料）",
-   "checkedAt": "2027-01-02T14:10:42.059Z",
+   "checkedAt": "2027-01-02T14:40:54.866Z",
    "changedAt": "2027-01-01T19:23:13.450Z"
   },
   {
@@ -368,7 +368,7 @@
    "state": "no_data",
    "sourceErrorStreak": 0,
    "summary": "No data（查無監測資料）",
-   "checkedAt": "2027-01-02T14:10:43.484Z",
+   "checkedAt": "2027-01-02T14:40:56.367Z",
    "changedAt": "2027-01-01T19:23:14.835Z"
   },
   {
@@ -379,7 +379,7 @@
    "state": "no_data",
    "sourceErrorStreak": 0,
    "summary": "No data（查無監測資料）",
-   "checkedAt": "2027-01-02T14:10:44.895Z",
+   "checkedAt": "2027-01-02T14:40:57.857Z",
    "changedAt": "2027-01-01T19:23:16.184Z"
   },
   {
@@ -390,7 +390,7 @@
    "state": "no_data",
    "sourceErrorStreak": 0,
    "summary": "No data（查無監測資料）",
-   "checkedAt": "2027-01-02T14:10:46.311Z",
+   "checkedAt": "2027-01-02T14:40:59.344Z",
    "changedAt": "2027-01-01T19:23:17.513Z"
   },
   {
@@ -401,7 +401,7 @@
    "state": "no_data",
    "sourceErrorStreak": 0,
    "summary": "No data（查無監測資料）",
-   "checkedAt": "2027-01-02T14:10:47.727Z",
+   "checkedAt": "2027-01-02T14:41:00.840Z",
    "changedAt": "2027-01-01T19:23:18.860Z"
   },
   {
@@ -415,7 +415,7 @@
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2027-01-02T14:10:15.982Z",
+   "checkedAt": "2027-01-02T14:40:15.260Z",
    "changedAt": "2026-12-19T19:32:14.740Z"
   },
   {
@@ -429,7 +429,7 @@
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2027-01-02T14:10:16.746Z",
+   "checkedAt": "2027-01-02T14:40:16.061Z",
    "changedAt": "2026-12-19T19:32:15.608Z"
   },
   {
@@ -443,7 +443,7 @@
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2027-01-02T14:10:20.268Z",
+   "checkedAt": "2027-01-02T14:40:19.716Z",
    "changedAt": "2026-12-31T19:10:46.532Z"
   },
   {
@@ -457,36 +457,68 @@
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2027-01-02T14:10:21.031Z",
+   "checkedAt": "2027-01-02T14:40:20.503Z",
    "changedAt": "2026-12-19T19:32:20.446Z"
   },
   {
    "region": "yunlin",
    "cno": "P5601577",
    "company": "甲森牧場",
-   "details": [],
+   "details": [
+    {
+     "location": "A01-01處理單元(進流口)集水池",
+     "item": "視訊",
+     "date": "1160102",
+     "time": "1935",
+     "value": "111",
+     "standard": "----",
+     "unit": "V",
+     "status": "正常值",
+     "type": "事業",
+     "illegal": "是",
+     "delayed": true,
+     "delayMinutes": 185,
+     "notify": true
+    }
+   ],
    "rowCount": 1,
    "lastDataAt": "2027-01-02T11:35:00.000Z",
-   "maxDelayMinutes": 0,
-   "state": "normal",
+   "maxDelayMinutes": 185,
+   "state": "abnormal",
    "sourceErrorStreak": 0,
-   "summary": "正常",
-   "checkedAt": "2027-01-02T14:10:21.795Z",
-   "changedAt": "2026-12-19T19:32:21.293Z"
+   "summary": "1 筆異常：監測資料延遲超過 3 小時",
+   "checkedAt": "2027-01-02T14:40:21.303Z",
+   "changedAt": "2027-01-02T14:40:21.303Z"
   },
   {
    "region": "yunlin",
    "cno": "P5706291",
    "company": "恆闊畜牧場",
-   "details": [],
+   "details": [
+    {
+     "location": "A01-8 處理單元(出流口)",
+     "item": "視訊",
+     "date": "1160102",
+     "time": "1935",
+     "value": "111",
+     "standard": "----",
+     "unit": "V",
+     "status": "正常值",
+     "type": "事業",
+     "illegal": "是",
+     "delayed": true,
+     "delayMinutes": 185,
+     "notify": true
+    }
+   ],
    "rowCount": 1,
    "lastDataAt": "2027-01-02T11:35:00.000Z",
-   "maxDelayMinutes": 0,
-   "state": "normal",
+   "maxDelayMinutes": 185,
+   "state": "abnormal",
    "sourceErrorStreak": 0,
-   "summary": "正常",
-   "checkedAt": "2027-01-02T14:10:22.567Z",
-   "changedAt": "2026-12-22T04:02:41.666Z"
+   "summary": "1 筆異常：監測資料延遲超過 3 小時",
+   "checkedAt": "2027-01-02T14:40:22.092Z",
+   "changedAt": "2027-01-02T14:40:22.092Z"
   },
   {
    "region": "yunlin",
@@ -499,7 +531,7 @@
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2027-01-02T14:10:23.325Z",
+   "checkedAt": "2027-01-02T14:40:22.904Z",
    "changedAt": "2026-12-19T19:32:22.983Z"
   },
   {
@@ -513,7 +545,7 @@
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2027-01-02T14:10:26.924Z",
+   "checkedAt": "2027-01-02T14:40:26.586Z",
    "changedAt": "2027-01-01T17:52:52.393Z"
   },
   {
@@ -527,7 +559,7 @@
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2027-01-02T14:10:27.688Z",
+   "checkedAt": "2027-01-02T14:40:27.385Z",
    "changedAt": "2026-12-23T03:53:46.947Z"
   },
   {
@@ -536,12 +568,12 @@
    "company": "丁山砂場",
    "details": [],
    "rowCount": 4,
-   "lastDataAt": "2027-01-02T14:00:00.000Z",
+   "lastDataAt": "2027-01-02T14:30:00.000Z",
    "maxDelayMinutes": 0,
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2027-01-02T14:10:16.241Z",
+   "checkedAt": "2027-01-02T14:40:15.463Z",
    "changedAt": "2027-01-01T07:50:36.285Z"
   },
   {
@@ -550,12 +582,12 @@
    "company": "伍中食品廠股份有限公司南投廠",
    "details": [],
    "rowCount": 5,
-   "lastDataAt": "2027-01-02T13:55:00.000Z",
+   "lastDataAt": "2027-01-02T14:30:00.000Z",
    "maxDelayMinutes": 0,
    "state": "normal",
    "sourceErrorStreak": 0,
    "summary": "正常",
-   "checkedAt": "2027-01-02T14:10:16.595Z",
+   "checkedAt": "2027-01-02T14:40:16.032Z",
    "changedAt": "2027-01-01T18:22:43.112Z"
   },
   {
@@ -566,7 +598,7 @@
    "state": "no_data",
    "sourceErrorStreak": 0,
    "summary": "No data（查無監測資料）",
-   "checkedAt": "2027-01-02T14:10:17.785Z",
+   "checkedAt": "2027-01-02T14:40:17.134Z",
    "changedAt": "2027-01-01T18:22:43.929Z"
   },
   {
@@ -578,8 +610,8 @@
      "location": "T01-11處理單元(出流口)",
      "item": "水溫",
      "date": "1160102",
-     "time": "2200",
-     "value": "23.44",
+     "time": "2230",
+     "value": "23.32",
      "standard": "----",
      "unit": "℃",
      "status": "超限值",
@@ -590,12 +622,12 @@
     }
    ],
    "rowCount": 4,
-   "lastDataAt": "2027-01-02T14:00:00.000Z",
+   "lastDataAt": "2027-01-02T14:30:00.000Z",
    "maxDelayMinutes": 0,
    "state": "abnormal",
    "sourceErrorStreak": 0,
    "summary": "1 筆異常：超限值",
-   "checkedAt": "2027-01-02T14:10:18.994Z",
+   "checkedAt": "2027-01-02T14:40:18.750Z",
    "changedAt": "2027-01-02T11:37:08.060Z"
   }
  ]
